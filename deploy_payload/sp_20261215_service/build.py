@@ -1,7 +1,7 @@
 import re, sys
 from urllib.parse import urljoin
 HOST = 'https://koudengaesi-e-shop.net'
-BUILD = 'kgs-sample 2026-12-15d'
+BUILD = 'kgs-sample 2026-12-15e v2'
 UP = '<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>\n'
 
 def fig(href, src, alt, title=None):
@@ -60,8 +60,8 @@ A += '<div class="kgs-grid" style="margin-top:30px">\n' + ''.join('<div>' + h4(i
 A += h4('aisatsu34','（６）葬儀後の御礼') + card('card-sogigo_2020.jpg','葬儀後の御礼用挨拶状') + UP
 A += h3('aisatsu20','４．カタログギフト専用定型文挨拶状')
 A += lst(['カタログギフトには、カタログギフト専用の文言を入れたカードタイプ挨拶状として、香典返し用と法要・法事用の2種類の挨拶状をご用意しております。','故人名や差出人様の記載がない定型文で、宗教を問わずお使いいただけます。縦21×横17cmの大きさとなります。','また、カタログギフトにも上記の奉書タイプやカードタイプの挨拶状をお付けすることもできます。'])
-A += '<a id="aisatsu21" name="aisatsu21"></a>\n' + sub('▼香典返し用（ご霊前のお礼）') + lst(['葬儀・通夜に弔問に来られた方と来られていない方への両方に使える香典返しの挨拶状です。']) + fig('/image/aisatu/card-2reizen.jpg','/image/aisatu/card-2reizen.jpg','香典返し用挨拶状（ご霊前のお礼）','香典返し用（ご霊前のお礼）')
-A += '<a id="aisatsu22" name="aisatsu22"></a>\n' + sub('▼ 法要・法事用') + lst(['法要・法事に参列された方と参列されていない方の両方に使える挨拶状です。']) + fig('/image/aisatu/card-3houyou.jpg','/image/aisatu/card-3houyou.jpg','法要・法事用挨拶状','法要・法事用') + UP
+A += '<a id="aisatsu21" name="aisatsu21"></a>\n' + sub('▼香典返し用（ご霊前のお礼）') + lst(['葬儀・通夜に弔問に来られた方と来られていない方への両方に使える香典返しの挨拶状です。']) + fig('/image/aisatu/card-2reizen.jpg','/image/aisatu/card-2reizen.jpg','香典返し用挨拶状（ご霊前のお礼）','香典返し用（ご霊前のお礼）').replace('class="kgs-fig"','class="kgs-fig kgs-tall"')
+A += '<a id="aisatsu22" name="aisatsu22"></a>\n' + sub('▼ 法要・法事用') + lst(['法要・法事に参列された方と参列されていない方の両方に使える挨拶状です。']) + fig('/image/aisatu/card-3houyou.jpg','/image/aisatu/card-3houyou.jpg','法要・法事用挨拶状','法要・法事用').replace('class="kgs-fig"','class="kgs-fig kgs-tall"') + UP
 A += h3('aisatsu3','５．奉書タイプ定型文挨拶状') + '<a id="aisatsu4" name="aisatsu4"></a>\n' + card('housho-2018-1030.jpg','香典返し　奉書タイプ挨拶状')
 A += lst(['和紙調の奉書に印刷し、封筒にお入れいたします。','定型文挨拶状は、故人名や差出人様の記載がない一般的な挨拶状になります。','宗教を問わずお使いいただけます。']) + ask('奉書タイプ・法事用')
 A += '<a id="aisatsu6" name="aisatsu6"></a>\n' + sub('▼ 法事用挨拶状') + fig('/image/aisatu/teikei_houji.gif','/image/aisatu/teikei_houji.gif','法事用挨拶状') + '<a name="original"></a>\n<a id="aisatsu7" name="aisatsu7"></a>\n' + UP
@@ -113,7 +113,7 @@ for n in BODY: BODY[n] = '<div class="free kgs">\n' + BODY[n] + '</div>\n'
 
 if __name__ == '__main__':
     css, js = open('src/kgs.css').read(), open('src/kgs.js').read()
-    out = {31: 'aisatsu.html', 29: 'noshi.html'}
+    out = {31: 'aisatsu2.html', 29: 'noshi2.html'}
     for n, f in out.items():
         assert all(len(re.findall(r'<%s\b' % t, BODY[n])) == len(re.findall(r'</%s>' % t, BODY[n])) for t in ('div','ul','ol','li','a','h3','h4','p','span','table','tr','td','th','b','i')), f
         t = open(f'e{n}.html', encoding='utf-8').read().replace('\r\n', '\n')
@@ -132,7 +132,7 @@ if __name__ == '__main__':
         t = re.sub(r'url\((["\']?)(/(?!/)[^)"\']*)', lambda m: f'url({m[1]}{HOST}{m[2]}', t)
         # 見本どうしを行き来できるようにする
         s = t.index('<div class="free kgs">'); e = t.index('<div class="state_r">')
-        t = t[:s] + t[s:e].replace(E31, 'aisatsu.html') + t[e:]
+        t = t[:s] + t[s:e].replace(E31, 'aisatsu2.html') + t[e:]
         head = f'<!-- BUILD: {BUILD} -->\n<meta name="robots" content="noindex,nofollow">\n<script>window.dataLayer=[];window.gtag=function(){{}};window.ytag=function(){{}};window.yjDataLayer=[];window.ga=function(){{}};document.documentElement.classList.add("kg-sub","kg-free");</script>\n'
         t = t.replace('<head>', '<head>\n' + head, 1)
         i = t.index('</head>')
