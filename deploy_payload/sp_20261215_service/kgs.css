@@ -30,10 +30,10 @@ html.kg-free #Journal .kgs #menu_left li.kgs-l1>a{display:grid;grid-template-col
 html.kg-free #Journal .kgs #menu_left .kgs-no{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--kgs-dk);border-bottom:1px solid #A7A7A7;font-size:0}
 html.kg-free #Journal .kgs #menu_left .kgs-no::before{content:attr(data-n);font-size:21px;font-weight:700;line-height:1;color:#D4C28E}
 html.kg-free #Journal .kgs #menu_left .kgs-lb{display:flex;align-items:center;min-height:46px;padding:7px 8px 7px 9px;background:#EEE;border-bottom:1px solid #A7A7A7;text-wrap:pretty;word-break:auto-phrase}
-html.kg-free #Journal .kgs #menu_left li.kgs-has .kgs-lb{padding-right:48px}
+html.kg-free #Journal .kgs #menu_left li.kgs-has .kgs-lb{padding-right:54px}
 html.kg-free #Journal .kgs #menu_left .kgs-sm{grid-column:1/-1;padding:8px 2px 0;font-size:12.5px;font-weight:400;line-height:1.6;color:#555}
-html.kg-free #Journal .kgs #menu_left .kgs-tg{position:absolute;right:0;top:0;width:48px;height:100%;min-height:46px;margin:0;padding:0;border:0;border-radius:0;background:none;-webkit-appearance:none;appearance:none;font-size:0}
-html.kg-free #Journal .kgs #menu_left .kgs-tg::before,html.kg-free #Journal .kgs #menu_left .kgs-tg::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:1.5px;margin:-1px 0 0 -6px;background:#222}
+html.kg-free #Journal .kgs #menu_left .kgs-tg{position:absolute;right:0;top:0;width:48px;height:100%;min-height:46px;margin:0;padding:0;border:0;border-left:1px solid #fff;border-bottom:1px solid #A7A7A7;border-radius:0;background:#DCDCDF;-webkit-appearance:none;appearance:none;font-size:0}
+html.kg-free #Journal .kgs #menu_left .kgs-tg::before,html.kg-free #Journal .kgs #menu_left .kgs-tg::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:2px;margin:-1px 0 0 -8px;background:#222}
 html.kg-free #Journal .kgs #menu_left .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
 html.kg-free #Journal .kgs #menu_left li.kgs-l2 a{display:flex;align-items:center;min-height:44px;padding:7px 10px 7px 12px;margin:0 0 0 38px;border-bottom:1px solid #DDD;background:#fff;color:#222!important;text-decoration:none!important;font-size:14px;font-weight:400;line-height:1.5;word-break:auto-phrase}
 html.kg-free #Journal .kgs #menu_left li.kgs-l2+li.kgs-l1{margin-top:9px}
@@ -67,7 +67,7 @@ html.kg-free #Journal .kgs ol.kgs-steps .kgs-n s{display:none}
 
 /* 見本画像 */
 html.kg-free #Journal .kgs a.kgs-fig{display:block;margin:0 0 18px;padding:8px 8px 0;border:1px solid #D9D4DB;background:#fff;text-decoration:none!important}
-html.kg-free #Journal .kgs a.kgs-fig::after{content:"拡大して見る";display:block;margin:8px -8px 0;padding:12px 0 12px 20px;border-top:1px solid #D6D6D9;background:#F3F3F4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2341214B' stroke-width='1.6'%3E%3Ccircle cx='6.5' cy='6.5' r='4.7'/%3E%3Cpath d='M10 10l4.5 4.5M4.4 6.5h4.2M6.5 4.4v4.2'/%3E%3C/svg%3E") no-repeat calc(50% - 50px) 50%/16px;text-align:center;font-size:14px;font-weight:700;line-height:20px;color:#41214B}
+html.kg-free #Journal .kgs a.kgs-fig::after{content:"拡大して見る";display:block;margin:8px -8px 0;padding:12px 0 12px 20px;border-top:1px solid #D6D6D9;background:#F3F3F4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2334353A' stroke-width='1.6'%3E%3Ccircle cx='6.5' cy='6.5' r='4.7'/%3E%3Cpath d='M10 10l4.5 4.5M4.4 6.5h4.2M6.5 4.4v4.2'/%3E%3C/svg%3E") no-repeat calc(50% - 50px) 50%/16px;text-align:center;font-size:14px;font-weight:700;line-height:20px;color:#34353A}
 html.kg-free #Journal .kgs .kgs-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px;margin:0 0 22px}
 html.kg-free #Journal .kgs .kgs-grid>div{min-width:0}
 html.kg-free #Journal .kgs .kgs-grid h4.tuiki2,html.kg-free #Journal .kgs .kgs-grid h4:is(.m_choden2,.kgs-h4){margin:0 0 7px!important}
@@ -80,7 +80,7 @@ html.kg-free #Journal .kgs .kgs-grid a.kgs-fig::after{margin:5px -5px 0}
 html.kg-free #Journal .kgs .kgs-item{display:flex;flex-direction:column;margin:0 0 44px;padding:0 6px;scroll-margin-top:10px}
 html.kg-free #Journal .kgs .kgs-item>a.kgs-fig{order:0;margin:0 0 14px;padding:0;border:0;background:none}
 html.kg-free #Journal .kgs .kgs-item>a.kgs-fig img{padding:14px;border:1.5px solid #222;background:#fff}
-html.kg-free #Journal .kgs .kgs-item>a.kgs-fig::after{content:"画像を押すと大きく見られます";margin:5px 0 0;padding:0;border:0;background:none;font-size:12px;font-weight:400;line-height:1.5;text-align:right;color:#666}
+html.kg-free #Journal .kgs .kgs-item>a.kgs-fig::after{margin:7px 0 0 auto;padding:0 0 0 21px;width:max-content;border:0;background-color:transparent;background-position:0 50%;font-size:14px;line-height:20px;text-align:right;color:#34353A}
 html.kg-free #Journal .kgs .kgs-item>:is(h4.m_choden2,h4.tuiki2){order:1;margin:0 0 6px!important;padding:0!important;border:0!important;color:#1E1E1E!important;font-family:var(--kgs-got)!important;font-size:17px;font-weight:700;line-height:1.5}
 html.kg-free #Journal .kgs .kgs-item>ul.kgs-list{order:2;margin:0 0 12px;padding:0}
 html.kg-free #Journal .kgs .kgs-item>ul.kgs-list li{margin:0;padding:0;color:#4A4245}
@@ -94,7 +94,7 @@ html.kg-free #Journal .kgs table.kgs-spec td .kgs-tbd{color:#707070}
 html.kg-free #Journal .kgs :is(.kgs-list,.kgs-note)+.kgs-item,html.kg-free #Journal .kgs .kgs-list+a+.kgs-item{margin-top:28px}
 html.kg-free #Journal .kgs .kgs-item>a.kgs-tall{width:66%;align-self:center}
 html.kg-free #Journal .kgs .kgs-item>a.kgs-tall img{width:100%}
-html.kg-free #Journal .kgs .kgs-item>a.kgs-tall::after{text-align:center}
+html.kg-free #Journal .kgs .kgs-item>a.kgs-tall::after{margin-right:auto}
 
 /* 1章の導入（先方の支給画像 2026-12-15：和紙風の地・太い線・明朝の大見出し・中央ぞろえ・写真） */
 html.kg-free #Journal .kgs .kgs-intro{margin:0 calc(50% - 50vw) 18px;padding:24px 20px;background:#F4F4F3 url("https://koudengaeshi-sp.vercel.app/sp/img/kgs-washi.jpg") 0 0/240px 240px}
