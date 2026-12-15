@@ -35,11 +35,11 @@ html.kg-free #Journal .kgs #menu_left li.kgs-l2 a{min-height:46px;padding:8px 10
 html.kg-free #Journal .kgs #menu_left li a:active{background:var(--kgs-bg)}
 
 /* 見出し */
-html.kg-free #Journal .kgs h3.m_choden{margin:0 0 20px!important;padding:12px!important;border:0!important;background:#503A59!important;box-shadow:inset 0 0 0 3px #503A59,inset 0 0 0 4px rgba(255,255,255,.38);color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
-html.kg-free #Journal .kgs h3.m_choden .kgs-nb{white-space:nowrap}
-html.kg-free #Journal .kgs h3.m_choden small{display:block;font-size:12.5px;font-weight:400;line-height:1.6;margin-top:2px;opacity:.92}
-html.kg-free #Journal .kgs h4.m_choden2{margin:30px 0 14px!important;padding:0 0 7px 6px!important;border:0!important;border-bottom:1px solid #8E7A98!important;box-shadow:none;background:none!important;color:#2B2B2B!important;font-family:var(--kgs-min)!important;font-size:18px;font-weight:700;line-height:1.5}
-html.kg-free #Journal .kgs h3.m_choden+h4.m_choden2,html.kg-free #Journal .kgs h3.m_choden+a+h4.m_choden2{margin-top:0!important}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c){margin:0 0 20px!important;padding:12px!important;border:0!important;background:#503A59!important;box-shadow:inset 0 0 0 3px #503A59,inset 0 0 0 4px rgba(255,255,255,.38);color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c) .kgs-nb{white-space:nowrap}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c) small{display:block;font-size:12.5px;font-weight:400;line-height:1.6;margin-top:2px;opacity:.92}
+html.kg-free #Journal .kgs h4:is(.m_choden2,.kgs-h4){margin:30px 0 14px!important;padding:0 0 7px 6px!important;border:0!important;border-bottom:1px solid #8E7A98!important;box-shadow:none;background:none!important;color:#2B2B2B!important;font-family:var(--kgs-min)!important;font-size:18px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c)+h4:is(.m_choden2,.kgs-h4),html.kg-free #Journal .kgs h3:is(.m_choden,.title_c)+a+h4:is(.m_choden2,.kgs-h4){margin-top:0!important}
 html.kg-free #Journal .kgs h4.tuiki2{margin:22px 0 10px!important;padding:0 6px!important;border:0;color:var(--kgs-p)!important;font-size:15.5px;font-weight:700;line-height:1.6;font-family:var(--kgs-got)!important;background:none}
 
 /* 箇条書き・手順・補足 */
@@ -65,8 +65,8 @@ html.kg-free #Journal .kgs a.kgs-fig{display:block;margin:0 0 18px;padding:8px 8
 html.kg-free #Journal .kgs a.kgs-fig::after{content:"拡大して見る";display:block;margin:8px -8px 0;padding:12px 0 12px 20px;border-top:1px solid #C9BFCE;background:#F1ECF3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2341214B' stroke-width='1.6'%3E%3Ccircle cx='6.5' cy='6.5' r='4.7'/%3E%3Cpath d='M10 10l4.5 4.5M4.4 6.5h4.2M6.5 4.4v4.2'/%3E%3C/svg%3E") no-repeat calc(50% - 50px) 50%/16px;text-align:center;font-size:14px;font-weight:700;line-height:20px;color:#41214B}
 html.kg-free #Journal .kgs .kgs-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 10px;margin:0 0 22px}
 html.kg-free #Journal .kgs .kgs-grid>div{min-width:0}
-html.kg-free #Journal .kgs .kgs-grid h4.tuiki2,html.kg-free #Journal .kgs .kgs-grid h4.m_choden2{margin:0 0 7px!important}
-html.kg-free #Journal .kgs .kgs-grid h4.m_choden2{font-size:16px;padding:0 0 5px 2px!important}
+html.kg-free #Journal .kgs .kgs-grid h4.tuiki2,html.kg-free #Journal .kgs .kgs-grid h4:is(.m_choden2,.kgs-h4){margin:0 0 7px!important}
+html.kg-free #Journal .kgs .kgs-grid h4:is(.m_choden2,.kgs-h4){font-size:16px;padding:0 0 5px 2px!important}
 html.kg-free #Journal .kgs .kgs-grid h4.tuiki2{padding:0!important}
 html.kg-free #Journal .kgs .kgs-grid a.kgs-fig{margin:0;padding:5px 5px 0}
 html.kg-free #Journal .kgs .kgs-grid a.kgs-fig::after{margin:5px -5px 0}
@@ -78,7 +78,7 @@ html.kg-free #Journal .kgs .kgs-nosi a{display:block}
 html.kg-free #Journal .kgs .kgs-nosi img{aspect-ratio:320/270;object-fit:cover}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-hl img{object-position:0 0}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-hr img{object-position:100% 0}
-html.kg-free #Journal .kgs .kgs-nosi h4.m_choden2{margin:12px 10px 8px!important;padding:0 0 6px!important;font-size:16.5px;text-align:center;border-bottom-color:var(--kgs-line)!important}
+html.kg-free #Journal .kgs .kgs-nosi h4:is(.m_choden2,.kgs-h4){margin:12px 10px 8px!important;padding:0 0 6px!important;font-size:16.5px;text-align:center;border-bottom-color:var(--kgs-line)!important}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-tx{margin:0;padding:0 10px 12px;background:none;border:0;font-size:14.5px;line-height:1.7;color:#222}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-tx br.kgs-pc{display:none}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-tx span{display:block}
@@ -110,6 +110,36 @@ html.kg-free #Journal .kgs .kgs-nosi img{width:72%;margin:0 auto}
 html.kg-free #Journal .kgs .kgs-nosi .kgs-tx{font-size:15.5px}
 }
 
+/* スマホだけ・PCだけの部品 */
+html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
+html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
+
+/* 一覧（お支払い方法）：はじめの2つは横並び */
+html.kg-free #Journal .kgs .kgs-pay #menumokuji{letter-spacing:.06em;text-indent:0}
+html.kg-free #Journal .kgs .kgs-pay #menu_left ul{display:grid;grid-template-columns:1fr 1fr}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li{grid-column:1/-1}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half{grid-column:auto}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half+li.kgs-half{border-left:1px solid #E9E3EC}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a{padding:9px 24px 9px 12px;font-size:15px;word-break:keep-all}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a::after{right:12px}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li a{height:100%}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li:not(.kgs-half) a{word-break:auto-phrase}
+
+/* 注意事項の枠 */
+html.kg-free #Journal .kgs .kgs-frame{margin:0 0 20px;padding:13px 15px;border:1px solid #8E7A98;background:#fff;font-size:15.5px;line-height:1.8;color:#222}
+html.kg-free #Journal .kgs .kgs-frame span{display:block}
+html.kg-free #Journal .kgs .kgs-frame span+span{margin-top:6px}
+html.kg-free #Journal .kgs .kgs-frame>br{display:none}
+
+/* もとの大きさのまま中央に置く画像 */
+html.kg-free #Journal .kgs .kgs-mid{margin:0 0 20px;text-align:center}
+html.kg-free #Journal .kgs .kgs-mid a{display:inline-block}
+html.kg-free #Journal .kgs .kgs-mid img{display:inline-block;width:auto;max-width:100%}
+
+/* 見出しつきの手順 */
+html.kg-free #Journal .kgs ol.kgs-steps li>b{display:block;color:var(--kgs-p);margin:0 0 3px;line-height:1.6;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs ol.kgs-steps li>span{display:block;margin:0 0 4px}
+
 /* ページトップへ */
 html.kg-free #Journal .kgs .kgs-up{margin:14px 0 34px!important;text-align:right}
 html.kg-free #Journal .kgs .kgs-up a{display:inline-block;padding:11px 18px;border:1px solid #9C8BA5;background:#fff;color:#41214B!important;font-size:14px;font-weight:700;line-height:20px;text-decoration:none!important}
@@ -125,6 +155,10 @@ html.kg-free #Journal .kgs .kgs-up a::before{content:"";display:inline-block;wid
 .kgs .kgs-nosi .kgs-tx span{display:block;line-height:1.9}
 .kgs .kgs-nosi .kgs-tx{margin:0 0 30px}
 .kgs .kgs-note{margin:0 0 30px;line-height:1.7}
-.kgs h3.m_choden small{font-size:inherit;font-weight:inherit}
+.kgs h3:is(.m_choden,.title_c) small{font-size:inherit;font-weight:inherit}
 .kgs .kgs-flow{margin:0 0 1.7em;line-height:1.7}
+.kgs .kgs-sponly{display:none}
+.kgs .kgs-frame,.kgs .kgs-mid{margin:0 0 1.7em;line-height:1.7}
+.kgs .kgs-frame span{display:block}
+.kgs-payb p{margin:0 0 1.2em;line-height:1.7}
 }

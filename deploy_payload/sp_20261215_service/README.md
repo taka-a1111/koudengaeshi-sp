@@ -17,3 +17,10 @@
 - 見本: /sp/aisatsu2.html、/sp/noshi2.html（第1版は /sp/aisatsu.html、/sp/noshi.html に残す）
 - kgs.css・kgs.js・body_*.html・build.py は第2版。第1版の控えは *_v1.*
 - 変更: 本文16px・濃い文字、押す所は高さ44px以上、目次の小項目は「開く」で開閉、帯見出しの色を少し明るく（内側の白い線は高崎さんの希望で第1版から残す）、小見出しの左の線をやめて下線に、通信欄の枠は左線だけ、包装の順番の箱をなくした、374px以下ではかけ紙の種類を1列に、縦長の見本画像を小さく
+
+## お支払い方法・お客様の声（12/15 追加）
+- 見本：sp/oshiharai.html（entries/3）、sp/koe.html（/SHOP/rating_list.html）
+- build_b.py：見本の生成、check_b.py：文章の照合と表示の点検、body_entries3.html：お支払い方法の本文
+- kgr.css・kgr.js：お客様の声だけのデザイン。本番では head追記に入れる。クラス kg-rev は rating_list のURLのときだけ付く（スマホ幅だけ）
+- 平均点は data-avg（ヘッダ＞お店ページ）、件数は一覧に出ている実数
+- kgs.css に お支払い方法用の部品（一覧・注意事項の枠・見出しつきの手順）を足した
