@@ -1,7 +1,7 @@
 import re, sys
 from urllib.parse import urljoin
 HOST = 'https://koudengaesi-e-shop.net'
-BUILD = 'kgs-sample 2026-12-15 v4b'
+BUILD = 'kgs-sample 2026-12-16 v5'
 UP = '<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>\n'
 
 def fig(href, src, alt, title=None):
@@ -56,7 +56,7 @@ A += '<div class="kgs-intro">\n' + h3('aisatsu1', '１．香典返しの挨拶�
 <p>そのため当店では挨拶状の品質や文面に特にこだわっております。</p>
 <p>近年のネットショップでは挨拶状が指定できない、オーダーメイド作成は有料の店舗様が多くありますが、当店では様々なご用途に合わせた挨拶状17種類、宗教別・お名前入りの挨拶状も無料で承っております。</p>
 <p>お世話になった方々へ感謝の思いをお伝えできるよう、専門スタッフが心を込めてお手伝いいたします。</p>
-<div class="kgs-photo kgs-sponly" style="display:none"><img alt="" src="/pic-labo/housho-2018-1030.jpg" width="630" height="330"></div>
+<div class="kgs-photo kgs-sponly" style="display:none"><img alt="" src="https://koudengaeshi-sp.vercel.app/sp/img/housho-photo.jpg" width="1159" height="609"></div>
 </div>
 ''' + UP
 A += '<a name="teikei"></a>\n' + h3('aisatsu13', '２．カードタイプ定型文挨拶状')
@@ -64,10 +64,10 @@ A += lst(['カードタイプ定型文挨拶状は、故人名や差出人様の
 A += item(h4('aisatsu35','（１）定型文挨拶状（小）香典返し用') + lst(['葬儀・通夜に弔問に来られた方への香典返しの挨拶状です。',pc('閉じた状態で縦12cm×横7.5cm、開いた状態で縦12×横15cmの大きさとなります。')]) + fig('/image/aisatu/card01_1000.png','/image/aisatu/card01.png','カードタイプ香典返し挨拶状','カードタイプ見本'), '香典返し（葬儀・通夜に弔問に来られた方へ）', S_S)
 A += item(h4('aisatsu36','（２）定型文挨拶状（大）香典返し用') + lst(['葬儀・通夜に弔問に来られた方、来られていない方への両方に使える香典返しの挨拶状です。',pc('閉じた状態で縦21cm×横10.5cm、開いた状態で縦21×横17cmの大きさとなります。')]) + card('card-koden-teikei_2020.jpg','香典返し用挨拶状'), '香典返し（弔問に来られた方・来られていない方の両方）', S_L)
 A += item(h4('aisatsu37','（３）定型文挨拶状（大）法事用') + lst(['四十九日法要や一周忌法要などの法事の際に、お香典やお供え物、供花をいただいた方への挨拶状です。']) + card('card-hoji-teikei_2020.jpg','法事用挨拶状'), '法事（四十九日法要・一周忌法要など）', S_L)
-A += item(h4('aisatsu38','（４）香典返し・お礼が遅れた場合用') + lst(['香典返しのお礼が遅れた場合の挨拶状です。']) + pick('香典返し・お礼が遅れた場合用') + card('card-koden-teikei_oreigaokureta.jpg','香典返し・お礼が遅れた場合'), '香典返し（お礼が遅れた場合）', TBD)
-A += item(h4('aisatsu39','（５）法事・お礼が遅れた場合用') + lst(['法事の際にお香典やお供え物、供花などをいただいた方へのお礼が遅れた場合の挨拶状です。']) + pick('法事・お礼が遅れた場合用') + card('card-koden-teikei_oreigaokureta_houji.jpg','法事用・お礼が遅れた場合','法事・お礼が遅れた場合'), '法事（お礼が遅れた場合）', TBD)
-A += item(h4('aisatsu40','（６）香典返し・家族葬用') + lst(['何らかの理由で葬儀・通夜を家族葬や近親者のみで小規模にて行った場合の香典返しの挨拶状です。']) + pick('香典返し・家族葬用') + card('card-koden-teikei_kinsinsyanomi.jpg','香典返し家族葬用','香典返し・家族葬用'), '香典返し（家族葬・近親者のみの葬儀）', TBD)
-A += item(h4('aisatsu41','（７）法事・小規模用') + lst(['何らかの理由で法事を近親者のみで小規模で行った場合の挨拶状です。']) + pick('法事・小規模用') + card('card-koden-teikei_kinsinsyanomi_houji.jpg','法事・小規模用'), '法事（近親者のみの小規模な法事）', TBD) + UP
+A += item(h4('aisatsu38','（４）香典返し・お礼が遅れた場合用') + lst(['香典返しのお礼が遅れた場合の挨拶状です。']) + card('card-koden-teikei_oreigaokureta.jpg','香典返し・お礼が遅れた場合'), '香典返し（お礼が遅れた場合）', TBD)
+A += item(h4('aisatsu39','（５）法事・お礼が遅れた場合用') + lst(['法事の際にお香典やお供え物、供花などをいただいた方へのお礼が遅れた場合の挨拶状です。']) + card('card-koden-teikei_oreigaokureta_houji.jpg','法事用・お礼が遅れた場合','法事・お礼が遅れた場合'), '法事（お礼が遅れた場合）', TBD)
+A += item(h4('aisatsu40','（６）香典返し・家族葬用') + lst(['何らかの理由で葬儀・通夜を家族葬や近親者のみで小規模にて行った場合の香典返しの挨拶状です。']) + card('card-koden-teikei_kinsinsyanomi.jpg','香典返し家族葬用','香典返し・家族葬用'), '香典返し（家族葬・近親者のみの葬儀）', TBD)
+A += item(h4('aisatsu41','（７）法事・小規模用') + lst(['何らかの理由で法事を近親者のみで小規模で行った場合の挨拶状です。']) + card('card-koden-teikei_kinsinsyanomi_houji.jpg','法事・小規模用'), '法事（近親者のみの小規模な法事）', TBD) + UP
 A += h3('aisatsu16','３．カードタイプ宗教別・名前入り挨拶状')
 A += lst(['カードタイプ宗教別・名前入り挨拶状は、<b>四十九日の別名や一周忌などの法要名、宗教ごとに選択でき、故人名や差出人様名、年月を記入できます</b>。','以下の赤枠の部分が変更可能な箇所となります。宗教別に文面に違いがございます。','<b>仏教は戒名、神道は諡（おくりな）、キリスト教は洗礼名（クリスチャンネーム）などを追記できます</b>。ご希望の場合はご注文時にご連絡ください。','閉じた状態で縦21cm×横10.5cm、開いた状態で縦21×横17cmの大きさとなります。'])
 A += h4('aisatsu17','（１）仏教') + '<div class="kgs-grid">\n' + ''.join('<div>' + sub('▼ ' + t) + card(f, t + '用挨拶状') + '</div>\n' for t, f in [('四十九日','card-sijyu_2020.jpg'),('満中陰志','card-manchu_2020.jpg'),('忌明志','card-kiake_2020.jpg'),('七七日忌','card-77_2020.jpg')]) + '</div>\n'
@@ -78,11 +78,12 @@ A += h3('aisatsu20','４．カタログギフト専用定型文挨拶状')
 A += lst(['カタログギフトには、カタログギフト専用の文言を入れたカードタイプ挨拶状として、香典返し用と法要・法事用の2種類の挨拶状をご用意しております。'])
 A += item('<a id="aisatsu21" name="aisatsu21"></a>\n' + sub('<span class="kgs-pconly">▼</span>香典返し用（ご霊前のお礼）') + lst(['葬儀・通夜に弔問に来られた方と来られていない方への両方に使える香典返しの挨拶状です。']) + fig('/image/aisatu/card-2reizen.jpg','/image/aisatu/card-2reizen.jpg','香典返し用挨拶状（ご霊前のお礼）','香典返し用（ご霊前のお礼）').replace('class="kgs-fig"','class="kgs-fig kgs-tall"'), '香典返し（ご霊前のお礼）', '縦21cm×横17cm')
 A += item('<a id="aisatsu22" name="aisatsu22"></a>\n' + sub('<span class="kgs-pconly">▼ </span>法要・法事用') + lst(['法要・法事に参列された方と参列されていない方の両方に使える挨拶状です。']) + fig('/image/aisatu/card-3houyou.jpg','/image/aisatu/card-3houyou.jpg','法要・法事用挨拶状','法要・法事用').replace('class="kgs-fig"','class="kgs-fig kgs-tall"'), '法要・法事', '縦21cm×横17cm') + UP
-A += h3('aisatsu3','５．奉書タイプ定型文挨拶状') + '<a id="aisatsu4" name="aisatsu4"></a>\n' + card('housho-2018-1030.jpg','香典返し　奉書タイプ挨拶状')
-A += lst(['和紙調の奉書に印刷し、封筒にお入れいたします。','定型文挨拶状は、故人名や差出人様の記載がない一般的な挨拶状になります。','宗教を問わずお使いいただけます。']) + ask('奉書タイプ・法事用')
-A += item('<a id="aisatsu6" name="aisatsu6"></a>\n' + sub('<span class="kgs-pconly">▼ </span>法事用挨拶状') + fig('/image/aisatu/teikei_houji.gif','/image/aisatu/teikei_houji.gif','法事用挨拶状'), '法事', TBD) + '<a name="original"></a>\n<a id="aisatsu7" name="aisatsu7"></a>\n' + UP
-A += h3('aisatsu23','６．挨拶状に関する備考<small>（オリジナル文、挨拶状の追加、自作の挨拶状など）</small>')
-A += lst(['カードタイプの挨拶状は<b>行数の変更を伴わない修正前後各5文字以内の修正は無料で対応可能</b>です。ご注文時にご希望内容をご相談ください。','カードタイプの挨拶状（大）は、ご希望に応じて文章を修正したり、全文をオリジナルの内容で作成することができます。その場合は、完全自由文として有料（３，３００円・税込）にて承ります。商品個数を超える追加分の挨拶状は１枚２２０円（税込）にて承ります。挨拶状の料金はカート上に表示されませんので、後ほどメールにてご連絡いたします。','挨拶状は商品１個につき１枚まで無料で、追加分の挨拶状は１枚２２０円（税込）にて承ります。','挨拶状の追加枚数は、商品個数の２分の１までとさせていただきます。(例：商品点数が１０個の場合、追加分の挨拶状は５枚まで）','挨拶状の送料はお届け先にご注文の商品と同梱できる場合は無料です。挨拶状のみを配送する場合は送料及び事務手数料として1件あたり７１５円（北海道・沖縄県１，６５０円）をご負担いただきます。','ご自身で作成した自作の挨拶状やメッセージカード等の同梱も無料にて承ります。同梱方法につきましては後ほどメールにてご連絡いたします。'], ' kgs-rule') + UP
+# 奉書：支給写真（60161112）と文の見本を1か所でスライド（先方の指示 2026-12-16 00:54）
+HP = 'https://koudengaeshi-sp.vercel.app/sp/img/housho-photo.jpg'
+A += h3('aisatsu3','５．奉書タイプ定型文挨拶状') + '<a id="aisatsu4" name="aisatsu4"></a>\n<div class="kgs-item">\n<a id="aisatsu6" name="aisatsu6"></a>\n<div class="kgs-slide"><div class="kgs-track">\n' + fig(HP, HP, '香典返し　奉書タイプ挨拶状') + fig('/image/aisatu/teikei_houji.gif','/image/aisatu/teikei_houji.gif','法事用挨拶状') + '</div></div>\n'
+A += sub('<span class="kgs-pconly">▼ </span>法事用挨拶状') + lst([pc('和紙調の奉書に印刷し、封筒にお入れいたします。')]) + spec('法事','宗教を問わずお使いいただけます','和紙調の奉書に印刷し、封筒にお入れいたします。').replace('サイズ','仕様') + ask('奉書タイプ・法事用') + '</div>\n<a name="original"></a>\n<a id="aisatsu7" name="aisatsu7"></a>\n' + UP
+A += '<div class="kgs-acc">\n' + h3('aisatsu23','<i class="kgs-no" data-n="6">６．</i><span class="kgs-ht">挨拶状に関する備考<small>（オリジナル文、挨拶状の追加、自作の挨拶状など）</small></span>') + '<div class="kgs-accb">\n'
+A += lst(['カードタイプの挨拶状は<b>行数の変更を伴わない修正前後各5文字以内の修正は無料で対応可能</b>です。ご注文時にご希望内容をご相談ください。','カードタイプの挨拶状（大）は、ご希望に応じて文章を修正したり、全文をオリジナルの内容で作成することができます。その場合は、完全自由文として有料（３，３００円・税込）にて承ります。商品個数を超える追加分の挨拶状は１枚２２０円（税込）にて承ります。挨拶状の料金はカート上に表示されませんので、後ほどメールにてご連絡いたします。','挨拶状は商品１個につき１枚まで無料で、追加分の挨拶状は１枚２２０円（税込）にて承ります。','挨拶状の追加枚数は、商品個数の２分の１までとさせていただきます。(例：商品点数が１０個の場合、追加分の挨拶状は５枚まで）','挨拶状の送料はお届け先にご注文の商品と同梱できる場合は無料です。挨拶状のみを配送する場合は送料及び事務手数料として1件あたり７１５円（北海道・沖縄県１，６５０円）をご負担いただきます。','ご自身で作成した自作の挨拶状やメッセージカード等の同梱も無料にて承ります。同梱方法につきましては後ほどメールにてご連絡いたします。'], ' kgs-rule') + '</div>\n</div>\n' + UP
 
 # ---------------- のし・包装紙 ----------------
 E31, E36 = HOST + '/hpgen/HPB/entries/31.html', HOST + '/hpgen/HPB/entries/36.html'
@@ -129,7 +130,7 @@ for n in BODY: BODY[n] = '<div class="free kgs">\n' + BODY[n] + '</div>\n'
 
 if __name__ == '__main__':
     css, js = open('src/kgs.css').read(), open('src/kgs.js').read()
-    out = {31: 'aisatsu4.html'}   # のし・包装紙は先方の感想を受けてから作り直す
+    out = {31: 'aisatsu5.html'}   # のし・包装紙は先方の感想を受けてから作り直す
     for n, f in out.items():
         assert all(len(re.findall(r'<%s\b' % t, BODY[n])) == len(re.findall(r'</%s>' % t, BODY[n])) for t in ('div','ul','ol','li','a','h3','h4','p','span','table','tr','td','th','b','i')), f
         t = open(f'e{n}.html', encoding='utf-8').read().replace('\r\n', '\n')
@@ -148,7 +149,7 @@ if __name__ == '__main__':
         t = re.sub(r'url\((["\']?)(/(?!/)[^)"\']*)', lambda m: f'url({m[1]}{HOST}{m[2]}', t)
         # 見本どうしを行き来できるようにする
         s = t.index('<div class="free kgs">'); e = t.index('<div class="state_r">')
-        t = t[:s] + t[s:e].replace(E31, 'aisatsu4.html') + t[e:]
+        t = t[:s] + t[s:e].replace(E31, 'aisatsu5.html') + t[e:]
         head = f'<!-- BUILD: {BUILD} -->\n<meta name="robots" content="noindex,nofollow">\n<script>window.dataLayer=[];window.gtag=function(){{}};window.ytag=function(){{}};window.yjDataLayer=[];window.ga=function(){{}};document.documentElement.classList.add("kg-sub","kg-free");</script>\n'
         t = t.replace('<head>', '<head>\n' + head, 1)
         i = t.index('</head>')

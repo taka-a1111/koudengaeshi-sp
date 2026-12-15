@@ -9,6 +9,8 @@
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   var w=t1.textContent.trim().split('　');
   if(w.length===2){t1.textContent='';t1.appendChild(el('span','kgr-t1',w[0]));t1.appendChild(el('span','kgr-t2',w[1]));}
+  /* 上部の満足度の画像（支給 2026-12-16。数字は先方が管理） */
+  var tp=el('img','kgr-top');tp.alt='お客様満足度99%　当サイト★3以上のお客様の割合（2026/12/15現在）';tp.width=1482;tp.height=565;tp.src='https://koudengaeshi-sp.vercel.app/sp/img/review-99.jpg';t1.parentNode.insertBefore(tp,t1.nextSibling);
   var top=m.querySelector('.pageNav_top .pageL'),bot=m.querySelector('.pageNav .pageL');
   var c=top&&top.textContent.match(/(\d+)件\s*[～〜~]\s*(\d+)件（全(\d+)件）/);
   /* 平均点は data-avg（PC版トップと同じ値）、件数は一覧に出ている実数 */
@@ -16,7 +18,7 @@
   if(c&&a>0&&a<=5){var s=el('div','kgr-sum');s.appendChild(el('span','kgr-avg',a.toFixed(2)));
    var st=el('span','kgr-st'),f=el('i');st.setAttribute('role','img');st.setAttribute('aria-label','5点中'+a.toFixed(2)+'点');
    f.style.width=(a/5*100)+'%';st.appendChild(f);s.appendChild(st);s.appendChild(el('span','kgr-cnt',c[3]+'件'));
-   t1.parentNode.insertBefore(s,t1.nextSibling);}
+   t1.parentNode.insertBefore(s,tp.nextSibling);}
   [].forEach.call(m.querySelectorAll('.reviewTxt ul li'),function(l){if(l.querySelector('img'))return;
    if(/^投稿日/.test(l.textContent.trim())){l.className+=' kgr-date';l.textContent=l.textContent.trim().replace(/^投稿日：/,'');}else l.className+=' kgr-name';});
   [].forEach.call(m.querySelectorAll('.ttlArea'),function(t){if(!t.textContent.trim())t.className+=' kgr-hide';});

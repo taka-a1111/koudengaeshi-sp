@@ -1,7 +1,7 @@
 import re, sys
 import build as B
 from build import HOST, UP, fig
-BUILD='kgs-sample 2026-12-15h'
+BUILD='kgs-sample 2026-12-16 koe2'
 def h3(i,t): return f'<a name="{i}" id="{i}"></a>\n<h3 class="title_c">{t}</h3>\n'
 def h4(t): return f'<h4 class="kgs-h4">{t}</h4>\n'
 def frame(*x): return '<div class="kgs-frame">'+''.join(f'<span>{y}</span>' for y in x)+'</div>\n'
@@ -36,10 +36,10 @@ P+=frame('※当店からの領収書発行をご希望の場合は、電子デ�
 P+=h4('▼コンビニでの領収書の印刷方法'.replace('▼',''))+'<p>PDFファイルの領収書は以下のようにコンビニで印刷が可能です。<br>以下の例は、セブンイレブンです。</p>\n<p><a href="https://www.printing.ne.jp/support/lite/index.html">ネットプリント</a></p>\n<p>上記のURLより、以下のような手順で進めてください。<br>予約番号が発行されましたら、その番号を持ってセブンイレブンで印刷してください。</p>\n'
 P+=steps(['今すぐファイル登録','利用を開始する','普通紙にプリント','ファイルをアップロード','登録する','予約番号を控える','コンビニでプリント'])+'<p>なお、他のコンビニでも同様の手順でプリントが可能です。<br><a href="https://networkprint.ne.jp/Lite/start?lang=jajp">ファミリーマート・ローソンのネットワークプリントサービス</a></p>\n'+UP
 P='<div class="free kgs kgs-payb">\n'+P+'</div>\n'
-BAD=re.compile(r'gtag|googletagmanager|google-analytics|_gaq|ytag|yjDataLayer|s\.yimg\.jp|ec-optimizer|ExpSc|ExpSid|estore_beacon|esShopKey|ie7-js',re.I)
+BAD=re.compile(r'gtag|TRACKING/tracking\.php|googletagmanager|google-analytics|_gaq|ytag|yjDataLayer|s\.yimg\.jp|ec-optimizer|ExpSc|ExpSid|estore_beacon|esShopKey|ie7-js',re.I)
 def page(src,out,cls,body=None,css='',js='',extra=''):
     t=open(src,encoding='utf-8').read().replace('\r\n','\n')
-    for tag in('script','noscript'): t=re.sub(r'<%s\b[^>]*>.*?</%s>'%(tag,tag),lambda m:'' if BAD.search(m[0]) else m[0],t,flags=re.S)
+    for tag in('script','noscript'): t=re.sub(r'<%s\b[^>]*>.*?</%s>'%(tag,tag),lambda m:'' if BAD.search(m[0]) else m[0],t,flags=re.S|re.I)
     if body:
         s=t.index('<div class="journal-cont">')+len('<div class="journal-cont">'); e=t.index('<div class="state_r">'); t=t[:s]+'\n'+body+'</div>\n\n    '+t[e:]
     t=re.sub(r'(\b(?:src|href|action|data-src|poster)\s*=\s*["\'])\s*(/(?!/)[^"\']*)',lambda m:m[1]+HOST+m[2],t)
@@ -56,6 +56,6 @@ var f=document.forms.REVIEWLIST;if(f){f.submit=n;window.changePage=n;}window.est
 if __name__=='__main__':
     for x in ('div','ol','li','a','h3','h4','p','span','b','i'): assert len(re.findall(r'<%s\b'%x,P))==len(re.findall(r'</%s>'%x,P)),x
     rd=lambda f:open('src/'+f,encoding='utf-8').read()
-    page('e3.html','oshiharai.html','"kg-sub","kg-free"',P,rd('kgs.css'),rd('kgs.js'))
-    page('erl.html','koe.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
+    if len(sys.argv)>1: page('e3.html','oshiharai.html','"kg-sub","kg-free"',P,rd('kgs.css'),rd('kgs.js'))
+    page('erl.html','koe2.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
     open('src/body_entries3.html','w',encoding='utf-8').write(P)

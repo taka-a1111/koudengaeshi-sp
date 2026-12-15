@@ -13,7 +13,7 @@ def txt(f,fix=None):
     ids={a.get('id') or a.get('name') for a in s.select('a[id],a[name]')}
     im=sorted(x['src'].strip().split('/')[-1] for x in s.select('img')); ln=sorted(re.sub(r'\s','',a['href']).split('/')[-1] for a in s.select('a[href]'))
     return re.sub(r'\s|　','',s.get_text()),ids,im,ln
-for a,b in (('e31.html','aisatsu4.html'),):
+for a,b in (('e31.html','aisatsu5.html'),):
     x,y=txt(a),txt(b); print(a,len(x[0]),b,len(y[0]))
     for o in difflib.SequenceMatcher(None,x[0],y[0],autojunk=False).get_opcodes():
         if o[0]!='equal': print('  ',o[0],repr(x[0][o[1]:o[2]]),'->',repr(y[0][o[3]:o[4]]),'| 前:',x[0][max(0,o[1]-12):o[1]])
