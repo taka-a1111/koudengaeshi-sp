@@ -19,6 +19,7 @@
    t1.parentNode.insertBefore(s,t1.nextSibling);}
   [].forEach.call(m.querySelectorAll('.reviewTxt ul li'),function(l){if(l.querySelector('img'))return;
    if(/^投稿日/.test(l.textContent.trim())){l.className+=' kgr-date';l.textContent=l.textContent.trim().replace(/^投稿日：/,'');}else l.className+=' kgr-name';});
+  [].forEach.call(m.querySelectorAll('.ttlArea'),function(t){if(!t.textContent.trim())t.className+=' kgr-hide';});
   if(c){var tx=c[1]+'～'+c[2]+'件（全'+c[3]+'件）';
    var keep=el('div','kgr-hide');while(top.firstChild)keep.appendChild(top.firstChild);top.appendChild(el('span','kgr-nb',c[1]+'～'+c[2]+'件'));top.appendChild(el('span','kgr-nb','（全'+c[3]+'件）'));top.appendChild(keep);
    if(bot){var fm=bot.querySelector('form'),n=el('div','kgr-pg'),v=el('div','kgr-pg kgr-mv'),u=el('div','kgr-pg kgr-sub');

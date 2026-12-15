@@ -114,19 +114,12 @@ html.kg-free #Journal .kgs .kgs-nosi .kgs-tx{font-size:15.5px}
 html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
 html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
 
-/* 一覧（お支払い方法）：はじめの2つは横並び */
+/* 一覧（お支払い方法） */
 html.kg-free #Journal .kgs .kgs-pay #menumokuji{letter-spacing:.06em;text-indent:0}
-html.kg-free #Journal .kgs .kgs-pay #menu_left ul{display:grid;grid-template-columns:1fr 1fr}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li{grid-column:1/-1}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half{grid-column:auto}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half+li.kgs-half{border-left:1px solid #E9E3EC}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a{padding:9px 24px 9px 12px;font-size:15px;word-break:keep-all}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a::after{right:12px}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li a{height:100%}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li:not(.kgs-half) a{word-break:auto-phrase}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li a{word-break:auto-phrase}
 
 /* 注意事項の枠 */
-html.kg-free #Journal .kgs .kgs-frame{margin:0 0 20px;padding:13px 15px;border:1px solid #8E7A98;background:#fff;font-size:15.5px;line-height:1.8;color:#222}
+html.kg-free #Journal .kgs .kgs-frame{margin:0 0 20px;padding:13px 15px;border:1px solid #8E7A98;background:#FAF7FB;font-size:16px;line-height:1.8;color:#222}
 html.kg-free #Journal .kgs .kgs-frame span{display:block}
 html.kg-free #Journal .kgs .kgs-frame span+span{margin-top:6px}
 html.kg-free #Journal .kgs .kgs-frame>br{display:none}
@@ -137,8 +130,9 @@ html.kg-free #Journal .kgs .kgs-mid a{display:inline-block}
 html.kg-free #Journal .kgs .kgs-mid img{display:inline-block;width:auto;max-width:100%}
 
 /* 見出しつきの手順 */
-html.kg-free #Journal .kgs ol.kgs-steps li>b{display:block;color:var(--kgs-p);margin:0 0 3px;line-height:1.6;text-wrap:balance;word-break:auto-phrase}
-html.kg-free #Journal .kgs ol.kgs-steps li>span{display:block;margin:0 0 4px}
+html.kg-free #Journal .kgs ol.kgs-steps li>b{display:block;color:var(--kgs-p);margin:0 0 6px;line-height:1.6;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs ol.kgs-steps li>span{display:block;margin:0 0 5px}
+html.kg-free #Journal .kgs ol.kgs-steps li:has(>b) .kgs-n{align-items:flex-start;padding-top:15px}
 
 /* ページトップへ */
 html.kg-free #Journal .kgs .kgs-up{margin:14px 0 34px!important;text-align:right}

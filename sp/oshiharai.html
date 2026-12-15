@@ -16,7 +16,7 @@
 
 <html lang="ja">
 <head>
-<!-- BUILD: kgs-sample 2026-12-15g -->
+<!-- BUILD: kgs-sample 2026-12-15h -->
 <meta name="robots" content="noindex,nofollow">
 <script>window.dataLayer=[];window.gtag=function(){};window.ytag=function(){};window.yjDataLayer=[];window.ga=function(){};document.documentElement.classList.add("kg-sub","kg-free");</script>
 
@@ -3211,19 +3211,12 @@ html.kg-free #Journal .kgs .kgs-nosi .kgs-tx{font-size:15.5px}
 html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
 html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
 
-/* 一覧（お支払い方法）：はじめの2つは横並び */
+/* 一覧（お支払い方法） */
 html.kg-free #Journal .kgs .kgs-pay #menumokuji{letter-spacing:.06em;text-indent:0}
-html.kg-free #Journal .kgs .kgs-pay #menu_left ul{display:grid;grid-template-columns:1fr 1fr}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li{grid-column:1/-1}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half{grid-column:auto}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half+li.kgs-half{border-left:1px solid #E9E3EC}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a{padding:9px 24px 9px 12px;font-size:15px;word-break:keep-all}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li.kgs-half a::after{right:12px}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li a{height:100%}
-html.kg-free #Journal .kgs .kgs-pay #menu_left li:not(.kgs-half) a{word-break:auto-phrase}
+html.kg-free #Journal .kgs .kgs-pay #menu_left li a{word-break:auto-phrase}
 
 /* 注意事項の枠 */
-html.kg-free #Journal .kgs .kgs-frame{margin:0 0 20px;padding:13px 15px;border:1px solid #8E7A98;background:#fff;font-size:15.5px;line-height:1.8;color:#222}
+html.kg-free #Journal .kgs .kgs-frame{margin:0 0 20px;padding:13px 15px;border:1px solid #8E7A98;background:#FAF7FB;font-size:16px;line-height:1.8;color:#222}
 html.kg-free #Journal .kgs .kgs-frame span{display:block}
 html.kg-free #Journal .kgs .kgs-frame span+span{margin-top:6px}
 html.kg-free #Journal .kgs .kgs-frame>br{display:none}
@@ -3234,8 +3227,9 @@ html.kg-free #Journal .kgs .kgs-mid a{display:inline-block}
 html.kg-free #Journal .kgs .kgs-mid img{display:inline-block;width:auto;max-width:100%}
 
 /* 見出しつきの手順 */
-html.kg-free #Journal .kgs ol.kgs-steps li>b{display:block;color:var(--kgs-p);margin:0 0 3px;line-height:1.6;text-wrap:balance;word-break:auto-phrase}
-html.kg-free #Journal .kgs ol.kgs-steps li>span{display:block;margin:0 0 4px}
+html.kg-free #Journal .kgs ol.kgs-steps li>b{display:block;color:var(--kgs-p);margin:0 0 6px;line-height:1.6;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs ol.kgs-steps li>span{display:block;margin:0 0 5px}
+html.kg-free #Journal .kgs ol.kgs-steps li:has(>b) .kgs-n{align-items:flex-start;padding-top:15px}
 
 /* ページトップへ */
 html.kg-free #Journal .kgs .kgs-up{margin:14px 0 34px!important;text-align:right}
@@ -3522,8 +3516,8 @@ function goWishList() {
 <div id="menumokuji"><span class="kgs-pconly">目次</span><span class="kgs-sponly" style="display:none">お支払い方法の一覧</span></div>
 <div id="menu_left">
 <ul>
-<li class="kgs-l1 kgs-half"><a href="#manner1">銀行振込</a></li>
-<li class="kgs-l1 kgs-half"><a href="#manner3">クレジットカード<wbr>決済</a></li>
+<li class="kgs-l1"><a href="#manner1">銀行振込</a></li>
+<li class="kgs-l1"><a href="#manner3">クレジットカード決済</a></li>
 <li class="kgs-l1"><a href="#manner4">コンビニ(番号端末式)・銀行ATM・ネットバンキング決済</a></li>
 <li class="kgs-l1"><a href="#manner5">エクセル・FAX・お電話でご注文の場合</a></li>
 <li class="kgs-l1 kgs-last"><a href="#manner6">領収書の発行について</a></li>
@@ -3534,7 +3528,7 @@ function goWishList() {
 <a name="manner1" id="manner1"></a>
 <h3 class="title_c">銀行振込</h3>
 <p>ご注文後のメールに記載しております銀行口座へお振り込みください。</p>
-<div class="kgs-frame"><span>※振込手数料は、お客様でご負担くださいますようお願いいたします。</span></div>
+<div class="kgs-frame"><span>※<b>振込手数料は、お客様でご負担</b>くださいますようお願いいたします。</span></div>
 <a name="manner2" id="manner2"></a>
 <p>銀行振込でお支払いのお客様へ朗報！キャッシュバックキャンペーンを実施中です。</p>
 <div class="kgs-mid"><a title="キャッシュバックキャンペーン！！" href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/7.html#Refund2"><img alt="キャッシュバックキャンペーン！！" src="https://koudengaesi-e-shop.net/image/payment/btn01.gif" border="0"></a></div>
@@ -3551,7 +3545,7 @@ function goWishList() {
 <h3 class="title_c"><span class="kgs-nb">コンビニ(番号端末式)</span>・<span class="kgs-nb">銀行ATM</span>・<span class="kgs-nb">ネットバンキング決済</span></h3>
 <p>ご注文完了後、「お支払い番号」が完了画面、もしくは注文後の確認メールに表示されます。</p>
 <p>以下のいずれかの場所で「お支払い番号」を入力し、お支払いください。<br>コンビニの専用端末、銀行ATM、ネットバンク、いずれもご利用いただけます。</p>
-<div class="kgs-frame"><span>注文日を含む６日以内にお支払いください。</span><span>ご入金を確認次第、商品の発送手続きを開始いたします。</span></div>
+<div class="kgs-frame"><span><b>注文日を含む６日以内</b>にお支払いください。</span><span>ご入金を確認次第、商品の発送手続きを開始いたします。</span></div>
 <a class="kgs-fig" href="https://koudengaesi-e-shop.net/image/payment/shiharaiichiran_cart.gif" target="_blank" title="コンビニ(番号端末式)・銀行ATM・ネットバンキング決済"><img alt="コンビニ(番号端末式)・銀行ATM・ネットバンキング決済" src="https://koudengaesi-e-shop.net/image/payment/shiharaiichiran_cart.gif"></a>
 <p><b>※お支払いの流れについては<a href="//cart6.shopserve.jp/shiharai/index.html">こちら</a>をご覧ください。</b></p>
 <h4 class="kgs-h4">【コンビニの専用端末の場合】</h4>
