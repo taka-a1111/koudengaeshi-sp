@@ -1,7 +1,7 @@
 import re, sys
 from urllib.parse import urljoin
 HOST = 'https://koudengaesi-e-shop.net'
-BUILD = 'kgs-sample 2026-12-15e v2'
+BUILD = 'kgs-sample 2026-12-15f v2'
 UP = '<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>\n'
 
 def fig(href, src, alt, title=None):
