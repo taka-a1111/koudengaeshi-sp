@@ -1,7 +1,7 @@
 import re, sys
 from urllib.parse import urljoin
 HOST = 'https://koudengaesi-e-shop.net'
-BUILD = 'kgs-sample 2026-12-16 v5'
+BUILD = 'kgs-sample 2026-12-16 v6'
 UP = '<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>\n'
 
 def fig(href, src, alt, title=None):
@@ -87,26 +87,34 @@ A += lst(['カードタイプの挨拶状は<b>行数の変更を伴わない修
 
 # ---------------- のし・包装紙 ----------------
 E31, E36 = HOST + '/hpgen/HPB/entries/31.html', HOST + '/hpgen/HPB/entries/36.html'
+IMG = 'https://koudengaeshi-sp.vercel.app/sp/img/'   # 見本用の切り出し画像。本番では画像管理に入れて差し替える
+SITA = '喪主様の姓（例：鈴木、鈴木家など）'
 def nosi(src, alt, cells):
+    """PCは今の見た目（1枚の画像と文）、スマホは 枠つき画像・名前・説明・表（先方の見本画像の形）"""
     o = '<div class="kgs-nosi">\n'
-    for (t, main, om), side in zip(cells, ('kgs-hl', 'kgs-hr')):
-        o += f'<div class="{side}"><a href="{src}" target="_blank" title="{alt}"><img alt="{t}" src="{src}"></a>\n' + h4('', t) + f'<div class="kgs-tx">{main}' + (f'<span class="kgs-om">【表書き】　{om}</span>' if om else '') + '</div></div>\n'
+    for (t, main, om, img, ue, mizu), side in zip(cells, ('kgs-hl', 'kgs-hr')):
+        o += f'<div class="{side} kgs-item"><a class="kgs-pconly" href="{src}" target="_blank" title="{alt}"><img alt="{t}" src="{src}"></a>\n'
+        o += f'<a class="kgs-fig kgs-paper kgs-sponly" style="display:none" href="{src}" target="_blank" title="{alt}"><img alt="{t}" src="{IMG}{img}" width="564" height="336"></a>\n'
+        o += h4('', t) + f'<div class="kgs-tx">{main}' + (f'<span class="kgs-om">【表書き】　{om}</span>' if om else '') + '</div>\n'
+        o += '<table class="kgs-spec"><tbody>' + ''.join(f'<tr><th>{x}</th><td>{y}</td></tr>' for x, y in (('のし上', ue), ('のし下', SITA), ('水引', mizu))) + '</tbody></table></div>\n'
     return o + '</div>\n'
+WB = '/image/tokuten/p_backB_2023.jpg'
 N = toc([(1,'nosi1','１．香典返しののし・包装紙について'),(1,'nosi2','２．かけ紙（のし）の種類について'),(1,'nosi3','３．かけ紙（のし）の表書きについて'),(1,'nosi4','４．包装紙について'),(1,'nosi5','５．ご利用方法'),(1,'nosi6','６．のし・包装紙に関する備考')])
-N += h3('nosi1','<span class="kgs-nb">１．香典返しの</span>のし・包装紙について') + f'''<p>当店では、<b>香典返し・法事のお返し用の熨斗（のし）と包装紙を無料でご提供いたしております。</b></p>
+N += '<div class="kgs-intro kgs-std">\n' + h3('nosi1','１．香典返しののし・包装紙について') + f'''<p class="kgs-sub">当店では、<b>香典返し・法事のお返し用の熨斗（のし）と包装紙を無料でご提供いたしております。</b></p>
 <p>仏教の四十九日・忌明け法要、年忌法要などでお使いいただけるものや、宗教を問わずにお使いいただけるもの、神道用（神式）、キリスト教用など幅広くご用意いたしております。</p>
 <p>のしには、のし上の表書きやのし下のお名前を入れることもできます。包装紙は法要・法事に最適なものを複数ご用意しておりますので、お好きなものをお選びください。</p>
 <p>また、お香典のお礼を伝える<a href="{E31}">挨拶状</a>や、香典返しのお持ち帰りの際に便利な<a href="{E36}">手提げ袋（紙袋）</a>も無料でご用意いたしております。必要に応じてご活用ください。</p>
+</div>
 '''
 N += UP + h3('nosi2','２．かけ紙（のし）の種類について')
 B1 = '仏教の通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。'
 B2 = '通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。'
-N += nosi(P + 'nosi-A.gif','蓮入り結び切り・蓮なし結び切り',[('蓮入り結び切り',f'<span>蓮の絵が入ったものは<b>仏教全般</b>に使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など'),('蓮なし結び切り',f'<span>蓮の絵のないものは<b>宗教問わず</b>共通で使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など')])
-N += nosi(P + 'nosi-B.gif','黄白・デザインかけ紙',[('黄白',f'<span><b>神道やキリスト教、主に大阪や京都などの関西地区</b>で使用されます。</span><span>{B2}</span>','偲び草、満中陰志、召天記念など'),('デザインかけ紙',f'<span><b>宗教問わず</b>使用されます。</span><span>{B2}</span><span>特に意味合いはなく好みで用いられます。</span>','')])
+N += nosi(P + 'nosi-A.gif','蓮入り結び切り・蓮なし結び切り',[('蓮入り結び切り',f'<span>蓮の絵が入ったものは<b>仏教全般</b>に使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など','noshi-hasu.jpg','志（こころざし）、忌明志など','藍銀'),('蓮なし結び切り',f'<span>蓮の絵のないものは<b>宗教問わず</b>共通で使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など','noshi-hasunashi.jpg','志（こころざし）、忌明志など','黒白')])
+N += nosi(P + 'nosi-B.gif','黄白・デザインかけ紙',[('黄白',f'<span><b>神道やキリスト教、主に大阪や京都などの関西地区</b>で使用されます。</span><span>{B2}</span>','偲び草、満中陰志、召天記念など','noshi-kishiro.jpg','偲び草、満中陰志、召天記念など','黄銀'),('デザインかけ紙',f'<span><b>宗教問わず</b>使用されます。</span><span>{B2}</span><span>特に意味合いはなく好みで用いられます。</span>','','noshi-design.jpg',TBD,'なし')])
 N += UP + h3('nosi3','<span class="kgs-nb">３．かけ紙（のし）の</span>表書きについて') + '''<p>のしの表書きは宗教により違いがありますが、どの宗教にも使用可能で一般的な「志」が多く用いられます。</p>
 <p>仏式では「忌明志」「満中陰志」「粗供養」などとも書きます。</p>
 <p>神式、キリスト教では「偲び草」あるいは「召天記念」などと記します。水引の下には喪家の苗字を書きます。</p>
-''' + fig('/image/tokuten/omotegaki.gif','/image/tokuten/omotegaki.gif','かけ紙表書き')
+''' + fig('/image/tokuten/omotegaki.gif','/image/tokuten/omotegaki.gif','かけ紙表書き').replace('class="kgs-fig"','class="kgs-pconly"') + '<div class="kgs-item kgs-sponly" style="display:none;margin-bottom:16px"><a class="kgs-fig kgs-paper kgs-fit" href="/image/tokuten/omotegaki.gif" target="_blank" title="かけ紙表書き"><img alt="かけ紙表書き。のし上に志、のし下に鈴木と入れた例" src="' + IMG + 'noshi-omotegaki.jpg" width="438" height="324"></a></div>\n'
 N += '''<table class="kgs-tb" style="display:none"><tbody>
 <tr><th class="kgs-v" rowspan="4">のし上</th><th>志</th><td><b>宗教問わず最も一般的に使用されます</b></td></tr>
 <tr><th>忌明志</th><td>仏式の三十五日か四十九日に使用されます</td></tr>
@@ -116,21 +124,22 @@ N += '''<table class="kgs-tb" style="display:none"><tbody>
 </tbody></table>
 '''
 N += lst(['表書きは上記以外にもご指定いただけます。<br>(例：粗供養・初盆・新盆・茶の子・一周忌・〇〇回忌など)','文字色は基本＝薄墨でご用意致しますが、黒の場合はご指定ください。','ご記名は基本＝〇〇(苗字のみ)としますが、○○家(苗字＋家)や無記名もご指定できます。','ご指定いただければ以下のような変換できない漢字や旧字体も対応可能です。<br>（例：はしごだか、たつざき、はま（旧字体）、芳（芳の草冠の真ん中が離れている旧字）など）','表書きは地域によっても異なりますので、上記を参考にした上でご指定ください。'], ' kgs-rule')
-N += UP + '<a name="paper"></a>\n' + h3('nosi4','４．包装紙について') + '<p>包装紙は、以下の中からすべて無料でお選びいただけます。</p>\n<div class="kgs-note"><em>★「A：菊小紋」は当店推奨品です！</em>香典返しに相応しい上品で良質な包装紙です。</div>\n' + card('a.jpg','包装紙A 菊小紋') + fig('/image/tokuten/p_backB_2023.jpg','/image/tokuten/p_backB_2023.jpg','包装紙一覧')
+N += UP + '<a name="paper"></a>\n' + h3('nosi4','４．包装紙について') + '<p>包装紙は、以下の中からすべて無料でお選びいただけます。</p>\n<div class="kgs-note"><em>★「A：菊小紋」は当店推奨品です！</em>香典返しに相応しい上品で良質な包装紙です。</div>\n' + '<div class="kgs-pconly">\n' + card('a.jpg','包装紙A 菊小紋') + fig('/image/tokuten/p_backB_2023.jpg','/image/tokuten/p_backB_2023.jpg','包装紙一覧') + '</div>\n'
+N += '<div class="kgs-wrap kgs-sponly" style="display:none">\n' + ''.join(f'<div{" class=" + chr(34) + "kgs-wide" + chr(34) if k == "A" else ""}><a href="{h}" target="_blank" title="包装紙{k} {t}"><img alt="包装紙{k} {t}" src="{IMG}wrap-{k.lower()}.jpg"></a><p><i>{k}</i>{t}</p></div>\n' for k, t, h in (('A','菊小紋',P+'a.jpg'),('B','和紙調シンプル',WB),('C','菊凪',WB),('D','華小紋',WB),('E','かすみ桜',WB))) + '</div>\n'
 N += UP + h3('nosi5','５．ご利用方法') + h4('','掛け紙(のし)・包装紙のご指定方法') + '<p>のしと包装紙は、商品ページにそれぞれ選択項目がございますので、以下のように進めてください。</p>\n' + steps(['のし紙の種類をプルダウンから選択（黒白、蓮入り藍銀、黄白、デザイン掛け紙）','表書きののし上を選択（志、満中陰志、偲び草など）','のし下のお名前（喪主様、喪家の苗字）をご記入ください','包装紙をプルダウンから選択','挨拶状をプルダウンから選択']) + '<p>選択項目以外の表書きの場合は備考欄にご記入ください。<br>名前入り挨拶状の詳細や手提げ袋のご指定は、カート内の通信欄でご連絡ください。</p>\n'
 AR = '<span class="kgs-ar">⇒</span>'
 flow = lambda xs: ''.join('<span class="kgs-g">' + (AR if i else '') + f'<span class="kgs-st">{x}</span></span>' for i, x in enumerate(xs))
-N += UP + h3('nosi6','６．のし・包装紙に関する備考') + h4('','包装の形態について') + lst(['<b>通常、のしは内のし（包装紙の内側に貼付）にて対応いたしております。</b>外のし（包装紙の外側に貼付）をご希望の場合は、ご注文時にショッピングカートの通信欄にその旨を記入ください。但し、外のしはご注文者様以外への個別宅配の場合は、お受けいたしておりませんので、ご了承ください。','包装は、商品の化粧箱の上に、封筒に入った挨拶状をずれないように小さなテープで固定し、その上にのしをかけて、さらに包装紙でお包みいたします。'])
+N += UP + '<div class="kgs-acc">\n' + h3('nosi6','<i class="kgs-no" data-n="6">６．</i><span class="kgs-ht">のし・包装紙に関する備考</span>') + '<div class="kgs-accb">\n' + h4('','包装の形態について') + lst(['<b>通常、のしは内のし（包装紙の内側に貼付）にて対応いたしております。</b>外のし（包装紙の外側に貼付）をご希望の場合は、ご注文時にショッピングカートの通信欄にその旨を記入ください。但し、外のしはご注文者様以外への個別宅配の場合は、お受けいたしておりませんので、ご了承ください。','包装は、商品の化粧箱の上に、封筒に入った挨拶状をずれないように小さなテープで固定し、その上にのしをかけて、さらに包装紙でお包みいたします。'])
 N += h4('','お届け時の包装形態について') + lst(['お届け時の包装形態は、1個のみの場合と複数個の場合で以下のように異なります。']) + '<div class="kgs-flow"><b>・1個の配送の場合</b><br>' + flow(['商品の化粧箱','挨拶状','のし','包装紙','宛名ラベルを貼付']) + '</div>\n<div class="kgs-flow"><b>・2個以上の配送の場合</b><br>' + flow(['商品の化粧箱','挨拶状','のし','包装紙','商品をダンボールに収納（商品の間や周りにエアキャップまたは紙を緩衝材として挿入）','ダンボールに宛名ラベルを貼付']) + '</div>\n'
 N += lst(['1個の配送で手渡しするようなケースは、宛名ラベルが包装紙に貼付されていると不都合となります。その場合は、厚手の紙袋による二重包装も可能ですので、通信欄にその旨をご記載ください。',f'<a class="kgs-in" href="{E36}">手提げ袋</a>が必要な場合は、ご購入の商品点数分までを無料でご提供いたしますので、必要枚数をカート上でご指定ください。'])
-N += h4('','のし・包装紙の追加について') + lst(['のしと包装紙は商品にお付けする分は無料ですが、追加分はのしと包装紙の１セットで３３０円（税込）となります。']) + '<p><b>当店では、先様に良い印象を持ってもらえるよう、特に包装には気をつかい丁寧に行っております。どうぞ安心してご依頼ください。</b></p>\n' + UP
+N += h4('','のし・包装紙の追加について') + lst(['のしと包装紙は商品にお付けする分は無料ですが、追加分はのしと包装紙の１セットで３３０円（税込）となります。']) + '<p><b>当店では、先様に良い印象を持ってもらえるよう、特に包装には気をつかい丁寧に行っております。どうぞ安心してご依頼ください。</b></p>\n</div>\n</div>\n' + UP
 
 BODY = {31: A, 29: N}
 for n in BODY: BODY[n] = '<div class="free kgs">\n' + BODY[n] + '</div>\n'
 
 if __name__ == '__main__':
     css, js = open('src/kgs.css').read(), open('src/kgs.js').read()
-    out = {31: 'aisatsu5.html'}   # のし・包装紙は先方の感想を受けてから作り直す
+    out = {31: 'aisatsu6.html', 29: 'noshi3.html'}
     for n, f in out.items():
         assert all(len(re.findall(r'<%s\b' % t, BODY[n])) == len(re.findall(r'</%s>' % t, BODY[n])) for t in ('div','ul','ol','li','a','h3','h4','p','span','table','tr','td','th','b','i')), f
         t = open(f'e{n}.html', encoding='utf-8').read().replace('\r\n', '\n')
@@ -149,7 +158,7 @@ if __name__ == '__main__':
         t = re.sub(r'url\((["\']?)(/(?!/)[^)"\']*)', lambda m: f'url({m[1]}{HOST}{m[2]}', t)
         # 見本どうしを行き来できるようにする
         s = t.index('<div class="free kgs">'); e = t.index('<div class="state_r">')
-        t = t[:s] + t[s:e].replace(E31, 'aisatsu5.html') + t[e:]
+        t = t[:s] + t[s:e].replace(E31, 'aisatsu6.html') + t[e:]
         head = f'<!-- BUILD: {BUILD} -->\n<meta name="robots" content="noindex,nofollow">\n<script>window.dataLayer=[];window.gtag=function(){{}};window.ytag=function(){{}};window.yjDataLayer=[];window.ga=function(){{}};document.documentElement.classList.add("kg-sub","kg-free");</script>\n'
         t = t.replace('<head>', '<head>\n' + head, 1)
         i = t.index('</head>')

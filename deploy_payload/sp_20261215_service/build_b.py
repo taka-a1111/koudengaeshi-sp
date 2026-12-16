@@ -1,7 +1,7 @@
 import re, sys
 import build as B
 from build import HOST, UP, fig
-BUILD='kgs-sample 2026-12-16 koe2'
+BUILD='kgs-sample 2026-12-16 pay2'
 def h3(i,t): return f'<a name="{i}" id="{i}"></a>\n<h3 class="title_c">{t}</h3>\n'
 def h4(t): return f'<h4 class="kgs-h4">{t}</h4>\n'
 def frame(*x): return '<div class="kgs-frame">'+''.join(f'<span>{y}</span>' for y in x)+'</div>\n'
@@ -10,13 +10,13 @@ I='/image/payment/'
 def flow(big,small,alt,xs):
     return f'<div class="kgs-pconly"><a href="{I+big}" target="_blank"><img alt="{alt}" src="{I+small}" border="0"></a></div>\n<div class="kgs-sponly" style="display:none">\n'+steps([f'<b>{a}</b>'+''.join(f'<span>{y}</span>' for y in b) for a,b in xs])+'</div>\n'
 rows=[('manner1','銀行振込',0),('manner3','クレジットカード決済',0),('manner4','コンビニ(番号端末式)・銀行ATM・ネットバンキング決済',0),('manner5','エクセル・FAX・お電話でご注文の場合',0),('manner6','領収書の発行について',0)]
-P='<div id="menuwrap" class="kgs-pay">\n<div id="menumokuji"><span class="kgs-pconly">目次</span><span class="kgs-sponly" style="display:none">お支払い方法の一覧</span></div>\n<div id="menu_left">\n<ul>\n'+''.join(f'<li class="kgs-l1{" kgs-half" if h else ""}{" kgs-last" if i==4 else ""}"><a href="#{a}">{t.replace("カード決済","カード<wbr>決済") if h else t}</a></li>\n' for i,(a,t,h) in enumerate(rows))+'</ul>\n</div>\n<div style="clear: both;"></div>\n</div>\n'
+P='<div id="menuwrap" class="kgs-pay">\n<div id="menumokuji"><span class="kgs-pconly">目次</span><span class="kgs-sponly" style="display:none">お支払い方法の一覧</span></div>\n<div id="menu_left">\n<ul>\n'+''.join(f'<li class="kgs-l1 kgs-solo{" kgs-last" if i==4 else ""}"><a href="#{a}"><span class="kgs-no"></span><span class="kgs-lb">{t}</span></a></li>\n' for i,(a,t,h) in enumerate(rows))+'</ul>\n</div>\n<div style="clear: both;"></div>\n</div>\n'
 P+=h3('manner1','銀行振込')+'<p>ご注文後のメールに記載しております銀行口座へお振り込みください。</p>\n'+frame('※<b>振込手数料は、お客様でご負担</b>くださいますようお願いいたします。')
 P+='<a name="manner2" id="manner2"></a>\n<p>銀行振込でお支払いのお客様へ朗報！キャッシュバックキャンペーンを実施中です。</p>\n<div class="kgs-mid"><a title="キャッシュバックキャンペーン！！" href="/hpgen/HPB/entries/7.html#Refund2"><img alt="キャッシュバックキャンペーン！！" src="/image/payment/btn01.gif" border="0"></a></div>\n'+UP
 P+=h3('manner3','クレジットカード決済')+'<p>ご利用可能なクレジットカードは、VISA、MASTER、UFJ、NICOS、DC、JCB, AMEX、DINERSです。</p>\n<div class="kgs-mid"><img alt="クレジットカード" src="/image/payment/card_img.gif" border="0"></div>\n<p>分割払い・リボ払いもご利用可能となっております。</p>\n'
 P+=frame('お客さまに安心してご利用いただくために、クレジットカード番号の入力画面では暗号化（SSL）を行っており、高いセキュリティを保っております。安心してご利用ください。')+'<div class="kgs-mid"><a href="https://cart.shopserve.jp/anshin/index.html"><img alt="あんしんクレジットカード決済システム" src="https://cart.shopserve.jp/anshin/bnr_anshin235.gif" width="235" height="80" border="0"></a></div>\n'+UP
 P+=h3('manner4','<span class="kgs-nb">コンビニ(番号端末式)</span>・<span class="kgs-nb">銀行ATM</span>・<span class="kgs-nb">ネットバンキング決済</span>')+'<p>ご注文完了後、「お支払い番号」が完了画面、もしくは注文後の確認メールに表示されます。</p>\n<p>以下のいずれかの場所で「お支払い番号」を入力し、お支払いください。<br>コンビニの専用端末、銀行ATM、ネットバンク、いずれもご利用いただけます。</p>\n'+frame('<b>注文日を含む６日以内</b>にお支払いください。','ご入金を確認次第、商品の発送手続きを開始いたします。')
-P+=fig(I+'shiharaiichiran_cart.gif',I+'shiharaiichiran_cart.gif','コンビニ(番号端末式)・銀行ATM・ネットバンキング決済')+'<p><b>※お支払いの流れについては<a href="//cart6.shopserve.jp/shiharai/index.html">こちら</a>をご覧ください。</b></p>\n'
+P+=fig(I+'shiharaiichiran_cart.gif',I+'shiharaiichiran_cart.gif','コンビニ(番号端末式)・銀行ATM・ネットバンキング決済')+'<ul class="kgs-list kgs-sponly" style="display:none">\n<li><i class="kgs-m">◇</i>コンビニの専用端末でのお支払いについて、<span class="kgs-nb">30万円以上</span>は銀行ATM、ネットバンクをご利用ください。</li>\n<li><i class="kgs-m">◇</i>セブンイレブンはご利用いただけません。</li>\n</ul>\n'+'<p><b>※お支払いの流れについては<a href="//cart6.shopserve.jp/shiharai/index.html">こちら</a>をご覧ください。</b></p>\n'
 M=('注文後に届くメールをご確認いただきます。',['ご購入者の注文完了画面、またはご注文後の確認メールに記載されているURLをクリックして開きます。'])
 P+=h4('【コンビニの専用端末の場合】')+flow('cvsbank_flow02-b.jpg','cvsbank_flow02.jpg','コンビニの専用端末の場合の流れ',[M,
  ('支払うコンビニを選択いただきます。',['購入者がURLをクリックすると、お支払い場所を選択する画面が表示されます。','「ローソン・ファミリーマートでのお支払い」、「サークルKサンクスでのお支払い」、「ミニストップ・デイリーヤマザキ・スリーエフでのお支払い」のいずれかを選択します。']),
@@ -56,6 +56,6 @@ var f=document.forms.REVIEWLIST;if(f){f.submit=n;window.changePage=n;}window.est
 if __name__=='__main__':
     for x in ('div','ol','li','a','h3','h4','p','span','b','i'): assert len(re.findall(r'<%s\b'%x,P))==len(re.findall(r'</%s>'%x,P)),x
     rd=lambda f:open('src/'+f,encoding='utf-8').read()
-    if len(sys.argv)>1: page('e3.html','oshiharai.html','"kg-sub","kg-free"',P,rd('kgs.css'),rd('kgs.js'))
-    page('erl.html','koe2.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
+    if len(sys.argv)>1: page('e3.html','oshiharai2.html','"kg-sub","kg-free"',P,rd('kgs.css'),rd('kgs.js'))
+    else: page('erl.html','koe2.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
     open('src/body_entries3.html','w',encoding='utf-8').write(P)
