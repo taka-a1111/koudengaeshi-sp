@@ -148,7 +148,8 @@ html.kg-free #Journal .kgs .kgs-accb.kgs-hide{display:none}
 html.kg-free #Journal .kgs .kgs-item>.kgs-tx{order:2;margin:0 0 12px;font-size:14.5px;line-height:1.75;color:#4A4245}
 html.kg-free #Journal .kgs .kgs-item>.kgs-tx span{display:block}
 html.kg-free #Journal .kgs .kgs-item>.kgs-tx span.kgs-om{display:none}
-html.kg-free #Journal .kgs .kgs-item>a.kgs-paper img{padding:0}
+/* 支給画像（2026-12-16）は枠と白い余白が入っているので、CSSの枠は付けず、余白の分だけ広げて表の幅にそろえる */
+html.kg-free #Journal .kgs .kgs-item>a.kgs-paper img{width:103.8%;max-width:none;margin:-1.4% -1.9%;padding:0;border:0}
 html.kg-free #Journal .kgs .kgs-item.kgs-sponly{display:flex!important}
 html.kg-free #Journal .kgs .kgs-item>a.kgs-fit{width:72%;align-self:center}
 
@@ -156,7 +157,7 @@ html.kg-free #Journal .kgs .kgs-item>a.kgs-fit{width:72%;align-self:center}
 html.kg-free #Journal .kgs .kgs-wrap.kgs-sponly{display:grid!important;grid-template-columns:1fr 1fr;gap:20px 12px;margin:0 0 22px;padding:0 6px}
 html.kg-free #Journal .kgs .kgs-wrap>div{min-width:0}
 html.kg-free #Journal .kgs .kgs-wrap>div.kgs-wide{grid-column:1/-1}
-html.kg-free #Journal .kgs .kgs-wrap img{width:100%;aspect-ratio:1.54;object-fit:contain;border:1px solid #B9B9BE;background:#fff}
+html.kg-free #Journal .kgs .kgs-wrap img{width:100%;aspect-ratio:1.54;object-fit:contain;background:#fff}
 html.kg-free #Journal .kgs .kgs-wrap .kgs-wide img{aspect-ratio:1.87;object-fit:cover}
 html.kg-free #Journal .kgs .kgs-wrap p{display:flex;align-items:center;gap:8px;margin:8px 0 0;padding:0;font-size:15px;font-weight:700;line-height:1.5}
 html.kg-free #Journal .kgs .kgs-wrap p i{flex:none;width:24px;height:24px;background:var(--kgs-dk);color:#D4C28E;text-align:center;font-size:14px;line-height:24px}
@@ -166,6 +167,18 @@ html.kg-free #Journal .kgs table.kgs-tb{display:table!important;width:100%;margi
 html.kg-free #Journal .kgs table.kgs-tb th,html.kg-free #Journal .kgs table.kgs-tb td{border:1.5px solid #222;padding:10px 8px;vertical-align:middle;text-align:left;background:#fff;word-break:auto-phrase}
 html.kg-free #Journal .kgs table.kgs-tb th{background:#F3F3F4;font-weight:700;color:#1E1E1E;white-space:nowrap}
 html.kg-free #Journal .kgs table.kgs-tb th.kgs-v{width:58px;text-align:center}
+
+/* 表書きのまとめ（先方の参考画像 2026-12-16：小さい見出しと2列の表を続ける） */
+html.kg-free #Journal .kgs .kgs-sum{padding:0 6px}
+html.kg-free #Journal .kgs .kgs-sum h4.kgs-tbh{margin:22px 0 8px!important;padding:0 0 0 18px!important;position:relative;border:0!important;background:none!important;color:#1E1E1E!important;font-family:var(--kgs-got)!important;font-size:16px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs .kgs-sum h4.kgs-tbh::before{content:"";position:absolute;left:1px;top:.45em;width:10px;height:10px;background:#7A4489}
+html.kg-free #Journal .kgs .kgs-sum table.kgs-tb{margin:0;table-layout:fixed}
+html.kg-free #Journal .kgs .kgs-sum table.kgs-tb th{width:38%;padding:10px 6px;white-space:normal}
+html.kg-free #Journal .kgs .kgs-sum table.kgs-tb th small{display:block;font-size:min(12px,2.95vw);font-weight:400;line-height:1.5;margin-left:-.4em;white-space:nowrap;letter-spacing:-.05em}
+html.kg-free #Journal .kgs .kgs-sum table.kgs-tb td{word-break:normal;line-break:strict;text-wrap:pretty;padding:10px}
+html.kg-free #Journal .kgs .kgs-sum table.kgs-tb td span{display:block}
+html.kg-free #Journal .kgs .kgs-intro .kgs-nb{white-space:nowrap}
+html.kg-free #Journal .kgs .kgs-sum>p{margin:16px 0 0;padding:0}
 
 /* 包装の順番 */
 html.kg-free #Journal .kgs .kgs-flow{margin:0 0 14px;padding:12px 14px;background:#F7F7F8;border:0;border-top:1px solid #C9C9CE;border-bottom:1px solid #C9C9CE;font-size:14.5px;line-height:1.95;color:#222}

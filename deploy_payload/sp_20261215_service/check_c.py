@@ -2,7 +2,7 @@
 import os,re,sys,subprocess,time,difflib
 from bs4 import BeautifulSoup,Comment
 from playwright.sync_api import sync_playwright
-PAIR={'aisatsu6':None,'noshi3':'e29.html','oshiharai2':'e3.html'}; IMG='/home/claude/koudengaeshi-sp/sp/img/'
+PAIR={'noshi4':'e29.html'}; IMG='/home/claude/koudengaeshi-sp/sp/img/'
 n=lambda x:re.sub(r'\s|　','',x)
 def T(f):
     s=BeautifulSoup(open(f,encoding='utf-8').read(),'html.parser').select_one('.journal-cont')
@@ -41,7 +41,7 @@ with sync_playwright() as p:
              clip:q('.kgs :is(td,th,li,p,h3,h4,.kgs-note)').filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.className+e.textContent.slice(0,20)),
              note:q('.kgs-note').map(e=>getComputedStyle(e).backgroundColor)[0]}}''')
             print(w,f,h,r,er,tr); g.screenshot(path=f'z{w}_{f}.png',full_page=True)
-            if w==390 and f=='noshi3':
+            if w==390 and f=='noshi4':
                 g.reload(wait_until='domcontentloaded'); g.wait_for_timeout(2000); v=lambda:g.evaluate("document.querySelector('.kgs-accb').offsetHeight>0")
                 a=v(); g.locator('#menu_left a[href="#nosi6"]').tap(); g.wait_for_timeout(600); print('   備考 閉→目次から開く',a,v(),g.evaluate("document.getElementById('nosi6').getBoundingClientRect().top"))
             g.close()
