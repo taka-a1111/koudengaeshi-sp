@@ -3,6 +3,10 @@
  document.addEventListener('DOMContentLoaded',function(){
   /* ページ名の全角スペースで2行に分ける（スマホのみ） */
   if(!window.matchMedia('(max-width:768px)').matches)return;
+  /* PCとスマホで本文を分けているページ（注文方法など）は、スマホではPC側のアンカーを外し、ページ内リンクと#付きのURLがスマホ側へ飛ぶようにする */
+  var pc=[].slice.call(document.querySelectorAll('#Journal .kgs>.kgs-pconly a[id],#Journal .kgs>.kgs-pconly a[name]'));
+  if(pc.length){pc.forEach(function(x){x.removeAttribute('id');x.removeAttribute('name');});
+   var hs=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(hs)setTimeout(function(){hs.scrollIntoView();},0);}
   /* 目次の小項目を開け閉めする（JSが動かないときは全部出たまま） */
   var ls=[].slice.call(document.querySelectorAll('#Journal .kgs #menu_left li')),cur=null,g=[];
   ls.forEach(function(li){if(li.classList.contains('kgs-l1')){cur={p:li,c:[]};g.push(cur);}else if(cur){cur.c.push(li);}});

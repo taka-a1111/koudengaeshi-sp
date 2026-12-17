@@ -1,7 +1,7 @@
 import re, sys
 from urllib.parse import urljoin
 HOST = 'https://koudengaesi-e-shop.net'
-BUILD = 'kgs-sample 2026-12-16 v7'
+BUILD = 'kgs-sample 2026-12-18 v8'
 UP = '<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>\n'
 
 def fig(href, src, alt, title=None):
@@ -92,11 +92,11 @@ SITA = '喪主様の姓（例：鈴木、鈴木家など）'
 def nosi(src, alt, cells):
     """PCは今の見た目（1枚の画像と文）、スマホは 枠つき画像・名前・説明・表（先方の見本画像の形）"""
     o = '<div class="kgs-nosi">\n'
-    for (t, main, om, img, ue, mizu), side in zip(cells, ('kgs-hl', 'kgs-hr')):
+    for (t, main, om, img, ue, rel, use), side in zip(cells, ('kgs-hl', 'kgs-hr')):
         o += f'<div class="{side} kgs-item"><a class="kgs-pconly" href="{src}" target="_blank" title="{alt}"><img alt="{t}" src="{src}"></a>\n'
         o += f'<a class="kgs-fig kgs-paper kgs-sponly" style="display:none" href="{IMG}{img}" target="_blank" title="{t}"><img alt="{t}" src="{IMG}{img}" width="1020" height="731"></a>\n'
         o += h4('', t) + f'<div class="kgs-tx">{main}' + (f'<span class="kgs-om">【表書き】　{om}</span>' if om else '') + '</div>\n'
-        o += '<table class="kgs-spec"><tbody>' + ''.join(f'<tr><th>{x}</th><td>{y}</td></tr>' for x, y in (('のし上', ue), ('のし下', SITA), ('水引', mizu))) + '</tbody></table></div>\n'
+        o += '<table class="kgs-spec"><tbody>' + ''.join(f'<tr><th>{x}</th><td>{y}</td></tr>' for x, y in (('のし上', ue), ('宗教', rel), ('用途', use))) + '</tbody></table></div>\n'
     return o + '</div>\n'
 WB = '/image/tokuten/p_backB_2023.jpg'
 NMAIN = IMG + 'noshi-main-202612.jpg'   # 先方支給（2026-12-16 13:06、60166067）
@@ -113,16 +113,18 @@ N += '<div class="kgs-intro">\n' + h3('nosi1','１．香典返しののし・包
 N += UP + h3('nosi2','２．かけ紙（のし）の種類について')
 B1 = '仏教の通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。'
 B2 = '通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。'
-N += nosi(P + 'nosi-A.gif','蓮入り結び切り・蓮なし結び切り',[('蓮入り結び切り',f'<span>蓮の絵が入ったものは<b>仏教全般</b>に使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など','noshi-hasu-202612.jpg','志（こころざし）、忌明志など','藍銀'),('蓮なし結び切り',f'<span>蓮の絵のないものは<b>宗教問わず</b>共通で使用されます。</span><span>{B1}</span>','志（こころざし）、忌明志など','noshi-hasunashi-202612.jpg','志（こころざし）、忌明志など','黒白')])
-N += nosi(P + 'nosi-B.gif','黄白・デザインかけ紙',[('黄白',f'<span><b>神道やキリスト教、主に大阪や京都などの関西地区</b>で使用されます。</span><span>{B2}</span>','偲び草、満中陰志、召天記念など','noshi-kishiro-202612.jpg','偲び草、満中陰志、召天記念など','黄銀'),('デザインかけ紙',f'<span><b>宗教問わず</b>使用されます。</span><span>{B2}</span><span>特に意味合いはなく好みで用いられます。</span>','','noshi-design-202612.jpg','志（こころざし）など','なし')])
+# 説明文と表は先方の支給（2026-12-17 23:26）
+USE = 'お香典返し・法事の返礼品・お供え物'
+N += nosi(P + 'nosi-A.gif','蓮入り結び切り・蓮なし結び切り',[('蓮入り結び切り','<span>仏教の弔事全般に用いられ、お香典返しや法要の返礼品などに幅広くご使用いただけます。</span>','志、忌明志、満中陰志、粗供養、御供など','noshi-hasu-202612.jpg','志、忌明志、満中陰志、粗供養、御供など','仏教',USE),('蓮なし結び切り','<span>宗教を問わずご使用いただける、一般的な弔事用の掛け紙です。</span>','志、忌明志、満中陰志、偲び草、御供など','noshi-hasunashi-202612.jpg','志、忌明志、満中陰志、偲び草、御供など','宗教問わず使用可能',USE)])
+N += nosi(P + 'nosi-B.gif','黄白・デザインかけ紙',[('黄白','<span>主に関西地方を中心とした西日本で用いられる掛け紙で、宗教を問わずご使用いただけます。</span>','志、偲び草、満中陰志、召天記念など','noshi-kishiro-202612.jpg','志、偲び草、満中陰志、召天記念など','宗教問わず使用可能',USE),('デザイン掛け紙','<span>故人を偲ぶ気持ちや感謝の想いを、柔らかく上品にお伝えできる掛け紙です。</span>','志、偲び草、御供など','noshi-design-202612.jpg','志、偲び草、御供など','宗教問わず使用可能',USE)])
 N += UP + h3('nosi3','<span class="kgs-nb">３．かけ紙（のし）の</span>表書きについて') + '''<p>のしの表書きは宗教により違いがありますが、どの宗教にも使用可能で一般的な「志」が多く用いられます。</p>
 <p class="kgs-pconly">仏式では「忌明志」「満中陰志」「粗供養」などとも書きます。</p>
 <p class="kgs-pconly">神式、キリスト教では「偲び草」あるいは「召天記念」などと記します。水引の下には喪家の苗字を書きます。</p>
 ''' + fig('/image/tokuten/omotegaki.gif','/image/tokuten/omotegaki.gif','かけ紙表書き').replace('class="kgs-fig"','class="kgs-pconly"') + '<div class="kgs-item kgs-sponly" style="display:none;margin-bottom:8px"><a class="kgs-fig kgs-paper" href="' + IMG + 'noshi-omotegaki-202612.jpg" target="_blank" title="かけ紙表書き"><img alt="かけ紙表書き。のし上に志、のし下に山田と入れた例" src="' + IMG + 'noshi-omotegaki-202612.jpg" width="1116" height="730"></a></div>\n'
 def tb(t, rows): return f'<h4 class="kgs-tbh">{t}</h4>\n<table class="kgs-tb"><tbody>\n' + ''.join(f'<tr><th>{a}</th><td>{b}</td></tr>\n' for a, b in rows) + '</tbody></table>\n'
 N += '<div class="kgs-sum kgs-sponly" style="display:none">\n'
-N += tb('のしの種類と水引', [('蓮入り<small>（藍銀）</small>','仏教全般に使用されます。'),('蓮なし<small>（黒白）</small>','宗教問わず共通で使用されます。'),('黄白<small>（黄銀）</small>','神道やキリスト教、主に大阪や京都などの関西地区で使用されます。'),('デザイン<small>（水引なし）</small>','宗教問わず使用されます。特に意味合いはなく好みで用いられます。')])
-N += tb('表書き（のし上）', [('志<small>（こころざし）</small>','宗教問わず最も一般的に使用されます。'),('忌明志<small>（きあけし）</small>','仏式の三十五日か四十九日に使用されます。'),('満中陰志<small>（まんちゅういんし）</small>','関西地区で主に使用されます。'),('偲び草<small>（しのびぐさ）</small>召天記念<small>（しょうてんきねん）</small>','神道・キリスト教などで使用されます。'),('その他の表書き','粗供養・初盆・新盆・<i style="white-space:nowrap">茶の子</i>・一周忌・〇〇回忌など、上記以外にもご指定いただけます。')])
+N += tb('のしの種類と水引', [('蓮入り<small>（藍銀）</small>','仏教の弔事全般に用いられます。'),('蓮なし<small>（黒白）</small>','宗教を問わずご使用いただけます。'),('黄白<small>（黄銀）</small>','主に関西地方を中心とした西日本で、宗教を問わずご使用いただけます。'),('デザイン<small>（水引なし）</small>','宗教を問わずご使用いただけます。')])
+N += tb('表書き（のし上）', [('志<small>（こころざし）</small>','宗教を問わず使用される最も一般的な表書きです。'),('忌明志<small>（きめいし）</small>','仏式の三十五日や四十九日など、忌明けの際の返礼品に使用されます。'),('満中陰志<small>（まんちゅういんし）</small>','主に関西地方で、四十九日の忌明けの返礼品に使用されます。'),('粗供養<small>（そくよう）</small>','主に西日本で、法要の参列者への返礼品などに使用されます。'),('偲び草<small>（しのびぐさ）</small>召天記念<small>（しょうてんきねん）</small>','主に神道やキリスト教に使用されます。'),('御供<small>（おそなえ）</small>','葬儀や法要などの際に、故人へのお供え物を贈る場合に使用されます。'),('その他の表書き','初盆・新盆・<i style="white-space:nowrap">茶の子</i>・一周忌・三回忌・五十日祭など、上記以外の表書きもご指定いただけます。')])
 N += tb('表書き（のし下）', [('お名前','<span>水引の下に、喪主様の姓（喪家の苗字）を記入します。</span><span>例）鈴木、鈴木家など</span>'),('ご記名の形','基本は〇〇（苗字のみ）としますが、〇〇家（苗字＋家）や無記名もご指定できます。')])
 N += tb('文字の色・字体', [('文字の色','基本は薄墨でご用意いたしますが、黒の場合はご指定ください。'),('旧字体など','<span>ご指定いただければ、変換できない漢字や旧字体も対応可能です。</span><span>例）はしごだか、たつざき、はま（旧字体）、芳（芳の草冠の真ん中が離れている旧字）など</span>')])
 N += '<p>表書きは地域によっても異なりますので、上記を参考にした上でご指定ください。</p>\n</div>\n'
@@ -142,7 +144,7 @@ for n in BODY: BODY[n] = '<div class="free kgs">\n' + BODY[n] + '</div>\n'
 
 if __name__ == '__main__':
     css, js = open('src/kgs.css').read(), open('src/kgs.js').read()
-    out = {29: 'noshi4.html'}   # 挨拶状を作り直すときは 31: 'aisatsu7.html' のように番号を増やして足す
+    out = {29: 'noshi5.html'}   # 挨拶状を作り直すときは 31: 'aisatsu7.html' のように番号を増やして足す
     for n, f in out.items():
         assert all(len(re.findall(r'<%s\b' % t, BODY[n])) == len(re.findall(r'</%s>' % t, BODY[n])) for t in ('div','ul','ol','li','a','h3','h4','p','span','table','tr','td','th','b','i')), f
         t = open(f'e{n}.html', encoding='utf-8').read().replace('\r\n', '\n')

@@ -8,7 +8,7 @@
   var m=document.querySelector('#main-column'),t1=m&&m.querySelector('h1');if(!t1||m.querySelector('.kgr-sum'))return;
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
   var w=t1.textContent.trim().split('　');
-  if(w.length===2){t1.textContent='';t1.appendChild(el('span','kgr-t1',w[0]));t1.appendChild(el('span','kgr-t2',w[1]));}
+  t1.setAttribute('aria-label',t1.textContent.trim());t1.textContent='お客様の声';
   /* 上部の満足度の画像（支給 2026-12-16。数字は先方が管理） */
   var tp=el('img','kgr-top');tp.alt='お客様満足度99%　当サイト★3以上のお客様の割合（2026/12/15現在）';tp.width=1482;tp.height=565;tp.src='https://koudengaeshi-sp.vercel.app/sp/img/review-99.jpg';t1.parentNode.insertBefore(tp,t1.nextSibling);
   var top=m.querySelector('.pageNav_top .pageL'),bot=m.querySelector('.pageNav .pageL');

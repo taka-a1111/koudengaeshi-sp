@@ -1,0 +1,76 @@
+/* お客様の声（口コミ一覧）のデザイン（スマホ） */
+@media (max-width:768px){
+html.kg-rev #main-column{--kgr-p:#34353A;--kgr-line:#D6D6D9;--kgr-pad:20px;--kgr-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;--kgr-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif;
+ --kgr-on:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23E3A008' d='M12 1.8l3.15 6.6 7.25.95-5.3 5.02 1.33 7.2L12 18.07l-6.43 3.5 1.33-7.2L1.6 9.35l7.25-.95z'/%3E%3C/svg%3E");
+ --kgr-off:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23D6D6D9' d='M12 1.8l3.15 6.6 7.25.95-5.3 5.02 1.33 7.2L12 18.07l-6.43 3.5 1.33-7.2L1.6 9.35l7.25-.95z'/%3E%3C/svg%3E")}
+html.kg-rev #main-column>h1{border:0!important;background:none!important;margin:0!important;padding:20px 0 14px!important;text-align:center;font-family:var(--kgr-min)!important;font-size:23px!important;font-weight:700;line-height:1.5!important;letter-spacing:0;color:#2B2B2B}
+html.kg-rev #main-column>h1 .kgr-t1{display:block;font-size:15px;font-weight:600;color:#555;margin:0 0 2px}
+html.kg-rev #main-column>h1 .kgr-t2{display:block}
+
+/* 満足度の画像（左右いっぱい） */
+html.kg-rev #main-column .kgr-top{display:block;width:100vw;max-width:none;height:auto;margin:0 calc(50% - 50vw) 18px}
+
+/* パンくずはページの一番下に小さく（並び順だけ変える） */
+html.kg-rev #main-column{display:flex;flex-direction:column}
+html.kg-rev #main-column>img:not(.kgr-top){align-self:flex-start}
+html.kg-rev #main-column>#bread-crumb{order:9;margin:0!important;padding:0 22px 22px!important}
+html.kg-rev #main-column>#bread-crumb li,html.kg-rev #main-column>#bread-crumb li a{font-size:11px!important;line-height:1.6!important;color:#666!important;margin:0!important}
+
+/* 平均点と件数 */
+html.kg-rev #main-column .kgr-sum{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 calc(var(--kgr-pad) - 8px) 18px;padding:14px 8px;border-top:3px solid var(--kgr-p);border-bottom:1px solid var(--kgr-line);background:#F3F3F4;font-family:var(--kgr-got);color:#222}
+html.kg-rev #main-column .kgr-avg{font-family:var(--kgr-min);font-size:34px;font-weight:700;line-height:1;color:var(--kgr-p)}
+html.kg-rev #main-column .kgr-st{position:relative;display:block;width:120px;height:24px;background:var(--kgr-off) 0 0/24px 24px repeat-x}
+html.kg-rev #main-column .kgr-st i{position:absolute;left:0;top:0;bottom:0;background:var(--kgr-on) 0 0/24px 24px repeat-x}
+html.kg-rev #main-column .kgr-cnt{font-size:16px;font-weight:700;line-height:1.4;white-space:nowrap}
+
+/* 表示件数と並び順 */
+html.kg-rev #main-column .pageNav_top{display:flex;align-items:center;justify-content:space-between;gap:8px;width:auto!important;height:auto!important;margin:0 calc(var(--kgr-pad) - 8px);padding:0 0 12px;border:0!important;border-bottom:1px solid var(--kgr-line)!important;font-family:var(--kgr-got)}
+html.kg-rev #main-column .pageNav_top .pageL{float:none;width:auto;margin:0;padding:0;font-size:14px;line-height:1.5;color:#333;text-align:left}
+html.kg-rev #main-column .pageNav_top .pageR{float:none;width:auto;margin:0;padding:0;font-size:14px;line-height:1.5;color:#333;white-space:nowrap}
+html.kg-rev #main-column .kgr-nb{display:inline-block;white-space:nowrap}
+html.kg-rev #main-column .pageNav_top select{width:auto;height:44px;margin:0;padding:0 30px 0 12px;border:1px solid #A7A7A7;border-radius:0;font-family:inherit;font-size:16px;color:#222;-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%2334353A' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 11px center/11px}
+
+/* 1件ずつ */
+html.kg-rev #main-column section.rating{margin:0 calc(var(--kgr-pad) - 8px)!important;padding:20px 0 22px!important;border:0!important;border-bottom:1px solid #CFCFD3!important;background:none;font-family:var(--kgr-got)}
+html.kg-rev #main-column .reviewBox{display:flex;flex-direction:column;position:relative;width:auto;margin:0!important;padding:0!important;border:0;overflow:visible}
+html.kg-rev #main-column .reviewTxt{order:1;float:none;width:auto;margin:0!important;padding:0}
+html.kg-rev #main-column .reviewTxt .ttlArea{margin:0;padding:0;font-size:17px;font-weight:700;line-height:1.5;color:#222}
+html.kg-rev #main-column .reviewTxt ul{display:flex;flex-wrap:wrap;align-items:center;margin:0 0 8px!important;padding:0;list-style:none}
+html.kg-rev #main-column .reviewTxt ul li{float:none;display:block;width:22px;height:22px;margin:0 2px 0 0!important;padding:0;list-style:none;background:none;line-height:1}
+html.kg-rev #main-column .reviewTxt ul li img{display:block;width:22px;height:22px;margin:0;content:var(--kgr-on)}
+html.kg-rev #main-column .reviewTxt ul li img[src*="rate_off"]{content:var(--kgr-off)}
+html.kg-rev #main-column .reviewTxt ul li.kgr-name{order:9;flex:0 0 100%;width:100%;height:auto;margin:8px 0 0!important;font-size:14.5px;font-weight:700;line-height:1.5;color:#222}
+html.kg-rev #main-column .reviewTxt ul li.kgr-date{flex:1 1 auto;width:auto;height:auto;margin:0;text-align:right;font-size:14px;line-height:22px;color:#555;white-space:nowrap}
+html.kg-rev #main-column .reviewTxt p{margin:0!important;padding:0!important;font-size:14.5px!important;line-height:1.8!important;color:#222;overflow-wrap:anywhere}
+html.kg-rev #main-column .reviewBox .tmb{order:2;float:none;width:116px;margin:14px 0 0!important;padding:5px;border:1px solid #D9D4DB;background:#fff;text-align:center}
+html.kg-rev #main-column .reviewBox .tmb img{display:block;width:100%;max-width:100%;height:auto;max-height:116px;object-fit:contain;margin:0;border:0}
+
+/* お店からの返信 */
+html.kg-rev #main-column section.rating .comment{position:relative;float:none;width:auto;margin:20px 0 0;padding:12px 14px 13px;border:0;border-radius:0;background:#F5F5F6}
+html.kg-rev #main-column section.rating .comment::before{content:"";position:absolute;left:26px;top:-10px;width:0;height:0;border:0 solid transparent;border-width:0 10px 10px;border-bottom-color:#F5F5F6;background:none;transform:none}
+html.kg-rev #main-column section.rating .comment::after{display:none}
+html.kg-rev #main-column section.rating .comment h3{margin:0 0 6px;padding:1px 0 1px 30px;border:0;background:url("https://koudengaeshi-sp.vercel.app/sp/img/icon-kou.png") 0 50%/22px 22px no-repeat;font-family:var(--kgr-got);font-size:13px;font-weight:700;line-height:22px;color:#5A5A5F}
+html.kg-rev #main-column section.rating .comment p{margin:0;padding:0;font-size:13px;line-height:1.75;color:#66666B;overflow-wrap:anywhere}
+
+/* ページ送り */
+html.kg-rev #main-column .pageNav{width:auto!important;height:auto!important;margin:0 0 44px;padding:24px 4px 0;border:0!important;font-family:var(--kgr-got);text-align:center}
+html.kg-rev #main-column .pageNav .pageL{float:none;width:auto;margin:0;padding:0;font-size:14px;line-height:1.6;color:#333;text-align:center}
+html.kg-rev #main-column .pageNav form{margin:26px 0 0}
+html.kg-rev #main-column .pageNav form img{float:none;display:inline-block;width:150px;height:auto;margin:0}
+html.kg-rev #main-column .kgr-pg{display:flex;justify-content:center;gap:8px;margin:12px 0 0}
+html.kg-rev #main-column .kgr-pg a,html.kg-rev #main-column .kgr-pg strong{display:flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 6px;border:1px solid #A7A7A7;background:#fff;color:#34353A!important;font-size:16px;font-weight:700;line-height:1;text-decoration:none!important}
+html.kg-rev #main-column .kgr-pg strong{background:#34353A;border-color:#34353A;color:#fff!important}
+html.kg-rev #main-column .kgr-pg.kgr-mv a{flex:1 1 0;max-width:168px;height:50px}
+html.kg-rev #main-column .kgr-pg.kgr-mv a.kgr-prev::before,html.kg-rev #main-column .kgr-pg.kgr-mv a.kgr-next::after{content:"";width:8px;height:8px;border-top:2px solid #34353A;border-right:2px solid #34353A}
+html.kg-rev #main-column .kgr-pg.kgr-mv a.kgr-next::after{margin-left:10px;transform:rotate(45deg)}
+html.kg-rev #main-column .kgr-pg.kgr-mv a.kgr-prev::before{margin-right:10px;transform:rotate(-135deg)}
+html.kg-rev #main-column .kgr-pg.kgr-sub a{height:44px;border:0;padding:0 8px;font-size:14px;font-weight:400;text-decoration:underline!important;text-underline-offset:3px;background:none}
+html.kg-rev #main-column .kgr-hide{display:none!important}
+@media (max-width:359px){
+html.kg-rev #main-column .kgr-sum{gap:9px}
+html.kg-rev #main-column .kgr-avg{font-size:30px}
+html.kg-rev #main-column .kgr-st{transform:scale(.9);transform-origin:50% 50%;margin:0 -6px}
+html.kg-rev #main-column .pageNav_top .pageL,html.kg-rev #main-column .pageNav_top .pageR{font-size:13px}
+html.kg-rev #main-column .kgr-pg{gap:6px}
+}
+}

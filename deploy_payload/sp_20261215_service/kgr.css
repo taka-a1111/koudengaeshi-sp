@@ -3,7 +3,8 @@
 html.kg-rev #main-column{--kgr-p:#34353A;--kgr-line:#D6D6D9;--kgr-pad:20px;--kgr-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;--kgr-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif;
  --kgr-on:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23E3A008' d='M12 1.8l3.15 6.6 7.25.95-5.3 5.02 1.33 7.2L12 18.07l-6.43 3.5 1.33-7.2L1.6 9.35l7.25-.95z'/%3E%3C/svg%3E");
  --kgr-off:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='%23D6D6D9' d='M12 1.8l3.15 6.6 7.25.95-5.3 5.02 1.33 7.2L12 18.07l-6.43 3.5 1.33-7.2L1.6 9.35l7.25-.95z'/%3E%3C/svg%3E")}
-html.kg-rev #main-column>h1{border:0!important;background:none!important;margin:0!important;padding:20px 0 14px!important;text-align:center;font-family:var(--kgr-min)!important;font-size:23px!important;font-weight:700;line-height:1.5!important;letter-spacing:0;color:#2B2B2B}
+/* 上部の見出し：薄いグレーの枠に「お客様の声」（先方の添付 2026-12-17） */
+html.kg-rev #main-column>h1{border:2px solid #DDDDE0!important;background:linear-gradient(#FAFAFA 50%,#F0F0F1 50%)!important;margin:16px var(--kgr-pad) 18px!important;padding:18px 10px!important;text-align:center;font-family:var(--kgr-got)!important;font-size:26px!important;font-weight:700;line-height:1.4!important;letter-spacing:.04em;color:#222}
 html.kg-rev #main-column>h1 .kgr-t1{display:block;font-size:15px;font-weight:600;color:#555;margin:0 0 2px}
 html.kg-rev #main-column>h1 .kgr-t2{display:block}
 

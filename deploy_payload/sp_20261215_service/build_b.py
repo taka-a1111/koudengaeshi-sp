@@ -1,7 +1,7 @@
 import re, sys
 import build as B
 from build import HOST, UP, fig
-BUILD='kgs-sample 2026-12-16 pay2'
+BUILD='kgs-sample 2026-12-18 rev3'
 def h3(i,t): return f'<a name="{i}" id="{i}"></a>\n<h3 class="title_c">{t}</h3>\n'
 def h4(t): return f'<h4 class="kgs-h4">{t}</h4>\n'
 def frame(*x): return '<div class="kgs-frame">'+''.join(f'<span>{y}</span>' for y in x)+'</div>\n'
@@ -57,5 +57,5 @@ if __name__=='__main__':
     for x in ('div','ol','li','a','h3','h4','p','span','b','i'): assert len(re.findall(r'<%s\b'%x,P))==len(re.findall(r'</%s>'%x,P)),x
     rd=lambda f:open('src/'+f,encoding='utf-8').read()
     if len(sys.argv)>1: page('e3.html','oshiharai2.html','"kg-sub","kg-free"',P,rd('kgs.css'),rd('kgs.js'))
-    else: page('erl.html','koe2.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
+    else: page('erl.html','koe3.html','"kg-sub","kg-rev"',None,rd('kgr.css'),rd('kgr.js'),STOP)
     open('src/body_entries3.html','w',encoding='utf-8').write(P)
