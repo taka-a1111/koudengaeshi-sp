@@ -83,3 +83,11 @@
 - 本文が div.free の外に続くページ（233 など）があるので、本文全体を div.free.kgs で包む
 - 挨拶状・のし・お支払い方法のように、先方の指示で作り込む前の段階（たたき台）。指示が来たら build.py の形に移して作り込む
 - 前の版の材料は kgs_v8.css
+
+## 送料・よくあるご質問・4種の注文方法の修正と、全ページの文章の右端そろえ（2026-12-18、先方の 14:16・14:24・14:28、build_e.py）
+- 見本：sp/soryo2.html（42）、sp/faq2.html（206）、sp/chumon2.html（8）。一覧ページ sp/mihon.html に最新の見本をまとめた（先方にはこの1つのURLを案内する）
+- 送料：先方のデザイン案（60195256「送料についてはデザイン案.html」）の構成と文章。目次は挨拶状と同じ番号つき（先方の画像 60195257）。ページ名は金色の帯で出るので、案の見出しの枠は案内文だけにした。見出しは案のとおり左に線（.kgs-bar）。PCは今の本文のまま（kgs-pconly）。リンク先は SHOP/9997（送料無料）・SHOP/5898（一括お届け）・SHOP/K001（追加送料）で、開けることを確認済み
+- よくあるご質問：.kgs-faq の dl は、スマホで質問（dt）を押すと答え（dd）が開く（kgs.js、JSが動かないときは全部開いたまま）。Q は目次の番号と同じダークグレーに金、A は枠つき。Q・A の画像と直後の全角スペースはスマホだけ外す。文章・画像・リンクは今と同じ（照合済み）
+- 4種の注文方法：手順を番号つきの枠の流れ（ol.kgs-fl、01〜05）に。先方の画像 60195385
+- 全ページ共通：本文の右端をそろえた（kgs.css の :where(...) で text-align:justify。align 属性・text-align の style がある段落は除く）。お客様の声は kgr.css に同じ指定を足した
+- ほかのページは、見本の本文はそのままで kgs.css・kgs.js だけ新しくした版を別名で作った（aisatsu7・noshi6・oshiharai3・koe4・nagare2・fukusu2・tokucho2・tesage2・jiyubun2・mochu2・tokuten2・cashback2・point2・card2・houjin2）。前の版の材料は kgs_v9.css・kgs_v9.js・kgr_v3.css・kgr_v3.js・body_entries8_v1/42_v1/206_v1.html

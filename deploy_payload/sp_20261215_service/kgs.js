@@ -7,6 +7,17 @@
   var pc=[].slice.call(document.querySelectorAll('#Journal .kgs>.kgs-pconly a[id],#Journal .kgs>.kgs-pconly a[name]'));
   if(pc.length){pc.forEach(function(x){x.removeAttribute('id');x.removeAttribute('name');});
    var hs=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(hs)setTimeout(function(){hs.scrollIntoView();},0);}
+  /* よくあるご質問：質問（dt）を押すと答え（dd）が開く。JSが動かないときは全部開いたまま */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-faq dl>dt'),function(dt,i){
+   if(dt.querySelector('.kgs-tg'))return;
+   var ds=[],n=dt.nextElementSibling;while(n&&n.tagName!=='DT'){if(n.tagName==='DD')ds.push(n);n=n.nextElementSibling;}
+   if(!ds.length)return;
+   /* 「Q」「A」の画像の後ろの全角スペースはスマホでは外す（画像の代わりに印を出すため） */
+   [dt].concat(ds).forEach(function(e){var m=e.firstElementChild,x=(m&&m.tagName==='IMG'&&e.firstChild===m)?m.nextSibling:e.firstChild;if(x&&x.nodeType===3)x.nodeValue=x.nodeValue.replace(/^[\s\u3000]+/,'');});
+   var b=document.createElement('button');b.type='button';b.className='kgs-tg';ds[0].id=ds[0].id||'kgs-faq'+i;b.setAttribute('aria-controls',ds[0].id);
+   function set(o){b.setAttribute('aria-label',o?'答えを閉じる':'答えを開く');b.setAttribute('aria-expanded',o?'true':'false');dt.classList.toggle('kgs-open',o);ds.forEach(function(d){d.classList.toggle('kgs-hide',!o);});}
+   dt.classList.add('kgs-q');dt.appendChild(b);set(false);
+   dt.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;set(b.getAttribute('aria-expanded')!=='true');});});
   /* 目次の小項目を開け閉めする（JSが動かないときは全部出たまま） */
   var ls=[].slice.call(document.querySelectorAll('#Journal .kgs #menu_left li')),cur=null,g=[];
   ls.forEach(function(li){if(li.classList.contains('kgs-l1')){cur={p:li,c:[]};g.push(cur);}else if(cur){cur.c.push(li);}});
