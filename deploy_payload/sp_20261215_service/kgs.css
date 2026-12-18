@@ -242,6 +242,28 @@ html.kg-free #Journal .kgs .kgs-feat p.kgs-lead2{font-weight:700;color:#1E1E1E}
 html.kg-free #Journal .kgs .kgs-feat small{font-size:13px;color:#555}
 html.kg-free #Journal .kgs-order h3.m_choden{scroll-margin-top:8px}
 
+/* 今の本文をそのまま使うページ（2026-12-18 build_d.py）：裸の文・Q&A・旧見出しを共通デザインにそろえる */
+html.kg-free #Journal .kgs .kgs-txt{margin:0 0 14px;padding:0 6px;font-size:14.5px;line-height:1.8;color:#222}
+html.kg-free #Journal .kgs .kgs-txt>b:first-child{display:inline-block;margin:2px 0 0}
+html.kg-free #Journal .kgs font{font-size:inherit!important;color:inherit}
+html.kg-free #Journal .kgs .contents-readarea{margin:0 0 18px;padding:0}
+html.kg-free #Journal .kgs .contents-readarea>.kgs-txt>b:first-child{display:block;margin:0 0 4px;padding:0 0 4px;border-bottom:1px solid #B9B9BE;font-size:15.5px;color:#1E1E1E}
+html.kg-free #Journal .kgs img.kgs-img{width:auto;max-width:100%;margin:0 auto 18px}
+html.kg-free #Journal .kgs div[align] img.kgs-img,html.kg-free #Journal .kgs a>img.kgs-img{margin:0 auto}
+html.kg-free #Journal .kgs div[align]:has(>img.kgs-img),html.kg-free #Journal .kgs div[align]:has(>a>img.kgs-img){margin:0 0 16px;text-align:center}
+html.kg-free #Journal .kgs .aka{color:#B0262A}
+html.kg-free #Journal .kgs-txt a,html.kg-free #Journal .kgs .contents-readarea a,html.kg-free #Journal .kgs ul.kgs-list li a,html.kg-free #Journal .kgs dl a{color:#5E2E6B!important;text-decoration:underline!important;text-underline-offset:3px}
+html.kg-free #Journal .kgs>:first-child:not(#menuwrap):not(.kgs-main):not(.kgs-hero):not(.kgs-pconly),html.kg-free #Journal .kgs>br:first-child+*{margin-top:24px}
+html.kg-free #Journal .kgs h3.houjintitle{display:flex;align-items:flex-start;gap:8px;margin:28px 0 10px!important;padding:0 0 8px!important;border:0!important;border-bottom:2px solid var(--kgs-dk)!important;background:none!important;font-family:var(--kgs-min)!important;font-size:17px!important;font-weight:700;line-height:1.5!important;color:#1E1E1E!important}
+html.kg-free #Journal .kgs h3.houjintitle img{flex:none;width:20px;height:auto;margin:4px 0 0}
+html.kg-free #Journal .kgs h3.houjintitle+p{margin:0 0 6px}
+html.kg-free #Journal .kgs dl{margin:0 0 10px;padding:0}
+html.kg-free #Journal .kgs dl>hr{display:block;margin:0 0 14px;border:0;border-top:1px dotted #BDBDC2}
+html.kg-free #Journal .kgs dl>dt,html.kg-free #Journal .kgs dl>dd{position:relative;margin:0;padding:0 6px 0 40px;font-size:14.5px;line-height:1.75}
+html.kg-free #Journal .kgs dl>dt{margin:0 0 8px;font-weight:700;color:#1E1E1E}
+html.kg-free #Journal .kgs dl>dd{margin:0 0 14px;color:#333}
+html.kg-free #Journal .kgs dl>:is(dt,dd)>img:first-child{position:absolute;left:4px;top:0;width:26px;height:26px;object-fit:contain}
+
 html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
 
 /* 縦長の見本は大きさを抑える */
