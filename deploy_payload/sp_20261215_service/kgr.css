@@ -75,7 +75,3 @@ html.kg-rev #main-column .pageNav_top .pageL,html.kg-rev #main-column .pageNav_t
 html.kg-rev #main-column .kgr-pg{gap:6px}
 }
 }
-/* 文章の右端をそろえる（先方の指示 2026-12-18 14:28、全ページ共通） */
-@media (max-width:768px){
-html.kg-rev #main-column :is(.reviewTxt p,section.rating .comment p){text-align:justify;text-justify:inter-character}
-}

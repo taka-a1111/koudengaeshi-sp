@@ -100,3 +100,8 @@
 - ④ 「お届け先が多い場合」の欄と目次の行を削除（アンカー manner4・nagare・bangou は残した）
 - ⑤ サービス解説を先方のデザイン案（60196574）の構成と文章に（.kgs-carehero・.kgs-care、アイコンは案の線画）。今の文にあったのし・挨拶状へのリンクはなくなる
 - PCは今の本文のまま（kgs-pconly）
+
+## 全ページを左揃えに戻した（2026-12-19、先方の 12/18 19:38「文字は左揃えのまま文字間も修正前の距離で。全て適応」、left_align_g.py）
+- kgs.css・kgr.css から右端そろえ（text-align:justify・text-justify:inter-character）の指定を外した。前の版は kgs_v11.css・kgr_v4.css
+- 最新の見本18ページから、その指定だけを外した版を別名で作成（aisatsu8・noshi7・oshiharai4・koe5・chumon3・nagare4・fukusu3・faq3・tokucho3・tesage3・soryo3・jiyubun3・mochu3・tokuten3・cashback3・point3・card3・houjin3）。前の版との差はその指定とBUILDの行だけ。一覧 mihon.html も差し替え
+- 左右の余白（--kgs-pad）や文字の大きさは変えていない
