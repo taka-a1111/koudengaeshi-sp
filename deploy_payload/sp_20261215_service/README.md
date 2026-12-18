@@ -91,3 +91,12 @@
 - 4種の注文方法：手順を番号つきの枠の流れ（ol.kgs-fl、01〜05）に。先方の画像 60195385
 - 全ページ共通：本文の右端をそろえた（kgs.css の :where(...) で text-align:justify。align 属性・text-align の style がある段落は除く）。お客様の声は kgr.css に同じ指定を足した
 - ほかのページは、見本の本文はそのままで kgs.css・kgs.js だけ新しくした版を別名で作った（aisatsu7・noshi6・oshiharai3・koe4・nagare2・fukusu2・tokucho2・tesage2・jiyubun2・mochu2・tokuten2・cashback2・point2・card2・houjin2）。前の版の材料は kgs_v9.css・kgs_v9.js・kgr_v3.css・kgr_v3.js・body_entries8_v1/42_v1/206_v1.html
+
+## ご注文の流れ 第3版（2026-12-18、先方の 15:54・16:02、build_f.py）
+- 見本：sp/nagare3.html（一覧 mihon.html も差し替え）。前の版の材料は kgs_v10.css・body_entries2_v1.html
+- ① ページ名の帯と目次の間を空けた（.kgs-sponly の先頭の目次に上の余白。複数配送のページも作り直すと同じになる）
+- ② 選べるご注文方法は、先方の画像が届いていないので今の形のまま（12/18 17:25 に再送を依頼）
+- ③ ご注文からお届けまでの流れを、先方の文章の4段階1つに（ol.kgs-tl2）。2つの流れと「名前入り挨拶状の下書き」の注記はなくなる
+- ④ 「お届け先が多い場合」の欄と目次の行を削除（アンカー manner4・nagare・bangou は残した）
+- ⑤ サービス解説を先方のデザイン案（60196574）の構成と文章に（.kgs-carehero・.kgs-care、アイコンは案の線画）。今の文にあったのし・挨拶状へのリンクはなくなる
+- PCは今の本文のまま（kgs-pconly）
