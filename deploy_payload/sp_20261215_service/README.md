@@ -105,3 +105,13 @@
 - kgs.css・kgr.css から右端そろえ（text-align:justify・text-justify:inter-character）の指定を外した。前の版は kgs_v11.css・kgr_v4.css
 - 最新の見本18ページから、その指定だけを外した版を別名で作成（aisatsu8・noshi7・oshiharai4・koe5・chumon3・nagare4・fukusu3・faq3・tokucho3・tesage3・soryo3・jiyubun3・mochu3・tokuten3・cashback3・point3・card3・houjin3）。前の版との差はその指定とBUILDの行だけ。一覧 mihon.html も差し替え
 - 左右の余白（--kgs-pad）や文字の大きさは変えていない
+
+## 先方のデザイン案で作り直した4ページと、選べるご注文方法（2026-12-20、先方の 12/18 20:08〜12/19 03:44、build_g.py）
+- 見本：sp/jiyubun4.html（232 完全自由文）、point4.html（227 ポイント還元）、tesage4.html（36 手提げ袋）、tokuten4.html（233 大口注文の特典）、nagare5.html（2 ご注文の流れ）。一覧 mihon.html も差し替え
+- 案のHTML（60199114・60199310・60202215・60202273）の構成と文章で、スマホだけ新しい形（.kgx、kgs.css の末尾）。PCは今の本文のまま（kgs-pconly）。entries/227 は本文に閉じ忘れの div があるので、BeautifulSoup で閉じてから包む
+- 案の上部の黒い見出しの枠は、ページ名が金色の帯で出るので使っていない（送料のページと同じ扱い）。目次は今の共通デザイン
+- 案の仮のもの：完全自由文の見本の図 → 今の挨拶状の画像（説明文は今のページの「定型文の見本」のまま）。大口注文の「画像」の枠 → 今のページの各章の画像。リンクの仮表示・見本のURL → 本番のページ（キャンペーン entries/7、完全自由文 232、喪中はがき 34、送料無料 SHOP/9997、ご注文方法 224、注文方法のカードは entries/8 の各章）
+- ポイントの新規会員登録・マイページのボタンは両方ダークグレー（先方の指示）。行き先は今のページと同じ /_ga/login.cgi
+- スマホで出なくなるもの：ポイントの画像 point_kangen.gif、手提げ袋の写真 paper2.png、大口注文の上部のエクセル注文のボタン（案にないため）
+- 選べるご注文方法：番号つきの一覧を、画像 60202296 の2列×2段のカード（.kgx-mg）に。大口注文の5章も同じカード
+- 前の版の材料は kgs_v12.css・body_entries232_v1/227_v1/36_v1/233_v1.html・body_entries2_v2.html
