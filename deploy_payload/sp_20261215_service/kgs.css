@@ -592,3 +592,66 @@ html.kg-free #Journal .kgs a.kgs-more{display:flex;align-items:center;justify-co
 html.kg-free #Journal .kgs a.kgs-more::after{content:"";flex:0 0 8px;width:8px;height:8px;border-top:2px solid #754687;border-right:2px solid #754687;transform:rotate(45deg)}
 html.kg-free #Journal .kgs.kgs-payn h4 .kgs-nb{display:inline-block;white-space:nowrap}
 }
+
+/* キャッシュバック（先方の画像 60227917〜60227919）とメッセージカード（2026-12-21）。スマホだけ */
+@media (max-width:768px){
+html.kg-free #Journal .kgs-cb h3.kgx-st{padding:15px 12px!important;text-align:center!important}
+html.kg-free #Journal .kgs-cb h4.kgx-lb{margin:12px 0 0!important;padding:1px 0 1px 11px!important;border:0!important;border-left:4px solid var(--x-ink)!important;background:none!important;color:var(--x-ink)!important;font-family:var(--kgs-got)!important;font-size:18px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs-cb svg.kgx-i{fill:none;stroke:#4A4C52;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs-cb .kgx-cb1{padding:18px 14px 14px;border:1px solid var(--x-line);background:#fff;text-align:center}
+html.kg-free #Journal .kgs-cb .kgx-cb1>svg{width:30px;height:30px;margin:0 auto 6px;display:block}
+html.kg-free #Journal .kgs-cb .kgx-cb1>b{display:block;padding:0 0 15px;border-bottom:1px solid var(--x-line);font-size:17px;line-height:1.6}
+html.kg-free #Journal .kgs-cb .kgx-cb1>p{margin:16px 0 0;font-size:min(27px,7.2vw);font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs-cb .kgx-cb1>p small{font-size:14px;font-weight:400}
+html.kg-free #Journal .kgs-cb .kgx-cb1>i{display:block;margin:4px 0 8px;font-style:normal;font-size:18px;line-height:1.4;color:var(--x-gold)}
+html.kg-free #Journal .kgs-cb .kgx-cb1>div{padding:18px 8px 16px;background:#F3F0E9}
+html.kg-free #Journal .kgs-cb .kgx-cb1>div strong{display:block;font-size:min(46px,12vw);font-weight:500;line-height:1.25;color:var(--x-gold);font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs-cb .kgx-cb1>div span{display:block;margin:4px 0 0;font-size:19px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs-cb .kgx-cb1>small{display:block;margin:13px 0 0;font-size:12.5px;line-height:1.6;color:var(--x-mut)}
+html.kg-free #Journal .kgs-cb .kgx-ml{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;padding:13px 14px;background:#F0F0F0;font-size:14px;line-height:1.7;color:#444}
+html.kg-free #Journal .kgs-cb .kgx-ml svg{width:22px;height:22px;margin-top:1px}
+/* 割引率の表 */
+html.kg-free #Journal .kgs-cb table.kgx-rt{width:100%;border-collapse:collapse;background:#fff;font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs-cb table.kgx-rt :is(th,td){padding:11px 6px;border:1px solid var(--x-line);text-align:center;vertical-align:middle;font-size:14px;line-height:1.5;color:var(--x-ink);background:#fff}
+html.kg-free #Journal .kgs-cb table.kgx-rt thead th{padding:9px 4px;background:#EBEBEB;font-size:13px;font-weight:700}
+html.kg-free #Journal .kgs-cb table.kgx-rt tbody th{font-weight:700;font-size:min(17px,4.4vw);white-space:nowrap}
+html.kg-free #Journal .kgs-cb table.kgx-rt tbody th small{font-size:12px;font-weight:400}
+html.kg-free #Journal .kgs-cb table.kgx-rt td.kgx-of{background:#F7F5EF}
+html.kg-free #Journal .kgs-cb table.kgx-rt td b{font-size:min(23px,6vw);line-height:1.2;color:var(--x-gold)}
+html.kg-free #Journal .kgs-cb table.kgx-rt td small{font-size:12px}
+/* お支払い方法別のご利用方法 */
+html.kg-free #Journal .kgs-cb .kgx-pw{border:1px solid var(--x-line);background:#fff}
+html.kg-free #Journal .kgs-cb .kgx-pw>b{display:flex;align-items:center;gap:9px;padding:12px;background:#E9E9E9;font-size:16px;line-height:1.5}
+html.kg-free #Journal .kgs-cb .kgx-pw>b svg{width:20px;height:20px;flex:none;stroke-width:1.8}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol{display:grid;grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr) 12px minmax(0,1fr);gap:5px;align-items:start;margin:0;padding:12px 10px 0;list-style:none}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol>li{margin:0;padding:0;list-style:none;text-align:center;font-size:min(12.5px,3.25vw);font-weight:700;line-height:1.5;letter-spacing:-.02em}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol>li>span{display:grid;place-items:center;height:62px;margin:0 0 8px;background:#F3F3F3}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol>li>span.kgx-nw{display:inline-block;height:auto;margin:0;background:none;white-space:nowrap}
+html.kg-free #Journal .kgs-cb #menu_left .kgs-lb .kgs-nb{display:inline-block;white-space:nowrap}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol>li>span svg{width:46px;height:46px;padding:7px;border-radius:50%;background:#E0E0E0;box-sizing:border-box}
+html.kg-free #Journal .kgs-cb .kgx-pw>ol>li.kgx-ar{padding-top:19px;font-size:17px;font-weight:400;color:#777}
+html.kg-free #Journal .kgs-cb .kgx-pw>p{margin:0;padding:10px 12px 13px;font-size:14px;line-height:1.7;color:#444}
+/* ご注文・お支払い前の確認 */
+html.kg-free #Journal .kgs-cb .kgx-al{display:flex;align-items:center;gap:10px;padding:13px 12px;border:1px solid #D0C8B8;background:var(--x-warm);font-size:min(16px,4.1vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs-cb .kgx-al svg{width:21px;height:21px;flex:none;stroke:var(--x-gold);stroke-width:1.8}
+html.kg-free #Journal .kgs-cb .kgx-ck{border:1px solid var(--x-line);background:#fff}
+html.kg-free #Journal .kgs-cb .kgx-ck>b{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:stretch;background:#EBEBEB;font-size:min(16px,4.1vw);line-height:1.5}
+html.kg-free #Journal .kgs-cb .kgx-ck>b i{display:grid;place-items:center;min-height:48px;background:var(--x-ink);color:#D4C28E;font-style:normal;font-weight:500;font-size:18px}
+html.kg-free #Journal .kgs-cb .kgx-ck>b span{align-self:center;padding:7px 12px}
+html.kg-free #Journal .kgs-cb .kgx-ck>p{margin:0;padding:12px;font-size:14.5px;line-height:1.75;color:#444}
+html.kg-free #Journal .kgs-cb .kgs-intro{margin-bottom:20px}
+html.kg-free #Journal .kgs .kgs-intro.kgs-msg{padding-bottom:22px}
+html.kg-free #Journal .kgs .kgs-intro.kgs-msg::before{content:"";display:block;height:8px;background:var(--kgs-dk)}
+html.kg-free #Journal .kgs .kgs-intro.kgs-msg .kgs-lead{margin:26px 0 16px;font-size:min(24px,6.2vw);line-height:1.65;color:#2B2B2E}
+html.kg-free #Journal .kgs .kgs-item>a.kgs-fig.kgs-card{width:72%;align-self:center}
+html.kg-free #Journal .kgs .kgs-item>a.kgs-card img{width:100%;padding:0;border:0;background:none}
+}
+
+/* スクロール時に左右へ動かないようにする（先方の指示 2026-12-21 15:24、全ページ共通・スマホだけ）。
+   画面の右外で待機していたメニュー（#sub-column、right:-60%）を画面の内側に置いて切り抜きで隠し、横方向の移動を止める */
+@media (max-width:768px){
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+}

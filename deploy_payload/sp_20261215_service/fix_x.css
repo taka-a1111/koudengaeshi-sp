@@ -1,0 +1,9 @@
+
+/* スクロール時に左右へ動かないようにする（先方の指示 2026-12-21 15:24、全ページ共通・スマホだけ）。
+   画面の右外で待機していたメニュー（#sub-column、right:-60%）を画面の内側に置いて切り抜きで隠し、横方向の移動を止める */
+@media (max-width:768px){
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+}

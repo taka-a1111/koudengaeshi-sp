@@ -131,3 +131,10 @@
 - リンク：詳しくはこちらから＝anshin/index.html（カード）と entries/7.html#cashback1（キャッシュバック。本番の #Refund2 は今のページに存在しないため変更）、手順はこちらから＝cart6 の shiharai/index.html
 - 原稿からの直し：「AMEX、 JCB、の各カード」→「AMEX、JCBの各カード」、Amazon Pay の文末に「。」
 - 送料：送料無料のカードを「商品名に【送料無料】がついた商品は 1点から送料無料」に。送料一覧・よくあるご質問は今のまま
+
+## メッセージカード 第3版（card4）・キャッシュバック 第3版（cashback4）・全ページの左右固定（2026-12-21、先方の 12/21 15:16・15:24・16:14、build_j.py）
+- card4：のし・挨拶状のページと同じ形（画像 → 名前 → 用途・金額・のし上の表 .kgs-item/.kgs-spec、1章は和紙の地 .kgs-intro）。各種類の今の説明文は先方の「用途・金額・のし上」に置き換えた。画像は大きいほうの pic-labo/card_*.png
+- cashback4：画像 60227917〜60227919 の形（.kgs-cb）。上部に大口のお客様へのメッセージ（60227920 のような和紙の地。画像のロゴと写真は使っていない）。２章の割引率の表（image/info/cashback.jpg）は、画像の中の数字を文字の表にした（.kgx-rt）
+- 左右のぶれ：fix_x.css。テーマの html{overflow-y:scroll} で横方向が auto になり、メニュー #sub-column が画面の右外（right:-60%）に置かれていた。メニューを画面の内側に置いて clip-path と visibility で隠し、html・body の横の移動を止めた。検証環境ではぶれ自体を再現できていないので、実機で確かめる。kgs.css・kgr.css の末尾にも入れた。本番では head追記に同じ指定を入れる
+- 全18ページを番号を1つ上げた別名で作成（本文は同じ）：aisatsu9・noshi8・oshiharai6・koe6・chumon4・nagare6・fukusu4・faq4・tokucho4・tesage6・soryo6・jiyubun6・mochu4・tokuten5・cashback4・point5・card4・houjin4
+- 前の版の材料：kgs_v15.css・kgr_v5.css・body_entries33_v1.html・body_entries7_v1.html
