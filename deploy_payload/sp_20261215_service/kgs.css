@@ -578,3 +578,17 @@ html.kg-free #Journal .kgx .kgx-dw p{margin:6px 0 0;font-size:14px;line-height:1
 html.kg-free #Journal .kgx .kgx-bag{margin:0 0 6px;border:0;background:none}
 html.kg-free #Journal .kgx .kgx-bag img{display:block;width:100%;height:auto}
 }
+
+/* お支払い方法：先方の 2026-12-21 の文章とロゴ（60225265〜60225269）。スマホだけ */
+@media (max-width:768px){
+html.kg-free #Journal .kgs .kgs-lg{margin:4px 0 16px;text-align:center}
+html.kg-free #Journal .kgs .kgs-lg img{display:block;width:min(150px,40vw);height:auto;margin:0 auto}
+html.kg-free #Journal .kgs .kgs-lgw img{width:100%}
+html.kg-free #Journal .kgs .kgs-lgs{display:grid;gap:12px;margin:4px 0 18px}
+html.kg-free #Journal .kgs .kgs-lgs>div{border:1px solid #B9B9BE;background:#fff;text-align:center}
+html.kg-free #Journal .kgs .kgs-lgs b{display:block;padding:9px 8px;background:#EEEEEF;font-size:15px;line-height:1.5;color:#222}
+html.kg-free #Journal .kgs .kgs-lgs img{display:block;width:min(290px,86%);height:auto;margin:12px auto}
+html.kg-free #Journal .kgs a.kgs-more{display:flex;align-items:center;justify-content:center;gap:12px;min-height:46px;margin:0 0 18px;padding:10px 8px;border:1px solid #303236;background:#fff;color:#202020!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs a.kgs-more::after{content:"";flex:0 0 8px;width:8px;height:8px;border-top:2px solid #754687;border-right:2px solid #754687;transform:rotate(45deg)}
+html.kg-free #Journal .kgs.kgs-payn h4 .kgs-nb{display:inline-block;white-space:nowrap}
+}
