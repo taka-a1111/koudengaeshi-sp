@@ -655,3 +655,37 @@ html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
 html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
 html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
 }
+
+/* 当店の特徴（先方のデザイン案 60230781、2026-12-21 20:36。build_k.py） */
+@media (max-width:768px){
+html.kg-free #Journal .kgs-tk h3.kgx-st{padding:15px 14px!important}
+html.kg-free #Journal .kgs-tk svg.kgx-i{fill:none;stroke:#4A4C52;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs-tk .kgx-img{border:0;background:none}
+html.kg-free #Journal .kgs-tk .kgx-wq{padding:16px 15px 6px;border:1px solid var(--x-line);background:#F5F5F5}
+html.kg-free #Journal .kgs-tk .kgx-wq>b{display:flex;align-items:center;gap:9px;margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid #CFCFCF;font-size:min(16px,4.2vw);line-height:1.5}
+html.kg-free #Journal .kgs-tk .kgx-wq>b svg{width:21px;height:21px;flex:none}
+html.kg-free #Journal .kgs-tk .kgx-wq ul.kgx-chk li{font-size:14.5px}
+html.kg-free #Journal .kgs-tk h4.kgx-lb{margin:4px 0 -4px!important;padding:1px 0 1px 11px!important;border:0!important;border-left:4px solid var(--x-ink)!important;background:none!important;color:var(--x-ink)!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.7vw)!important;font-weight:700;line-height:1.5;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs-tk .kgx-pr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px;background:#EEEEEE;font-size:14px;line-height:1.6}
+html.kg-free #Journal .kgs-tk .kgx-pr b{white-space:nowrap;font-size:14.5px}
+html.kg-free #Journal .kgs-tk a.kgx-go{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;padding:10px 32px;background:var(--x-ink);color:#fff!important;text-decoration:none!important;text-align:center;font-size:min(15.5px,4.1vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs-tk a.kgx-go::after{content:"›";position:absolute;right:14px;top:50%;transform:translateY(-54%);font-size:22px;font-weight:400;line-height:1}
+html.kg-free #Journal .kgs-tk .kgx-mo{display:grid;justify-items:center;gap:4px;padding:20px 10px;border:1px solid var(--x-line);background:#F5F5F5;text-align:center;line-height:1.55}
+html.kg-free #Journal .kgs-tk .kgx-mo>b{font-size:15px}
+html.kg-free #Journal .kgs-tk .kgx-mo>p{font-size:min(26px,6.9vw);font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs-tk .kgx-mo>p small{font-size:14.5px;font-weight:400}
+html.kg-free #Journal .kgs-tk .kgx-mo>strong{font-size:min(20px,5.4vw)}
+html.kg-free #Journal .kgs-tk .kgx-mo>small{font-size:12.5px;color:var(--x-mut)}
+html.kg-free #Journal .kgs-tk .kgx-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+html.kg-free #Journal .kgs-tk .kgx-two>div{display:grid;justify-items:center;align-content:center;gap:7px;min-width:0;padding:17px 6px 15px;background:#EEEEEE;text-align:center;font-size:min(15px,4vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs-tk .kgx-two svg{width:38px;height:38px}
+html.kg-free #Journal .kgs-tk .kgx-two.kgx-ln>div{border:1px solid var(--x-line);background:#fff}
+html.kg-free #Journal .kgs-tk .kgx-two strong{font-size:min(27px,7vw);line-height:1.3;color:var(--x-gold)}
+html.kg-free #Journal .kgs-tk .kgx-bk{border:1px solid var(--x-line);background:#fff;text-align:center}
+html.kg-free #Journal .kgs-tk .kgx-bk>b{display:block;padding:12px 8px;background:#EEEEEE;font-size:min(16px,4.2vw);line-height:1.6}
+html.kg-free #Journal .kgs-tk .kgx-bk>div{display:grid;justify-items:center;gap:3px;padding:18px 8px 19px}
+html.kg-free #Journal .kgs-tk .kgx-bk p{font-size:min(15px,4vw)}
+html.kg-free #Journal .kgs-tk .kgx-bk strong{font-size:min(35px,9vw);line-height:1.35;color:var(--x-gold);font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs-tk .kgx-bk span{font-size:min(18px,4.8vw);font-weight:700}
+html.kg-free #Journal .kgs-tk p.kgx-nt{padding:12px 13px;background:#EEEEEE;font-size:13.5px}
+}

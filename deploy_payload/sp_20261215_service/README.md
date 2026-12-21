@@ -138,3 +138,11 @@
 - 左右のぶれ：fix_x.css。テーマの html{overflow-y:scroll} で横方向が auto になり、メニュー #sub-column が画面の右外（right:-60%）に置かれていた。メニューを画面の内側に置いて clip-path と visibility で隠し、html・body の横の移動を止めた。検証環境ではぶれ自体を再現できていないので、実機で確かめる。kgs.css・kgr.css の末尾にも入れた。本番では head追記に同じ指定を入れる
 - 全18ページを番号を1つ上げた別名で作成（本文は同じ）：aisatsu9・noshi8・oshiharai6・koe6・chumon4・nagare6・fukusu4・faq4・tokucho4・tesage6・soryo6・jiyubun6・mochu4・tokuten5・cashback4・point5・card4・houjin4
 - 前の版の材料：kgs_v15.css・kgr_v5.css・body_entries33_v1.html・body_entries7_v1.html
+
+## 当店の特徴 第3版（tokucho5）・キャッシュバック 第4版（cashback5）（2026-12-21、先方の 12/21 20:35・20:36、build_k.py）
+- tokucho5：先方のデザイン案（60230781「当店の特徴ページ案.html」）の構成と文章で、スマホだけ新しい形（.kgx.kgs-tk、kgs.css の末尾）。PCは今の本文のまま（kgs-pconly）
+- 案の「画像」の枠 → 今のページの各章の画像（pic-labo/toutentokucyo-1〜6.jpg）。ボタンの仮リンク・見本のURL → 本番のページ（entries/31・29・36・34・7・227）。上部の黒い見出しの枠はページ名の金色の帯があるので使わない。目次は今の共通デザイン
+- 案の文章になってスマホで出なくなるもの：喪中ハガキの「お名前が異なる2種類も作成可能」、ポイントの「追加注文のタイミングによっては使用できない場合がある」、「業界でもトップクラスの1％」、手提げ袋の「備考欄にご記載ください」など
+- cashback5：「業界トップクラスのサービスを」→「充実したサービスを」（先方の了承）。目次の1番が幅 360px 以下で枠からはみ出していたのを直した（cashback4 の不具合）
+- 点検は check_k.py。一覧 mihon.html はまだ差し替えていない（先方への案内と同時に差し替える）
+- 前の版の材料：kgs_v16.css・body_entries231_v1.html・body_entries7_v2.html
