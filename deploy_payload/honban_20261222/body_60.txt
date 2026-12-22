@@ -1,5 +1,5 @@
 <div class="free kgs">
-<p> <!--
+<!--
 <script>
 var ua = navigator.userAgent;
 var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=430&fid=13&<BASE_QUERY>';
@@ -21,5 +21,5 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 </p><br/>
 <h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　御社でご指定された完全オリジナル挨拶状を無料作成！</h3>
 <p>お亡くなりになられた方にふさわしい挨拶状の文面を御社でご指定していただければ無料で作成させていただきます。</p><br/>
-</div> </p>
+</div>
 </div>

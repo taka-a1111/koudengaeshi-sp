@@ -1,7 +1,7 @@
 <div class="free kgs">
 <div class="kgs-pconly">
 
-<p> <!-- <script>
+<!-- <script>
 var ua = navigator.userAgent;
 var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=1250&fid=36&pcflg=1';
 if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
@@ -47,7 +47,7 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 <p>
 ◇商品個数を超える追加分の挨拶状は１枚２２０円（税込）にて承ります。<br/>
 </p>
-</div> </p>
+</div>
 
 </div>
 <div class="kgs-sponly kgx" style="display:none">
@@ -79,11 +79,11 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 <div class="kgx-sec">
 <div class="kgx-steps kgx-sep">
 <div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>01</b></div><div class="kgx-sb"><b>ご希望の文章をご提出</b><p>ご注文時の備考欄またはメールにて、オリジナルの文章をお送りください。</p></div></div>
-<div class="kgx-arw" aria-hidden="true">⌄</div>
+<div class="kgx-arw" aria-hidden="true">&#8964;</div>
 <div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>02</b></div><div class="kgx-sb"><b>挨拶状の作成</b><p>いただいた文章を専用用紙に合わせて、丁寧にレイアウトいたします。</p></div></div>
-<div class="kgx-arw" aria-hidden="true">⌄</div>
+<div class="kgx-arw" aria-hidden="true">&#8964;</div>
 <div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>03</b></div><div class="kgx-sb"><b>お見本のご確認</b><p>印刷前にPDFをお送りいたします。文章やお名前などをご確認ください。</p></div></div>
-<div class="kgx-arw" aria-hidden="true">⌄</div>
+<div class="kgx-arw" aria-hidden="true">&#8964;</div>
 <div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>04</b></div><div class="kgx-sb"><b>印刷・商品のお届け</b><p>内容の確認後に印刷し、ご注文の商品に挨拶状を添えてお届けいたします。</p></div></div>
 </div>
 <div class="kgx-note"><b>文章の文字数について</b>美しい仕上がりのため、300文字以内を目安に文章をご用意ください。</div>
@@ -91,7 +91,7 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 <a id="jiyuu3" name="jiyuu3"></a>
 <h3 class="kgx-st">３．ご利用にあたっての注意点</h3>
 <div class="kgx-sec">
-<div class="kgx-fee"><b>ⓘ　挨拶状の追加について</b><p>ご注文の商品個数を超える追加分につきましては、下記の料金にて承ります。</p><div class="kgx-fr"><span>追加挨拶状 1枚につき</span><b>220円 <small>税込</small></b></div></div>
+<div class="kgx-fee"><b>&#9432;　挨拶状の追加について</b><p>ご注文の商品個数を超える追加分につきましては、下記の料金にて承ります。</p><div class="kgx-fr"><span>追加挨拶状 1枚につき</span><b>220円 <small>税込</small></b></div></div>
 </div>
 </div>
 </div>

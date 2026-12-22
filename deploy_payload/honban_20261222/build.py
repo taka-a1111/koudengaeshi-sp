@@ -43,6 +43,9 @@ if __name__ == '__main__':
             i = t.index('<div class="free'); body = t[i:t.index('<!-- ENTRY-PAGE CONTENT-AREA END', i)]
             body = body[:body.index('<div class="state_r">')].rstrip()
             assert body.endswith('</div>'); body = body[:-6].rstrip() + '\n'      # 最後の1つは .journal-cont の閉じ
+            # 本文を保存すると、配信のときに <p> 本文 </p> で包まれる。見本に写っていたその枠は材料から外す
+            body, k = re.subn(r'<p>\s*(?=<!--)', '', body, count=1); assert k == 1
+            i = body.index('<div class="kgs-sponly') if 'kgs-sponly' in body else len(body); q = body.rindex('</div> </p>', 0, i); body = body[:q + 6] + body[q + 11:]
             body = body.replace('https://koudengaeshi-sp.vercel.app/sp/img/jiyubun-omoi.jpg', IMG)
             pages = []
             for w in (390, 1280):
@@ -65,6 +68,8 @@ if __name__ == '__main__':
             out.append('/* PCは今と1pxも変えない：外側の枠の中の空の段落に付く余白を消す */\n@media (min-width:769px){\nhtml.kg-free #Journal .free.kgs>p,html.kg-free #Journal .free.kgs>.kgs-pconly>p{margin:0!important;padding:0!important;width:auto}\n}')
             css2 = '\n'.join(out); assert 'vercel' not in css2 + body, re.findall(r'.{60}vercel.{40}', css2 + body)
             head = f'<!-- kg-service {n} 2026-12-22 start -->\n<style>\n{css2}\n</style>\n' + (JS if n == 232 else '') + f'<!-- kg-service {n} 2026-12-22 end -->\n'
+            # 管理画面の文字コードで化けないよう、JISにない記号は数字の書き方にする
+            body = ''.join(c if ord(c) < 128 or c.encode('euc_jp', 'ignore') else '&#%d;' % ord(c) for c in body)
             for tg in ('div', 'span', 'a', 'h3', 'ul', 'li', 'svg', 'figure', 'b', 'small'):
                 o, c = len(re.findall(r'<%s\b' % tg, body)), len(re.findall(r'</%s>' % tg, body)); assert o == c, (n, tg, o, c)
             open(f'head_{n}.txt', 'w', encoding='utf-8').write(head); open(f'body_{n}.txt', 'w', encoding='utf-8').write(body)

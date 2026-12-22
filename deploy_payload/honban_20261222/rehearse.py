@@ -13,7 +13,7 @@ def live(n):
     raise SystemExit('本番のHTMLが取れない')
 def splice(t, n):
     i = t.index('<div class="journal-cont">') + len('<div class="journal-cont">'); j = t.index('<div class="state_r">', i); j = t.rindex('</div>', i, j)
-    t = t[:i] + '\n' + open(f'body_{n}.txt', encoding='utf-8').read() + t[j:]
+    t = t[:i] + '\n      <p> ' + open(f'body_{n}.txt', encoding='utf-8').read().strip() + ' </p>\n    ' + t[j:]
     k = t.index('</head>'); return t[:k] + open(f'head_{n}.txt', encoding='utf-8').read() + t[k:]
 M = '''()=>{const W=innerWidth,q=s=>[...document.querySelectorAll(s)].filter(e=>e.offsetParent!==null||getComputedStyle(e).position==='fixed'),r=e=>e.getBoundingClientRect();
 return {h:document.body.scrollHeight,ovf:document.documentElement.scrollWidth-W,out:q('#Journal *').filter(e=>r(e).width&&(r(e).right>W+1||r(e).left<-1)&&!e.closest('.kgm-hero,article>h2')).length,
