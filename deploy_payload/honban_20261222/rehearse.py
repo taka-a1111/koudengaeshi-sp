@@ -5,7 +5,8 @@ OUT = '/tmp/reh'; os.makedirs(OUT, exist_ok=True)
 UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1'
 B = 'https://koudengaesi-e-shop.net/hpgen/HPB/entries/%d.html'
 OMOI = open('../../sp/img/jiyubun-omoi.jpg', 'rb').read()
-def live(n):
+def live(n, f=None):
+    if f: return open(f, encoding='utf-8').read()
     for _ in range(8):
         r = subprocess.run(['curl', '-s', '-A', UA, B % n + f'?nc={time.time()}'], capture_output=True).stdout.decode('utf-8')
         if '<div id="Journal">' in r: return r
@@ -14,7 +15,7 @@ def live(n):
 def splice(t, n):
     i = t.index('<div class="journal-cont">') + len('<div class="journal-cont">'); j = t.index('<div class="state_r">', i); j = t.rindex('</div>', i, j)
     t = t[:i] + '\n      <p> ' + open(f'body_{n}.txt', encoding='utf-8').read().strip() + ' </p>\n    ' + t[j:]
-    k = t.index('</head>'); return t[:k] + open(f'head_{n}.txt', encoding='utf-8').read() + t[k:]
+    return t
 M = '''()=>{const W=innerWidth,q=s=>[...document.querySelectorAll(s)].filter(e=>e.offsetParent!==null||getComputedStyle(e).position==='fixed'),r=e=>e.getBoundingClientRect();
 return {h:document.body.scrollHeight,ovf:document.documentElement.scrollWidth-W,out:q('#Journal *').filter(e=>r(e).width&&(r(e).right>W+1||r(e).left<-1)&&!e.closest('.kgm-hero,article>h2')).length,
 broken:[...document.images].filter(i=>i.offsetParent&&i.complete&&!i.naturalWidth).map(i=>i.src.split('/').pop()),small:W<769?q('#Journal .kgs a').filter(a=>r(a).height&&r(a).height<44).map(a=>a.textContent.trim().slice(0,12)):[],

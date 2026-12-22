@@ -72,7 +72,8 @@ if __name__ == '__main__':
             body = ''.join(c if ord(c) < 128 or c.encode('euc_jp', 'ignore') else '&#%d;' % ord(c) for c in body)
             for tg in ('div', 'span', 'a', 'h3', 'ul', 'li', 'svg', 'figure', 'b', 'small'):
                 o, c = len(re.findall(r'<%s\b' % tg, body)), len(re.findall(r'</%s>' % tg, body)); assert o == c, (n, tg, o, c)
-            open(f'head_{n}.txt', 'w', encoding='utf-8').write(head); open(f'body_{n}.txt', 'w', encoding='utf-8').write(body)
+            # headタグ欄に何か入れると、お店共通のheadタグ（Google広告の計測タグ）がそのページだけ出なくなる（12/22 に本番で確認）。だから本文の先頭に入れ、headタグ欄は空のままにする
+            body = head + body; open(f'body_{n}.txt', 'w', encoding='utf-8').write(body)
             print(n, f, '規則', tot, '→', css2.count('{'), 'head', len(head), '字 body', len(body), '字', '円記号', '¥' in head + body)
         b.close()
     s.kill()

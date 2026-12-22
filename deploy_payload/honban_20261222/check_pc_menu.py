@@ -4,7 +4,7 @@ from PIL import Image, ImageChops
 with sync_playwright() as p:
     b=p.chromium.launch(proxy={'server':os.environ['HTTPS_PROXY']},args=['--ignore-certificate-errors'])
     for n in (60,232):
-        old=live(n)
+        old=live(n,f'/tmp/p{n}.html')
         for tag,H in (('old',old),('new',splice(old,n))):
             for w in (390,1280):
                 c=b.new_context(viewport={'width':w,'height':900},is_mobile=w<769,has_touch=w<769,ignore_https_errors=True,**({'user_agent':UA} if w<769 else {})); g=c.new_page(); er=[]; g.on('pageerror',lambda e:er.append(str(e)[:90]))
