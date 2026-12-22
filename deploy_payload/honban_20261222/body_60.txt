@@ -1,0 +1,25 @@
+<div class="free kgs">
+<p> <!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=430&fid=13&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+<div class="free">
+<br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　カートで１００件までご注文可能！（業界最大級）</h3><p>一度のご注文が１００件までできるのは業界では最大級！大量のショップカートでのご注文には当店をご利用ください。</p><br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　エクセルで５００件まで一度に注文可能！</h3><p>お届け先がたくさんある場合はエクセルでの注文シートをご活用ください。当店のエクセルシートは一度に５００件ものお届け先が入力できます。</p><br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　見積自動作成機能付きエクセルシートは当店だけ。</h3>
+<p>エクセルシートでのご注文には当店オリジナルの見積自動作成機能が付いておりますので一目で確認できて便利です。</p><br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　購入金額に応じて最大５％割引！</h3>
+<p>高額購入者様には嬉しいキャッシュバックキャンペーン！ぜひご利用ください。</p><br/><img align="bottom" alt="キャッシュバックキャンペーン割引一覧表" border="0" class="kgs-img" hspace="0" src="https://koudengaesi-e-shop.net/image/info/cashback.jpg" vspace="0"/><br/>
+<br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　お客様で作成したお届け先一覧表（住所録）でご注文可能！</h3>
+<p>会社などで作成されたお届け先住所録でもメールもしくはＦＡＸにてお送りいただければ受付いたしております。<br/><span class="aka">※郵便番号、住所、建物名、氏名、お電話番号、お届け商品を明確に記載してください。</span>
+</p><br/>
+<h3 class="houjintitle"><img align="bottom" border="0" hspace="0" src="https://koudengaesi-e-shop.net/pic-labo/icon1.gif" style="vertical-align: middle;" vspace="0"/>　御社でご指定された完全オリジナル挨拶状を無料作成！</h3>
+<p>お亡くなりになられた方にふさわしい挨拶状の文面を御社でご指定していただければ無料で作成させていただきます。</p><br/>
+</div> </p>
+</div>

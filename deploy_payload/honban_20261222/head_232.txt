@@ -1,0 +1,127 @@
+<!-- kg-service 232 2026-12-22 start -->
+<style>
+@media (max-width:768px){
+html.kg-free #Journal{--kgs-p:#41214B;--kgs-p2:#7A4489;--kgs-dk:#34353A;--kgs-bg:#F3F3F4;--kgs-line:#D6D6D9;--kgs-pad:14px;
+ --kgs-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;
+ --kgs-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--kgs-min)!important;font-weight:700;font-size:min(21px,5.45vw);line-height:1.5;letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #Journal article>h2 a{color:#2B2B2B!important;text-decoration:none!important}
+html.kg-free #Journal article>h2 .kgs-t1{display:block;font-size:14px;font-weight:600;color:#2B2B2B;margin:0}
+html.kg-free #Journal article>h2 .kgs-t2{display:block;font-size:23px}
+html.kg-free #Journal .kgs{padding:0 var(--kgs-pad)!important;font-family:var(--kgs-got)!important;font-size:14.5px;line-height:1.8;color:#222;text-align:left;overflow-wrap:anywhere}
+html.kg-free #Journal .kgs *{box-sizing:border-box;font-family:inherit}
+html.kg-free #Journal .kgs img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0}
+html.kg-free #Journal .kgs b{font-weight:700}
+html.kg-free #Journal .kgs :is(p,li,.kgs-tx span,.kgs-frame span,.kgs-note){text-wrap:pretty}
+html.kg-free #Journal .kgs p{font-size:14.5px;line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+html.kg-free #Journal .kgs p a{color:#5E2E6B!important;text-decoration:underline!important;text-underline-offset:3px}
+html.kg-free #Journal .kgs a[id]:empty{display:block;height:0;scroll-margin-top:8px}
+html.kg-free #Journal .kgs #menuwrap{width:auto;margin:0 0 40px;padding:0;border:0;background:#FAFAFA}
+html.kg-free #Journal .kgs #menumokuji{position:relative;margin:0 0 12px;padding:17px 0 25px;border:0;background:var(--kgs-dk);text-align:center;font-size:20px;font-weight:700;letter-spacing:.3em;text-indent:.3em;color:#fff;line-height:1.4!important;height:auto!important;width:auto!important;float:none!important}
+html.kg-free #Journal .kgs #menumokuji::after{content:"";position:absolute;left:50%;bottom:12px;width:100px;height:2px;margin-left:-50px;background:#B09E6C}
+html.kg-free #Journal .kgs #menu_left{float:none;width:auto;margin:0;padding:0 12px 14px}
+html.kg-free #Journal .kgs #menu_left ul{display:block;margin:0;padding:0;list-style:none}
+html.kg-free #Journal .kgs #menu_left li{position:relative;margin:0;padding:0;list-style:none;background:none;border:0}
+html.kg-free #Journal .kgs #menu_left li.kgs-l1{margin:0 0 9px}
+html.kg-free #Journal .kgs #menu_left li.kgs-l1>a{display:grid;grid-template-columns:38px minmax(0,1fr);padding:0;color:#222!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.45}
+html.kg-free #Journal .kgs #menu_left .kgs-no{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--kgs-dk);border-bottom:1px solid #A7A7A7;font-size:0}
+html.kg-free #Journal .kgs #menu_left .kgs-no::before{content:attr(data-n);font-size:21px;font-weight:700;line-height:1;color:#D4C28E}
+html.kg-free #Journal .kgs #menu_left .kgs-lb{display:flex;align-items:center;min-height:46px;padding:7px 8px 7px 9px;background:#EEE;border-bottom:1px solid #A7A7A7;text-wrap:pretty;word-break:auto-phrase}
+html.kg-free #Journal .kgs #menu_left li a:active .kgs-lb{background:#E4E4E7}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c){margin:0 0 23px!important;padding:12px!important;border:0!important;background:var(--kgs-dk)!important;box-shadow:inset 0 0 0 3px var(--kgs-dk),inset 0 0 0 4px rgba(255,255,255,.38),0 3px 0 #8A6A97;color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #main-column:has(.kgs){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgs)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgs)>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important;margin:0!important}
+html.kg-free #wrapper.spsDrawerClose div#contents article div#main-column:has(.kgs) div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
+html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
+html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
+}
+@media (min-width:769px){
+.kgs .kgs-sponly{display:none}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx{--x-ink:#303236;--x-gold:#A1854E;--x-warm:#F7F6F3;--x-soft:#F2F2F2;--x-line:#D5D5D2;--x-mut:#646464;color:var(--x-ink);font-size:14.5px;line-height:1.85}
+html.kg-free #Journal .kgx :is(p,h4,figure){margin:0;padding:0}
+html.kg-free #Journal .kgx b{font-weight:700}
+html.kg-free #Journal .kgx svg.kgx-i{width:34px;height:34px;fill:none;stroke:#51545A;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgx .kgx-offer{display:grid;justify-items:center;gap:10px;margin:0 0 26px;padding:21px 14px;border:1px solid #D0C8B8;background:var(--x-warm);text-align:center}
+html.kg-free #Journal .kgx .kgx-offer hr{width:100%;margin:2px 0;border:0;border-top:1px solid #D1CCC2}
+html.kg-free #Journal .kgx .kgx-cap{font-size:14px;color:#64615C}
+html.kg-free #Journal .kgx .kgx-amount{font-size:min(36px,8.6vw);font-weight:700;letter-spacing:.02em;line-height:1.4}
+html.kg-free #Journal .kgx .kgx-amount small{font-size:13px;font-weight:500;letter-spacing:0}
+html.kg-free #Journal .kgx .kgx-reg{font-size:14px;color:#777;text-decoration:line-through}
+html.kg-free #Journal .kgx .kgx-free{font-size:min(38px,9vw);font-weight:700;line-height:1.4}
+html.kg-free #Journal .kgx .kgx-free small{font-size:min(17px,4.3vw);font-weight:600}
+html.kg-free #Journal .kgx .kgx-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;width:100%}
+html.kg-free #Journal .kgx h3.kgx-st{margin:30px 0 0!important;padding:13px 12px!important;border:0!important;background:var(--x-ink)!important;box-shadow:none!important;color:#fff!important;text-align:left!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:600!important;line-height:1.6!important;letter-spacing:0;scroll-margin-top:8px;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgx .kgx-sec{display:grid;gap:15px;padding:16px 1px 0}
+html.kg-free #Journal .kgx .kgx-lead{text-align:center;font-size:min(22px,5.6vw);font-weight:700;line-height:1.6}
+html.kg-free #Journal .kgx .kgx-note{padding:14px;background:#F1F1EF;font-size:13.5px;line-height:1.8}
+html.kg-free #Journal .kgx .kgx-note>b{display:block;margin:0 0 4px;font-size:14.5px}
+html.kg-free #Journal .kgx figure.kgx-fig{padding:20px 14px;background:#F5F4F0;text-align:center}
+html.kg-free #Journal .kgx .kgx-card{display:block;max-width:500px;margin:0 auto;padding:12px 10px;border:1px solid #CECAC1;background:#fff}
+html.kg-free #Journal .kgx .kgx-card img{display:block;width:100%;height:auto}
+html.kg-free #Journal .kgx .kgx-card span,html.kg-free #Journal .kgx figure.kgx-fig figcaption{display:block;margin:8px 0 0;font-size:12px;line-height:1.6;color:#777}
+html.kg-free #Journal .kgx .kgx-steps{display:grid;gap:0}
+html.kg-free #Journal .kgx .kgx-steps.kgx-sep{gap:7px}
+html.kg-free #Journal .kgx .kgx-step{display:grid;grid-template-columns:66px minmax(0,1fr)}
+html.kg-free #Journal .kgx .kgx-sep .kgx-step{border:1px solid var(--x-line)}
+html.kg-free #Journal .kgx .kgx-sn{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;background:#EEEEEC;line-height:1.25}
+html.kg-free #Journal .kgx .kgx-sn small{font-size:10.5px;letter-spacing:.1em;color:#777}
+html.kg-free #Journal .kgx .kgx-sn b{font-size:26px;font-weight:600}
+html.kg-free #Journal .kgx .kgx-sb{padding:14px 12px}
+html.kg-free #Journal .kgx .kgx-sb b{display:block;margin:0 0 4px;font-size:15.5px;line-height:1.6}
+html.kg-free #Journal .kgx .kgx-sb p{font-size:13.5px;line-height:1.75;color:var(--x-mut)}
+html.kg-free #Journal .kgx .kgx-arw{text-align:center;color:#888;line-height:1;font-size:18px}
+html.kg-free #Journal .kgx .kgx-fee{padding:16px 15px;border:1px solid var(--x-line)}
+html.kg-free #Journal .kgx .kgx-fee>b{display:block;margin:0 0 6px;font-size:15px}
+html.kg-free #Journal .kgx .kgx-fee>p{font-size:13.5px}
+html.kg-free #Journal .kgx .kgx-fr{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--x-line);font-size:14px}
+html.kg-free #Journal .kgx .kgx-fr b{font-size:25px;white-space:nowrap}
+html.kg-free #Journal .kgx .kgx-fr small{font-size:11px;font-weight:400;color:#777}
+html.kg-free #Journal .kgx :is(.kgx-fe,.kgx-dl>div strong,.kgx-dl>b,.kgx-h,.kgx-lead,.kgx-warm>b,.kgx-sup>b,.kgx-hl>b){text-wrap:balance;word-break:auto-phrase}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx .kgx-fc{gap:12px}
+html.kg-free #Journal .kgx .kgx-fe2{display:grid;justify-items:center;align-content:start;gap:12px;min-width:0;padding:20px 6px 18px;border:1px solid var(--x-line);border-top:4px solid var(--x-ink);background:#fff;text-align:center}
+html.kg-free #Journal .kgx .kgx-fe2 .kgx-ic{display:grid;place-items:center;width:min(76px,19vw);height:min(76px,19vw);border-radius:50%;background:#F0EEE9}
+html.kg-free #Journal .kgx .kgx-fe2 svg.kgx-i{width:min(36px,9vw);height:min(36px,9vw);stroke:var(--x-gold);stroke-width:1.8}
+html.kg-free #Journal .kgx .kgx-fe2 b{font-size:min(16px,4.1vw);line-height:1.55;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgx .kgx-fe2 b::after{content:"";display:block;width:26px;height:2px;margin:10px auto 0;background:var(--x-gold)}
+html.kg-free #Journal .kgx p.kgx-ctr{text-align:center;text-wrap:balance;word-break:auto-phrase}
+}
+@media (max-width:768px){
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs a.kgl-go{display:flex;align-items:center;justify-content:center;gap:16px;min-height:56px;margin:14px 0 0;padding:10px 8px;background:#303236;color:#fff!important;text-decoration:none!important;font-size:min(16px,4.2vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs a.kgl-go::after{content:"";flex:none;width:8px;height:8px;border-top:2px solid #D4C28E;border-right:2px solid #D4C28E;transform:rotate(45deg)}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs.kgs.kgs h3:is(.m_choden,.title_c,.kgs-bar,.kgx-st,.houjintitle){display:block;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;letter-spacing:0!important;text-wrap:balance;word-break:auto-phrase;scroll-margin-top:8px}
+html.kg-free #Journal .kgs .kgm-hero{margin:0 calc(50% - 50vw) 24px;line-height:0}
+html.kg-free #Journal .kgs .kgm-hero img{display:block;width:100%;height:auto;margin:0}
+html.kg-free #Journal .kgx .kgx-free.kgm-gd{color:var(--x-gold)}
+html.kg-free #Journal .kgx .kgx-free.kgm-gd small{color:var(--x-ink)}
+html.kg-free #Journal .kgx .kgx-sec>a.kgl-go{margin:4px 0 0}
+}
+/* PCは今と1pxも変えない：外側の枠の中の空の段落に付く余白を消す */
+@media (min-width:769px){
+html.kg-free #Journal .free.kgs>p,html.kg-free #Journal .free.kgs>.kgs-pconly>p{margin:0!important;padding:0!important;width:auto}
+}
+</style>
+<script>
+(function(){try{if(!window.matchMedia('(max-width:768px)').matches)return;
+ document.addEventListener('DOMContentLoaded',function(){
+  [].forEach.call(document.querySelectorAll('#Journal .kgs>.kgs-pconly a[id],#Journal .kgs>.kgs-pconly a[name]'),function(x){x.removeAttribute('id');x.removeAttribute('name');});
+  var hs=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(hs)setTimeout(function(){hs.scrollIntoView();},0);
+  var a=document.querySelector('#Journal article>h2 a');if(!a||a.querySelector('.kgs-t1'))return;
+  var t=a.textContent.trim().split('　');if(t.length!==2)return;a.textContent='';
+  ['kgs-t1','kgs-t2'].forEach(function(c,i){var s=document.createElement('span');s.className=c;s.textContent=t[i];a.appendChild(s);});
+ });}catch(e){}})();
+</script>
+<!-- kg-service 232 2026-12-22 end -->
