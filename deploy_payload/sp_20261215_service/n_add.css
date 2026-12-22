@@ -1,0 +1,27 @@
+
+/* 先方の 2026-12-22 21:36〜23:32 の指示（キャッシュバック 60243328〜331・4種の注文方法 60243407〜409・ご注文の流れ 60243746〜748・のしの備考・大口特典）。スマホだけ */
+@media (max-width:768px){
+/* アクセス計測の1pxの画像が、縦並びの指定で画面幅に広がるのを止める。パンくずの下の空きも詰める（12/22 21:36） */
+html.kg-free #main-column:has(.kgs)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgs){padding-bottom:0!important}
+/* キャッシュバック */
+html.kg-free #Journal .kgs-cb #menu_left .kgs-lb.kgn-1l{white-space:nowrap;font-size:min(15px,3.72vw)!important;letter-spacing:-.01em}
+html.kg-free #Journal .kgs .kgn-img{margin:2px calc(50% - 50vw);line-height:0}
+html.kg-free #Journal .kgs .kgn-img img{display:block;width:100%;height:auto;margin:0}
+html.kg-free #Journal .kgs-cb h4.kgx-lb.kgn-lb{display:flex;align-items:center;gap:13px;min-height:58px;margin:12px 0 0!important;padding:10px 15px!important;border:1px solid #BFBBAF!important;background:linear-gradient(#FAFAF7,#F2F1EC)!important;font-size:min(18px,4.7vw)!important}
+html.kg-free #Journal .kgs h4.kgn-lb svg{flex:none;width:25px;height:25px;fill:none;stroke:#94794A;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs-cb .kgx-pw>b.kgn-no{display:grid;grid-template-columns:min(52px,13.5vw) minmax(0,1fr);gap:0;align-items:stretch;min-height:50px;padding:0;background:#E9E9E9;font-size:min(16.5px,4.3vw);color:#2B2C30}
+html.kg-free #Journal .kgs-cb .kgx-pw>b.kgn-no i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:500;font-size:20px;line-height:1}
+html.kg-free #Journal .kgs-cb .kgx-pw>b.kgn-no span{align-self:center;padding:8px 6px 8px 11px}
+/* 4種の注文方法：手順の枠を同じ高さに、囲みの左の線をなくす */
+html.kg-free #Journal .kgs ol.kgl-st.kgn-eq{grid-auto-rows:1fr}
+html.kg-free #Journal .kgs ol.kgl-st.kgn-eq li{min-height:76px}
+html.kg-free #Journal .kgs .kgs-note.kgn-nl{padding:14px 15px;border-left:0}
+/* ご注文の流れ：Excelのイラスト（支給画像） */
+html.kg-free #Journal .kgs .kgm-cd>a>img{width:64px;height:64px;margin:15px auto 7px}
+/* のし：備考をよくあるご質問と同じ開閉の形に */
+html.kg-free #Journal .kgs-faq.kgn-fq dl>dd p{margin:0 0 9px;padding:0;font-size:14.5px;line-height:1.8;color:#2B2B2B}
+html.kg-free #Journal .kgs-faq.kgn-fq dl>dd p:last-child{margin-bottom:0}
+html.kg-free #Journal .kgs-faq.kgn-fq dl{margin:0 0 14px}
+html.kg-free #Journal .kgs p.kgn-ct{text-align:center;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+}
