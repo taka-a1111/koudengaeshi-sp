@@ -1,0 +1,371 @@
+<!-- kg-service 8 2026-12-23 start -->
+<style>
+@media (max-width:768px){
+html.kg-free #Journal{--kgs-p:#303236;--kgs-p2:#34353A;--kgs-dk:#34353A;--kgs-bg:#F3F3F4;--kgs-line:#D6D6D9;--kgs-pad:14px;
+ --kgs-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;
+ --kgs-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--kgs-min)!important;font-weight:700;font-size:min(21px,5.45vw);line-height:1.5;letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #Journal article>h2 a{color:#2B2B2B!important;text-decoration:none!important}
+html.kg-free #Journal .kgs{padding:0 var(--kgs-pad)!important;font-family:var(--kgs-got)!important;font-size:14.5px;line-height:1.8;color:#222;text-align:left;overflow-wrap:anywhere}
+html.kg-free #Journal .kgs *{box-sizing:border-box;font-family:inherit}
+html.kg-free #Journal .kgs img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0}
+html.kg-free #Journal .kgs b{font-weight:700}
+html.kg-free #Journal .kgs :is(p,li,.kgs-tx span,.kgs-frame span,.kgs-note){text-wrap:pretty}
+html.kg-free #Journal .kgs i{font-style:normal}
+html.kg-free #Journal .kgs p{font-size:14.5px;line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+html.kg-free #Journal .kgs p a{color:#34353A!important;text-decoration:underline!important;text-underline-offset:3px}
+html.kg-free #Journal .kgs a[id]:empty{display:block;height:0;scroll-margin-top:8px}
+html.kg-free #Journal .kgs #menuwrap{width:auto;margin:0 0 40px;padding:0;border:0;background:#FAFAFA}
+html.kg-free #Journal .kgs #menumokuji{position:relative;margin:0 0 12px;padding:17px 0 25px;border:0;background:var(--kgs-dk);text-align:center;font-size:20px;font-weight:700;letter-spacing:.3em;text-indent:.3em;color:#fff;line-height:1.4!important;height:auto!important;width:auto!important;float:none!important}
+html.kg-free #Journal .kgs #menumokuji::after{content:"";position:absolute;left:50%;bottom:12px;width:100px;height:2px;margin-left:-50px;background:#B09E6C}
+html.kg-free #Journal .kgs #menu_left{float:none;width:auto;margin:0;padding:0 12px 14px}
+html.kg-free #Journal .kgs #menu_left ul{display:block;margin:0;padding:0;list-style:none}
+html.kg-free #Journal .kgs #menu_left li{position:relative;margin:0;padding:0;list-style:none;background:none;border:0}
+html.kg-free #Journal .kgs #menu_left li.kgs-hide{display:none}
+html.kg-free #Journal .kgs #menu_left li.kgs-l1{margin:0 0 9px}
+html.kg-free #Journal .kgs #menu_left li.kgs-l1>a{display:grid;grid-template-columns:38px minmax(0,1fr);padding:0;color:#222!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.45}
+html.kg-free #Journal .kgs #menu_left .kgs-no{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--kgs-dk);border-bottom:1px solid #A7A7A7;font-size:0}
+html.kg-free #Journal .kgs #menu_left .kgs-no::before{content:attr(data-n);font-size:21px;font-weight:700;line-height:1;color:#D4C28E}
+html.kg-free #Journal .kgs #menu_left .kgs-lb{display:flex;align-items:center;min-height:46px;padding:7px 8px 7px 9px;background:#EEE;border-bottom:1px solid #A7A7A7;text-wrap:pretty;word-break:auto-phrase}
+html.kg-free #Journal .kgs #menu_left .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs #menu_left li a:active .kgs-lb{background:#E4E4E7}
+html.kg-free #Journal .kgs h3:is(.m_choden,.title_c){margin:0 0 23px!important;padding:12px!important;border:0!important;background:var(--kgs-dk)!important;box-shadow:inset 0 0 0 3px var(--kgs-dk),inset 0 0 0 4px rgba(255,255,255,.38),0 3px 0 #77777C;color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs .kgs-note{margin:0 0 16px;padding:12px 14px;background:#F0F0F2;border:0;border-left:3px solid #A7A7AC;font-size:14px;line-height:1.7;color:#222}
+html.kg-free #main-column:has(.kgs){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgs)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgs)>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important;margin:0!important}
+html.kg-free #wrapper.spsDrawerClose div#contents article div#main-column:has(.kgs) div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+html.kg-free #Journal .kgs .kgs-nav button:disabled{opacity:.3}
+html.kg-free #Journal .kgs .kgs-acc .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs .kgs-accb.kgs-hide{display:none}
+html.kg-free #Journal .kgs .kgs-en{display:block;font-size:11px;font-weight:500;letter-spacing:.18em;line-height:1.4;color:#8A8A90}
+html.kg-free #Journal .kgs a.kgs-btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;margin:0 0 16px;padding:10px 14px;background:var(--kgs-dk);color:#fff!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.4;text-align:center}
+html.kg-free #Journal .kgs a.kgs-btn::after{content:"";width:7px;height:7px;border-top:2px solid #CCB060;border-right:2px solid #CCB060;transform:rotate(45deg)}
+html.kg-free #Journal .kgs ul.kgs-check{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin:0;padding:0;list-style:none}
+html.kg-free #Journal .kgs ul.kgs-check li{position:relative;margin:0;padding:0 0 0 22px;list-style:none;background:none;font-size:14px;line-height:1.55;color:#222}
+html.kg-free #Journal .kgs ul.kgs-check li::before{content:"";position:absolute;left:3px;top:4px;width:6px;height:11px;border-right:2px solid #34353A;border-bottom:2px solid #34353A;transform:rotate(45deg)}
+html.kg-free #Journal .kgs .kgs-tel{display:block;margin:0 0 16px;padding:20px 16px;background:var(--kgs-dk);text-align:center;color:#fff}
+html.kg-free #Journal .kgs .kgs-tel .kgs-en{color:#BDBDC2}
+html.kg-free #Journal .kgs .kgs-tel b{display:block;margin:4px 0 6px;font-family:var(--kgs-min)!important;font-size:17px;color:#fff}
+html.kg-free #Journal .kgs .kgs-tel a{display:inline-block;padding:4px 0;font-size:30px;font-weight:700;letter-spacing:.02em;line-height:1.3;color:#fff!important;text-decoration:none!important}
+html.kg-free #Journal .kgs .kgs-tel>span:not(.kgs-en){display:block;font-size:13px;line-height:1.7;color:#E6E6E8}
+html.kg-free #Journal .kgs-order h3.m_choden{scroll-margin-top:8px}
+html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
+html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
+html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
+html.kg-free #Journal .kgs .kgs-up{margin:14px 0 34px!important;text-align:right}
+html.kg-free #Journal .kgs .kgs-up a{display:inline-block;padding:11px 18px;border:1px solid #77777C;background:#fff;color:#303236!important;font-size:14px;font-weight:700;line-height:20px;text-decoration:none!important}
+html.kg-free #Journal .kgs .kgs-up a::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px -1px 0;border-left:1.5px solid #34353A;border-top:1.5px solid #34353A;transform:rotate(45deg)}
+html.kg-free #Journal .kgs-faq dl>dt.kgs-open{margin:0}
+html.kg-free #Journal .kgs-faq dl>dt .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs-faq dl>dd.kgs-hide{display:none}
+}
+@media (min-width:769px){
+.kgs .kgs-note{margin:0 0 30px;line-height:1.7}
+.kgs .kgs-sponly{display:none}
+}
+@media (max-width:768px){
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs ol.kgl-st{display:grid;gap:10px;margin:0 0 14px;padding:0;list-style:none;border:0}
+html.kg-free #Journal .kgs ol.kgl-st li{display:grid;grid-template-columns:min(54px,14vw) minmax(0,1fr);align-items:stretch;min-height:64px;margin:0;padding:0;list-style:none;border:1px solid #C9C9CC;background:#fff;font-size:15px;font-weight:500;line-height:1.65;color:#2B2C30;text-align:left}
+html.kg-free #Journal .kgs ol.kgl-st li>i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-size:20px;font-weight:500;letter-spacing:.02em;line-height:1}
+html.kg-free #Journal .kgs ol.kgl-st li>span{align-self:center;padding:12px 12px 12px 14px;text-wrap:pretty;word-break:auto-phrase}
+html.kg-free #Journal .kgs svg.kgl-i{fill:none;stroke:#4A4C52;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs .kgl-bx{margin:0 0 16px;border:1px solid #C9C9CC;background:#fff}
+html.kg-free #Journal .kgs .kgl-bx>b{display:flex;align-items:center;gap:9px;padding:11px 12px;background:#E7E7E7;font-size:16px;font-weight:700;line-height:1.5;color:#2B2C30}
+html.kg-free #Journal .kgs .kgl-bx>b svg{flex:none;width:21px;height:21px}
+html.kg-free #Journal .kgs .kgl-bx>div{padding:14px 12px}
+html.kg-free #Journal .kgs a.kgl-bt{display:grid;grid-template-columns:34px minmax(0,1fr) 24px;align-items:center;gap:6px;min-height:62px;margin:0 0 14px;padding:10px 14px;background:#8F403C;color:#fff!important;text-decoration:none!important;text-align:center;font-size:min(15.5px,4.1vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs a.kgl-bt.kgl-gr{background:#3F5A49}
+html.kg-free #Journal .kgs a.kgl-bt svg{stroke:#fff;width:34px;height:34px;stroke-width:1.3}
+html.kg-free #Journal .kgs a.kgl-bt svg:last-child{width:20px;height:20px;stroke-width:1.9;justify-self:end}
+html.kg-free #Journal .kgs .kgl-ct{margin:0 0 14px;border:1px solid #C9C9CC;background:#fff;text-align:center}
+html.kg-free #Journal .kgs .kgl-ct>b{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px 8px;background:#E7E7E7;font-size:15.5px;font-weight:700;line-height:1.5;color:#2B2C30}
+html.kg-free #Journal .kgs .kgl-ct>b svg{width:20px;height:20px}
+html.kg-free #Journal .kgs .kgl-ct>strong{display:block;padding:14px 6px;font-size:min(29px,7.6vw);font-weight:700;letter-spacing:.02em;line-height:1.4;color:#2C6399;font-variant-numeric:tabular-nums}
+html.kg-free #Journal .kgs .kgl-ct>a{display:flex;align-items:center;justify-content:center;min-height:62px;padding:8px 6px;font-size:min(17px,4.4vw);font-weight:700;color:#34353A!important;text-decoration:underline!important;overflow-wrap:anywhere}
+html.kg-free #Journal .kgs p.kgl-nt{margin:0 0 18px;padding:13px 14px;background:#F1F1F1;font-size:13.5px;line-height:1.75;color:#555}
+html.kg-free #Journal .kgs .kgl-pn{margin:0 0 14px;padding:14px 14px 13px;background:#F3F3F4;border-top:3px solid #303236}
+html.kg-free #Journal .kgs .kgl-pn>b{display:block;margin:0 0 4px;font-size:16px;line-height:1.6;color:#2B2C30}
+html.kg-free #Journal .kgs .kgl-pn>p{margin:0;padding:0;font-size:14.5px;line-height:1.75}
+html.kg-free #Journal .kgs .kgl-bx ul.kgs-check{margin:0}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs.kgs.kgs h3:is(.m_choden,.title_c,.kgs-bar,.kgx-st,.houjintitle){display:block;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;letter-spacing:0!important;text-wrap:balance;word-break:auto-phrase;scroll-margin-top:8px}
+html.kg-free #Journal .kgs .kgs-tel span{text-wrap:balance;word-break:auto-phrase}
+}
+@media (max-width:768px){
+html.kg-free #main-column:has(.kgs)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgs){padding-bottom:0!important}
+html.kg-free #Journal .kgs ol.kgl-st.kgn-eq{grid-auto-rows:1fr}
+html.kg-free #Journal .kgs ol.kgl-st.kgn-eq li{min-height:76px}
+html.kg-free #Journal .kgs .kgs-note.kgn-nl{padding:14px 15px;border-left:0}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs #menuwrap.kgp-mt{margin-top:24px!important}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs ul.kgs-check li::before{border-right-color:#7A4489;border-bottom-color:#7A4489}
+html.kg-free #Journal .kgs .kgl-ct>a{color:#5E2E6B!important}
+html.kg-free #Journal .kgs .kgs-up a{border-color:#8A6A97;color:#41214B!important}
+html.kg-free #Journal .kgs .kgs-up a::before{border-left-color:#7A4489;border-top-color:#7A4489}
+}
+@media (min-width:769px){
+html #Journal .free.kgs{display:none!important}
+}
+@media (max-width:768px){
+html #Journal .kgp-pc{display:none!important}
+}
+</style>
+<script>
+(function(){try{
+ if(!document.documentElement.classList.contains('kg-free'))return;
+ document.addEventListener('DOMContentLoaded',function(){
+  /* ページ名の全角スペースで2行に分ける（スマホのみ） */
+  if(!window.matchMedia('(max-width:768px)').matches)return;
+  /* PCとスマホで本文を分けているページ（注文方法など）は、スマホではPC側のアンカーを外し、ページ内リンクと#付きのURLがスマホ側へ飛ぶようにする */
+  var pc=[].slice.call(document.querySelectorAll('#Journal .kgp-pc a[id],#Journal .kgp-pc a[name]'));
+  if(pc.length){pc.forEach(function(x){x.removeAttribute('id');x.removeAttribute('name');});
+   var hs=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(hs)setTimeout(function(){hs.scrollIntoView();},0);}
+  /* よくあるご質問：質問（dt）を押すと答え（dd）が開く。JSが動かないときは全部開いたまま */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-faq dl>dt'),function(dt,i){
+   if(dt.querySelector('.kgs-tg'))return;
+   var ds=[],n=dt.nextElementSibling;while(n&&n.tagName!=='DT'){if(n.tagName==='DD')ds.push(n);n=n.nextElementSibling;}
+   if(!ds.length)return;
+   /* 「Q」「A」の画像の後ろの全角スペースはスマホでは外す（画像の代わりに印を出すため） */
+   [dt].concat(ds).forEach(function(e){var m=e.firstElementChild,x=(m&&m.tagName==='IMG'&&e.firstChild===m)?m.nextSibling:e.firstChild;if(x&&x.nodeType===3)x.nodeValue=x.nodeValue.replace(/^[\s\u3000]+/,'');});
+   var b=document.createElement('button');b.type='button';b.className='kgs-tg';ds[0].id=ds[0].id||'kgs-faq'+i;b.setAttribute('aria-controls',ds[0].id);
+   function set(o){b.setAttribute('aria-label',o?'答えを閉じる':'答えを開く');b.setAttribute('aria-expanded',o?'true':'false');dt.classList.toggle('kgs-open',o);ds.forEach(function(d){d.classList.toggle('kgs-hide',!o);});}
+   dt.classList.add('kgs-q');dt.appendChild(b);set(false);
+   dt.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;set(b.getAttribute('aria-expanded')!=='true');});});
+  /* 目次の小項目を開け閉めする（JSが動かないときは全部出たまま） */
+  var ls=[].slice.call(document.querySelectorAll('#Journal .kgs #menu_left li')),cur=null,g=[];
+  ls.forEach(function(li){if(li.classList.contains('kgs-l1')){cur={p:li,c:[]};g.push(cur);}else if(cur){cur.c.push(li);}});
+  g.forEach(function(x){if(!x.c.length||x.p.querySelector('.kgs-tg'))return;
+   var b=document.createElement('button');b.type='button';b.className='kgs-tg';
+   function set(o){b.setAttribute('aria-label',o?'小項目を閉じる':'小項目を開く');b.setAttribute('aria-expanded',o?'true':'false');x.c.forEach(function(l){l.classList.toggle('kgs-hide',!o);});}
+   x.p.classList.add('kgs-has');x.p.appendChild(b);set(false);b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});});
+  /* 見出しを押すと開く欄（6章の備考）。目次や #aisatsu23 から来たときは開く */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-acc'),function(w,i){
+   var h=w.querySelector('h3'),d=w.querySelector('.kgs-accb'),k=w.querySelector('a[id]');if(!h||!d||h.querySelector('.kgs-tg'))return;
+   d.id=d.id||'kgs-accb'+i;var b=document.createElement('button');b.type='button';b.className='kgs-tg';b.setAttribute('aria-controls',d.id);
+   function set(o){b.setAttribute('aria-label',o?'備考を閉じる':'備考を開く');b.setAttribute('aria-expanded',o?'true':'false');d.classList.toggle('kgs-hide',!o);}
+   function go(){if(k&&location.hash==='#'+k.id)set(true);}
+   w.classList.add('kgs-on');h.appendChild(b);set(false);go();window.addEventListener('hashchange',go);
+   h.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+   if(k)[].forEach.call(document.querySelectorAll('#Journal a[href="#'+k.id+'"]'),function(x){x.addEventListener('click',function(){set(true);});});});
+  /* 写真と文の見本のスライド（JSが動かないときも指で送れる） */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-slide'),function(w){
+   var t=w.querySelector('.kgs-track'),n=t?t.children.length:0;if(n<2||w.querySelector('.kgs-nav'))return;
+   var v=document.createElement('div'),c=document.createElement('span'),bs=[];v.className='kgs-nav';c.className='kgs-ct';
+   function at(){return Math.max(0,Math.min(n-1,Math.round(t.scrollLeft/(t.clientWidth||1))));}
+   function up(){var i=at();c.textContent=(i+1)+' / '+n;bs[0].disabled=i===0;bs[1].disabled=i===n-1;}
+   ['前の画像','次の画像'].forEach(function(l,i){var b=document.createElement('button');b.type='button';b.className=i?'kgs-nx':'kgs-pv';b.setAttribute('aria-label',l);
+    b.addEventListener('click',function(){t.scrollTo({left:(at()+(i?1:-1))*t.clientWidth,behavior:'smooth'});});bs.push(b);});
+   v.appendChild(bs[0]);v.appendChild(c);v.appendChild(bs[1]);w.appendChild(v);up();
+   var q;t.addEventListener('scroll',function(){clearTimeout(q);q=setTimeout(up,60);},{passive:true});});
+  var a=document.querySelector('#Journal article>h2 a');if(!a||a.querySelector('.kgs-t1'))return;
+  var t=a.textContent.trim().split('　');if(t.length!==2)return;
+  a.textContent='';
+  ['kgs-t1','kgs-t2'].forEach(function(c,i){var s=document.createElement('span');s.className=c;s.textContent=t[i];a.appendChild(s);});
+ });
+}catch(e){}})();
+</script>
+<!-- kg-service 8 2026-12-23 end -->
+<div class="kgp-pc">
+<!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=430&fid=9&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+<div class="free">
+<!--<div class="centerContentsBox"><img alt="選べる4種のご注文方法" src="/image/order/title01.jpg" border="0" /></div>
+	<img src="/image/com/space.gif" height="1" />-->
+
+<!--目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#eraberu1">１．当サイトよりご注文</a></li>
+<li><a href="#eraberu2">２．エクセルでご注文</a></li>
+<li><a href="#eraberu3">３．ファックスでご注文</a></li>
+<li><a href="#eraberu4">４．お電話でご注文</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで  -->
+
+<div class="fourmethod">
+<p>香典返しe-shopでは、4種類の方法でご注文が可能です。<br><br>複数宛先が簡単に記入できるエクセルファイルでのご注文や、当サイト上でボタンを押しながらカートを通してご注文が可能です。また、FAXやお電話でもご注文を受けいたします。お好きなご注文方法をお選びください。</p>
+
+<p>
+いずれのご注文方法でも、銀行振込はもちろん、<b>クレジットカード決済やコンビニ支払いにも対応</b>いたしております。</p>
+
+<p>
+<a href="/hpgen/HPB/entries/224.html"><b>複数宛の個別配送や大量注文の場合</b></a>も、カンタンにご注文いただけます。当店では、最後の一個まで責任を持ってお届け状況を確認し、その結果をご連絡いたします。安心してご依頼ください。</p></div>
+
+<div class="fourmethod">	
+<h3 class="ordermethod"><a href="#cart">１．当サイトよりご注文</a></h3>
+<p>サイト上のガイドに従いながら、ボタンを押したり、ご入力いただくことで簡単にご注文が可能です。ご不明点がある場合は、お気軽にお電話ください。</p>
+
+<h3 class="ordermethod"><a href="#excel">２．エクセルでご注文</a></h3>
+<p>複数のお届け先がある方に最適！簡単入力でのしから挨拶状までご指定できます。商品番号を記入するだけで、商品名や自動見積もりが可能な機能が付いています。</p>
+
+<h3 class="ordermethod"><a href="#fax">３．ファックスでご注文</a></h3>
+<p>インターネットでのご注文に不安がある場合やお届け先の情報をペーパーでお持ちの場合はFAX専用シートを使い簡単注文！</p>
+
+<h3 class="ordermethod"><a href="#tel">４．お電話でご注文</a></h3>
+<p>インターネットでのご注文に不安がある場合は、まずはお電話ください。<br>
+<a href="tel:0120994527"><img src="https://koudengaesi-e-shop.net/pic-labo/header_shop_phone_side.png" alt="phone" /></a></p>
+</div>
+
+	<a name="cart"></a>
+	<img src="/image/com/space.gif" height="20" /><br>
+
+<a name="eraberu1" id="eraberu1"></a>
+    <h3 class="title_c">１．当サイトよりご注文</h3>
+	<div class="orderBox inbox">
+		<p><b>「のし」「挨拶状」「包装紙」などをお選びいただき、商品をカートに入れ、「ご購入者様情報」→「お支払方法」→「お届け先」と案内に従ってご入力</b>し、ご注文ください。<br>
+		<br>
+		ご注文手続き完了後、自動配信システムにて『注文内容ご確認メール』が送信されます。<br>
+		その後、決済完了当日か遅くとも２営業日以内に、発送予定日を記載した『受注確認メール』をお送りいたします。<br><br>
+※クレジット決済の場合、カートでのご注文時に決済完了となります。<br>
+※エクセル注文、銀行振込、コンビニでご注文のお客様は、決済が完了後に発送予定日をご連絡いたします。<br>
+※挨拶状、熨斗、お届け希望日等をご確認いただきたい場合も、追ってメール等でご連絡しますので、必ずご確認ください。</p>
+</div>
+
+	<a name="excel"></a>
+	<img src="/image/com/space.gif" height="10" />
+
+<a name="eraberu2" id="eraberu2"></a>
+    <h3 class="title_c">２．エクセルでご注文</h3>
+	<div class="orderBox inbox">
+		<div class="imgBtn" align="center">
+<a onclick="function onclick(event) {
+_gaq.push(['_trackEvent', 'xls', 'ダウンロード']);
+}" href="/file/order-Excel_kouden.xlsx">
+<img alt="エクセル専用注文書をダウンロードする" src="/image/order/exceldl.jpg" /></a></div>
+		（１） 上のバナーを右クリックします。<br>
+		（２） 「名前を付けてリンク先を保存」を選択します。<br>
+		（３） 名前をつけて「保存」してください。<br>
+		（４）保存したファイルを開き、<b> 「②お客様情報の入力」「③お届先情報の入力」のシートに必要事項をご記入</b>ください。<br>
+		（５）<b> 「③お届先情報の入力」の商品番号入力欄は品番を入力すると品名と販売価格が自動表記</b>されます。<br>
+		（６）入力が完了しましたらデスクトップ等に保存し、<b>メールにファイルを添付して <a class="mailAddr" href="mailto:order@koudengaesi-e-shop.net">order@koudengaesi-e-shop.net</a> 宛に送信</b>して下さい。<br><br>
+		<div class="bikou">
+			◆通常、ご注文の営業日中か翌営業日には当店より『受注確認メール』をお送りいたします。
+		</div>
+	</div>
+
+
+	<a name="fax"></a>
+	<img src="/image/com/space.gif" height="40" /><br>
+
+<a name="eraberu3" id="eraberu3"></a>
+    <h3 class="title_c">３．ファックスでご注文</h3>
+	<div class="orderBox inbox">
+		<div class="imgBtn" align="center"><a title="FAX専用注文書をダウンロードする" href="/file/orderFAX-kouden.pdf"><img alt="FAX専用注文書をダウンロードする" src="/image/order/faxdl.jpg" border="0" /></a></div>
+		（１） 上のバナーをクリックします。<br>
+		（２） プリントアウトしてください。<br>
+		（３）<b>必要事項をご記入の上、050-3172-3040宛てに送信</b>してください。<br><br>
+		<div class="bikou">
+			◆通常、ご注文当日か遅くとも２営業日以内に折り返し『受注確認メール』をお送りします。<br><br>
+		</div>
+		<div class="kabu clearfix">
+			このファイルをご利用いただくには、Adobe Readerのプラグインが必要です。<br>
+			(Adobe社のサイトから無償でダウンロードできます。)
+			<a title="Adobe Reader" href="//get.adobe.com/jp/reader/" target="_blank"><img class="imgAdobeReader" alt="Adobe Reader" src="/image/order/banner01.gif" border="0" /></a><br>
+		</div>
+	</div>
+
+	<a name="tel"></a>
+	<img src="/image/com/space.gif" height="40" /><br>
+
+<a name="eraberu4" id="eraberu4"></a>
+    <h3 class="title_c">４．お電話でご注文</h3>
+	<div class="orderBox inbox">
+		<b>以下の（１）～（８）をご確認のうえ、お電話</b>ください。<br>ご不明点がございましたら、<b>お気軽にお電話でお問い合わせください。</b><br><br>
+		 （１）商品番号　（２）商品名　（３）数量　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/31.html">（４）挨拶状</a>　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/29.html">（５）のし</a>　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/29.html#paper">（６）包装紙</a>　（７）お届け先住所・電話　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/3.html">（８）お支払方法</a></div><br><div class="orderBox inbox"><a href="tel:0120994527"><img src="https://koudengaesi-e-shop.net/pic-labo/shop_phone.png" vspace="0" hspace="0" border="0" align="bottom" /></a><br><br>
+
+
+		<div class="bikou">◆通常、ご注文当日か遅くとも２営業日以内に折り返し『受注確認メール』をお送りします。<br>◆複数のお届け先があるご注文の場合は、簡単入力の<a title="エクセルでご注文" class="excel" href="#excel">「エクセルでご注文」</a>か<a title="エクセルでご注文" class="excel" href="#fax">「FAXでご注文」</a>をご利用いただくと便利です。<br>◆紙などに書いたお届け先一覧があれば、メール（<a class="mailAddr" href="mailto:order@koudengaesi-e-shop.net" target="_self">order@koudengaesi-e-shop.net</a> 宛て ）やファックスなどでお送りいただいても結構です。当店にてご住所や商品名などを整理させていただきます。
+		</div>
+	</div>
+	<img src="/image/com/space.gif" height="50" /><br>
+<p>
+<b>その他、ご不明点やご注文に不安がある場合は、お気軽にお電話ください。専門スタッフが丁寧に対応させていただきます。</b></p><br>
+</div>
+</div>
+<div class="free kgs kgs-order">
+
+<div class="kgs-sponly" style="display:none">
+<script>(function(){try{if(!matchMedia("(max-width:768px)").matches)return;var a=document.querySelector("#Journal article>h2 a");if(a)a.textContent="選べる4種のご注文方法";}catch(e){}})();</script>
+<a id="kgs-top" name="kgs-top"></a>
+<div id="menuwrap" class="kgp-mt">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li class="kgs-l1 kgs-solo"><a href="#cart"><span class="kgs-no" data-n="1">1．</span><span class="kgs-lb">当サイトよりご注文</span></a></li>
+<li class="kgs-l1 kgs-solo"><a href="#excel"><span class="kgs-no" data-n="2">2．</span><span class="kgs-lb">Excelでご注文</span></a></li>
+<li class="kgs-l1 kgs-solo"><a href="#fax"><span class="kgs-no" data-n="3">3．</span><span class="kgs-lb">FAXでご注文</span></a></li>
+<li class="kgs-l1 kgs-solo kgs-last"><a href="#tel"><span class="kgs-no" data-n="4">4．</span><span class="kgs-lb">お電話でご注文</span></a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<a id="cart" name="cart"></a>
+<h3 class="m_choden">１．当サイトよりご注文</h3>
+<ol class="kgl-st kgn-eq">
+<li><i>01</i><span>商品・のし・包装紙・挨拶状を選択</span></li>
+<li><i>02</i><span>商品をカートに入れる</span></li>
+<li><i>03</i><span>ご購入者様情報を入力</span></li>
+<li><i>04</i><span>お支払い方法・お届け先を指定</span></li>
+<li><i>05</i><span>ご注文内容を確認して確定</span></li>
+</ol>
+<div class="kgs-note kgn-nl">注文完了後、自動確認メールを送信します。決済完了当日から2営業日以内に発送予定日をメールでご案内します。クレジットカードは注文時に決済されます。のしや挨拶状、お届け希望日などの確認が必要な場合は別途ご連絡します。</div>
+<a class="kgs-btn" href="https://koudengaesi-e-shop.net/">商品をお選びいただく</a>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#kgs-top">目次へ</a></div>
+<a id="excel" name="excel"></a>
+<h3 class="m_choden">２．Excelでご注文</h3>
+<div class="kgl-pn"><b>複数のお届け先がある方に</b><p>商品番号の入力で商品名と価格を自動表示。のし・挨拶状もご指定いただけます。</p></div>
+<ol class="kgl-st kgn-eq">
+<li><i>01</i><span>Excel注文用紙を保存</span></li>
+<li><i>02</i><span>「②お客様情報の入力」「③お届け先情報の入力」に記入</span></li>
+<li><i>03</i><span>商品番号を入力して商品名・価格を確認</span></li>
+<li><i>04</i><span>記入済みファイルを保存し、メールに添付して送信</span></li>
+</ol>
+<a class="kgl-bt kgl-gr" href="https://koudengaesi-e-shop.net/file/order-Excel_kouden.xlsx"><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6V2.500h8.500L21 7v12.500h-5.500M16.500 2.500V7H21"/><path d="M3 6h12.500v15.500H3zM6 11l5 6M11 11l-5 6M15.500 11H18M15.500 14H18M15.500 17H18"/></svg><span>Excel注文用紙をダウンロード</span><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500v11M7.500 10.500l4.500 4.500 4.500-4.500M3.500 15v5.500h17V15"/></svg></a>
+<div class="kgl-ct"><b><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.500" width="18" height="13.500" rx="1"/><path d="m3.500 6.500 8.500 7 8.500-7"/></svg>Excel注文送信先</b><a href="mailto:order@koudengaesi-e-shop.net">order@koudengaesi-e-shop.net</a></div>
+<p class="kgl-nt">通常、注文の営業日中または翌営業日に受注確認メールをお送りします。</p>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#kgs-top">目次へ</a></div>
+<a id="fax" name="fax"></a>
+<h3 class="m_choden">３．FAXでご注文</h3>
+<div class="kgl-pn"><b>手書きで簡単注文</b><p>専用用紙に必要事項をご記入ください。</p></div>
+<ol class="kgl-st kgn-eq">
+<li><i>01</i><span>FAX注文用紙を開く</span></li>
+<li><i>02</i><span>印刷して必要事項を記入</span></li>
+<li><i>03</i><span>当店へFAXを送信</span></li>
+</ol>
+<a class="kgl-bt" href="https://koudengaesi-e-shop.net/file/orderFAX-kouden.pdf"><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9V2.500h9.500L19 7v2M14.500 2.500V7H19M5 17v4.500h14V17M2.500 9h19v8h-19z"/><path style="stroke-width:1.100" d="M6 15v-4h1.400a1.200 1.200 0 0 1 0 2.400H6M10.500 11v4h1a2 2 0 0 0 0-4zM18 11h-2.700v4M15.300 13h2.200"/></svg><span>FAX注文用紙を開く（PDF）</span><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H4.500v14.500H19V14M14 3.500h6.500V10M20 4l-9 9"/></svg></a>
+<div class="kgl-ct"><b><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3.500h10V8M7 17H3.500V8h17v9H17M7 13.500h10v7H7z"/></svg>FAX番号</b><strong>050-3172-3040</strong></div>
+<p class="kgl-nt">通常、注文当日から2営業日以内に受注確認メールをお送りします。PDFの閲覧には対応するソフトが必要です。</p>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#kgs-top">目次へ</a></div>
+<a id="tel" name="tel"></a>
+<h3 class="m_choden">４．お電話でご注文</h3>
+<p>専門スタッフがご注文をお手伝いします。</p>
+<div class="kgl-bx"><b><svg class="kgl-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.500h12v17H6zM9 3h6v3H9zM9 11h6M9 15h6"/></svg>ご注文前にご確認いただきたいこと</b><div><ul class="kgs-check"><li>商品番号</li><li>商品名</li><li>数量</li><li>挨拶状</li><li>のし</li><li>包装紙</li><li>お届け先住所・電話</li><li>お支払い方法</li></ul></div></div>
+<p class="kgl-nt">通常、注文当日から2営業日以内に受注確認メールをお送りします。複数配送にはExcel・FAX注文が便利です。お届け先一覧をメールやFAXでお送りいただくこともできます。</p>
+<div class="kgs-tel"><span class="kgs-en">ORDER &amp; SUPPORT</span><b>お電話でのご注文・ご相談</b><a href="tel:0120994527">0120-994-527</a><span>受付時間　平日 9:00〜17:00</span><span>ご相談のみでも、お気軽にお問い合わせください。</span></div>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#kgs-top">目次へ</a></div>
+</div>
+</div>

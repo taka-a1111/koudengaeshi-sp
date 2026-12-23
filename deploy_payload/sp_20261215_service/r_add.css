@@ -1,0 +1,8 @@
+
+/* ===== 2026-12-23 20:15 先方の指示（選べる4種のご注文方法だけ、チェックの印とリンクを紫に戻す。このページだけに入れる。kgs.css には入れない） ===== */
+@media (max-width:768px){
+html.kg-free #Journal .kgs ul.kgs-check li::before{border-right-color:#7A4489;border-bottom-color:#7A4489}
+html.kg-free #Journal .kgs .kgl-ct>a{color:#5E2E6B!important}
+html.kg-free #Journal .kgs .kgs-up a{border-color:#8A6A97;color:#41214B!important}
+html.kg-free #Journal .kgs .kgs-up a::before{border-left-color:#7A4489;border-top-color:#7A4489}
+}

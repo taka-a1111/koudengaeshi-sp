@@ -1,0 +1,127 @@
+<!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=430&fid=9&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+<div class="free">
+<!--<div class="centerContentsBox"><img alt="選べる4種のご注文方法" src="/image/order/title01.jpg" border="0" /></div>
+	<img src="/image/com/space.gif" height="1" />-->
+
+<!--目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#eraberu1">１．当サイトよりご注文</a></li>
+<li><a href="#eraberu2">２．エクセルでご注文</a></li>
+<li><a href="#eraberu3">３．ファックスでご注文</a></li>
+<li><a href="#eraberu4">４．お電話でご注文</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで  -->
+
+<div class="fourmethod">
+<p>香典返しe-shopでは、4種類の方法でご注文が可能です。<br><br>複数宛先が簡単に記入できるエクセルファイルでのご注文や、当サイト上でボタンを押しながらカートを通してご注文が可能です。また、FAXやお電話でもご注文を受けいたします。お好きなご注文方法をお選びください。</p>
+
+<p>
+いずれのご注文方法でも、銀行振込はもちろん、<b>クレジットカード決済やコンビニ支払いにも対応</b>いたしております。</p>
+
+<p>
+<a href="/hpgen/HPB/entries/224.html"><b>複数宛の個別配送や大量注文の場合</b></a>も、カンタンにご注文いただけます。当店では、最後の一個まで責任を持ってお届け状況を確認し、その結果をご連絡いたします。安心してご依頼ください。</p></div>
+
+<div class="fourmethod">	
+<h3 class="ordermethod"><a href="#cart">１．当サイトよりご注文</a></h3>
+<p>サイト上のガイドに従いながら、ボタンを押したり、ご入力いただくことで簡単にご注文が可能です。ご不明点がある場合は、お気軽にお電話ください。</p>
+
+<h3 class="ordermethod"><a href="#excel">２．エクセルでご注文</a></h3>
+<p>複数のお届け先がある方に最適！簡単入力でのしから挨拶状までご指定できます。商品番号を記入するだけで、商品名や自動見積もりが可能な機能が付いています。</p>
+
+<h3 class="ordermethod"><a href="#fax">３．ファックスでご注文</a></h3>
+<p>インターネットでのご注文に不安がある場合やお届け先の情報をペーパーでお持ちの場合はFAX専用シートを使い簡単注文！</p>
+
+<h3 class="ordermethod"><a href="#tel">４．お電話でご注文</a></h3>
+<p>インターネットでのご注文に不安がある場合は、まずはお電話ください。<br>
+<a href="tel:0120994527"><img src="https://koudengaesi-e-shop.net/pic-labo/header_shop_phone_side.png" alt="phone" /></a></p>
+</div>
+
+	<a name="cart"></a>
+	<img src="/image/com/space.gif" height="20" /><br>
+
+<a name="eraberu1" id="eraberu1"></a>
+    <h3 class="title_c">１．当サイトよりご注文</h3>
+	<div class="orderBox inbox">
+		<p><b>「のし」「挨拶状」「包装紙」などをお選びいただき、商品をカートに入れ、「ご購入者様情報」→「お支払方法」→「お届け先」と案内に従ってご入力</b>し、ご注文ください。<br>
+		<br>
+		ご注文手続き完了後、自動配信システムにて『注文内容ご確認メール』が送信されます。<br>
+		その後、決済完了当日か遅くとも２営業日以内に、発送予定日を記載した『受注確認メール』をお送りいたします。<br><br>
+※クレジット決済の場合、カートでのご注文時に決済完了となります。<br>
+※エクセル注文、銀行振込、コンビニでご注文のお客様は、決済が完了後に発送予定日をご連絡いたします。<br>
+※挨拶状、熨斗、お届け希望日等をご確認いただきたい場合も、追ってメール等でご連絡しますので、必ずご確認ください。</p>
+</div>
+
+	<a name="excel"></a>
+	<img src="/image/com/space.gif" height="10" />
+
+<a name="eraberu2" id="eraberu2"></a>
+    <h3 class="title_c">２．エクセルでご注文</h3>
+	<div class="orderBox inbox">
+		<div class="imgBtn" align="center">
+<a onclick="function onclick(event) {
+_gaq.push(['_trackEvent', 'xls', 'ダウンロード']);
+}" href="/file/order-Excel_kouden.xlsx">
+<img alt="エクセル専用注文書をダウンロードする" src="/image/order/exceldl.jpg" /></a></div>
+		（１） 上のバナーを右クリックします。<br>
+		（２） 「名前を付けてリンク先を保存」を選択します。<br>
+		（３） 名前をつけて「保存」してください。<br>
+		（４）保存したファイルを開き、<b> 「②お客様情報の入力」「③お届先情報の入力」のシートに必要事項をご記入</b>ください。<br>
+		（５）<b> 「③お届先情報の入力」の商品番号入力欄は品番を入力すると品名と販売価格が自動表記</b>されます。<br>
+		（６）入力が完了しましたらデスクトップ等に保存し、<b>メールにファイルを添付して <a class="mailAddr" href="mailto:order@koudengaesi-e-shop.net">order@koudengaesi-e-shop.net</a> 宛に送信</b>して下さい。<br><br>
+		<div class="bikou">
+			◆通常、ご注文の営業日中か翌営業日には当店より『受注確認メール』をお送りいたします。
+		</div>
+	</div>
+
+
+	<a name="fax"></a>
+	<img src="/image/com/space.gif" height="40" /><br>
+
+<a name="eraberu3" id="eraberu3"></a>
+    <h3 class="title_c">３．ファックスでご注文</h3>
+	<div class="orderBox inbox">
+		<div class="imgBtn" align="center"><a title="FAX専用注文書をダウンロードする" href="/file/orderFAX-kouden.pdf"><img alt="FAX専用注文書をダウンロードする" src="/image/order/faxdl.jpg" border="0" /></a></div>
+		（１） 上のバナーをクリックします。<br>
+		（２） プリントアウトしてください。<br>
+		（３）<b>必要事項をご記入の上、050-3172-3040宛てに送信</b>してください。<br><br>
+		<div class="bikou">
+			◆通常、ご注文当日か遅くとも２営業日以内に折り返し『受注確認メール』をお送りします。<br><br>
+		</div>
+		<div class="kabu clearfix">
+			このファイルをご利用いただくには、Adobe Readerのプラグインが必要です。<br>
+			(Adobe社のサイトから無償でダウンロードできます。)
+			<a title="Adobe Reader" href="//get.adobe.com/jp/reader/" target="_blank"><img class="imgAdobeReader" alt="Adobe Reader" src="/image/order/banner01.gif" border="0" /></a><br>
+		</div>
+	</div>
+
+	<a name="tel"></a>
+	<img src="/image/com/space.gif" height="40" /><br>
+
+<a name="eraberu4" id="eraberu4"></a>
+    <h3 class="title_c">４．お電話でご注文</h3>
+	<div class="orderBox inbox">
+		<b>以下の（１）～（８）をご確認のうえ、お電話</b>ください。<br>ご不明点がございましたら、<b>お気軽にお電話でお問い合わせください。</b><br><br>
+		 （１）商品番号　（２）商品名　（３）数量　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/31.html">（４）挨拶状</a>　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/29.html">（５）のし</a>　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/29.html#paper">（６）包装紙</a>　（７）お届け先住所・電話　<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/3.html">（８）お支払方法</a></div><br><div class="orderBox inbox"><a href="tel:0120994527"><img src="https://koudengaesi-e-shop.net/pic-labo/shop_phone.png" vspace="0" hspace="0" border="0" align="bottom" /></a><br><br>
+
+
+		<div class="bikou">◆通常、ご注文当日か遅くとも２営業日以内に折り返し『受注確認メール』をお送りします。<br>◆複数のお届け先があるご注文の場合は、簡単入力の<a title="エクセルでご注文" class="excel" href="#excel">「エクセルでご注文」</a>か<a title="エクセルでご注文" class="excel" href="#fax">「FAXでご注文」</a>をご利用いただくと便利です。<br>◆紙などに書いたお届け先一覧があれば、メール（<a class="mailAddr" href="mailto:order@koudengaesi-e-shop.net" target="_self">order@koudengaesi-e-shop.net</a> 宛て ）やファックスなどでお送りいただいても結構です。当店にてご住所や商品名などを整理させていただきます。
+		</div>
+	</div>
+	<img src="/image/com/space.gif" height="50" /><br>
+<p>
+<b>その他、ご不明点やご注文に不安がある場合は、お気軽にお電話ください。専門スタッフが丁寧に対応させていただきます。</b></p><br>
+</div>
