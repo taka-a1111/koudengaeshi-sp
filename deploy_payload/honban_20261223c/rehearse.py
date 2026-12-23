@@ -4,6 +4,8 @@ from playwright.sync_api import sync_playwright
 from PIL import Image, ImageChops
 from build import IMG
 OUT = os.environ.get('OUT', '/tmp/reh31'); os.makedirs(OUT, exist_ok=True); INV = {v: k for k, v in IMG.items()}
+def PIC(u):   # 本番用の画像（img/ の原本から作ったもの）。なければ見本の画像
+    f = u.split('/')[-1].split('?')[0]; return 'img/' + f if os.path.exists('img/' + f) else '../../sp/img/' + INV[f]
 UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1'
 B = 'https://koudengaesi-e-shop.net/hpgen/HPB/entries/%d.html'; px = base64.b64decode('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7')
 def live(n):
@@ -32,7 +34,7 @@ if __name__ == '__main__':
                     c = b.new_context(viewport={'width': w, 'height': 900}, is_mobile=w < 769, has_touch=w < 769, ignore_https_errors=True, **({'user_agent': UA} if w < 769 else {})); g = c.new_page(); er = []; g.on('pageerror', lambda e: er.append(str(e)[:90]))
                     c.route('**/*', lambda r: r.abort() if any(k in r.request.url.replace('ajax.googleapis', '') for k in ('google', 'yimg', 'yahoo', 'ec-optimizer')) else r.continue_())
                     c.route('**/TRACKING/**', lambda r: r.fulfill(status=200, content_type='image/gif', body=px))
-                    c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path='../../sp/img/' + INV[r.request.url.split('/')[-1].split('?')[0]]))
+                    c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path=PIC(r.request.url)))
                     u = B % n + f'?reh={tag}{w}'; c.route(u, (lambda H: (lambda r: r.fulfill(status=200, headers={'content-type': 'text/html; charset=UTF-8'}, body=H)))(html))
                     g.goto(u, wait_until='domcontentloaded', timeout=90000); g.wait_for_timeout(2500)
                     for y in range(0, g.evaluate('document.body.scrollHeight'), 700): g.evaluate(f'scrollTo(0,{y})'); g.wait_for_timeout(60)

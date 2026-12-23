@@ -10,7 +10,7 @@ with sync_playwright() as p:
             c.route('**/*', lambda r: r.abort() if any(s in r.request.url.replace('ajax.googleapis', '') for s in ('google', 'yimg', 'yahoo', 'TRACKING', 'ec-optimizer')) else r.continue_())
             u = B % 31 + f'?act={time.time()}'
             if H:
-                c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path='../../sp/img/' + INV[r.request.url.split('/')[-1].split('?')[0]]))
+                c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path=PIC(r.request.url)))
                 c.route(re.compile(re.escape(u)), lambda r: r.fulfill(status=200, headers={'content-type': 'text/html; charset=UTF-8'}, body=H))
             g.goto(u + tag, wait_until='load', timeout=90000); g.wait_for_timeout(2500)
             if tag: print(w, tag, '見出しの位置', g.evaluate("(()=>{const e=document.getElementById('aisatsu23');return [Math.round(e.getBoundingClientRect().top),!!e.closest('#kg')]})()"), er); c.close(); continue

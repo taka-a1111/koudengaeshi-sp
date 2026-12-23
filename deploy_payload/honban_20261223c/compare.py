@@ -15,7 +15,7 @@ with sync_playwright() as p:
             for k in (('full', 'short') if w < 769 else ('old', 'short')):
                 c = b.new_context(viewport={'width': w, 'height': 900}, is_mobile=w < 769, has_touch=w < 769, ignore_https_errors=True, **({'user_agent': UA} if w < 769 else {})); g = c.new_page()
                 c.route('**/*', lambda r: r.abort() if any(s in r.request.url.replace('ajax.googleapis', '') for s in ('google', 'yimg', 'yahoo', 'ec-optimizer')) else r.continue_()); c.route('**/TRACKING/**', lambda r: r.fulfill(status=200, content_type='image/gif', body=px))
-                c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path='../../sp/img/' + INV[r.request.url.split('/')[-1].split('?')[0]]))
+                c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path=PIC(r.request.url)))
                 u = B % 31 + f'?cmp={k}{w}{o}'; c.route(u, (lambda H: (lambda r: r.fulfill(status=200, headers={'content-type': 'text/html; charset=UTF-8'}, body=H)))(V[k]))
                 g.goto(u, wait_until='domcontentloaded', timeout=90000); g.wait_for_timeout(2200); g.add_style_tag(content='.pagetop,#page-top,[class*=pagetop],[id*=pagetop]{visibility:hidden!important}')
                 if o: g.evaluate("document.querySelectorAll('.free.kgs dt,.free.kgs li button').forEach(e=>e.click());[...document.querySelectorAll('.free.kgs div')].find(e=>e.scrollWidth>e.clientWidth+9).scrollTo(9999,0)")

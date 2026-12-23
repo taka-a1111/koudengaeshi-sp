@@ -15,7 +15,7 @@ with sync_playwright() as p:
     for k in ('full', 'short'):
         c = b.new_context(viewport={'width': w, 'height': 900}, is_mobile=True, has_touch=True, ignore_https_errors=True, user_agent=UA); g = c.new_page(); g.on('pageerror', lambda e: print(k, str(e)[:150]))
         c.route('**/*', lambda r: r.abort() if any(s in r.request.url.replace('ajax.googleapis', '') for s in ('google', 'yimg', 'yahoo', 'ec-optimizer')) else r.continue_()); c.route('**/TRACKING/**', lambda r: r.fulfill(status=200, content_type='image/gif', body=px))
-        c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path='../../sp/img/' + INV[r.request.url.split('/')[-1].split('?')[0]]))
+        c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path=PIC(r.request.url)))
         H = sp(old, f'body_31_full.txt' if k == 'full' else 'body_31.txt'); u = B % 31 + f'?ce={k}{w}{o}'; c.route(u, lambda r: r.fulfill(status=200, headers={'content-type': 'text/html; charset=UTF-8'}, body=H))
         g.goto(u, wait_until='domcontentloaded', timeout=90000); g.wait_for_timeout(2500)
         if o: g.evaluate("document.querySelectorAll('.free.kgs dt,.free.kgs li button').forEach(e=>e.click())")

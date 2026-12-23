@@ -5,7 +5,7 @@ with sync_playwright() as p:
     for n in map(int, sys.argv[2:]):
         c = b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True, ignore_https_errors=True, user_agent=UA); g = c.new_page(); er = []; g.on('pageerror', lambda e: er.append(str(e)[:80]))
         c.route('**/*', lambda r: r.abort() if any(s in r.request.url for s in ('google-analytics', 'googletagmanager', 'doubleclick', 'googleads', 'yimg', 'yahoo', 'TRACKING', 'ec-optimizer')) else r.continue_())
-        c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path='../../sp/img/' + INV[r.request.url.split('/')[-1].split('?')[0]]))
+        c.route(re.compile(r'/pic-labo/kg_(aisatsu|housho|washi)'), lambda r: r.fulfill(path=PIC(r.request.url)))
         u = B % n + f'?m={time.time()}'
         if sys.argv[1] == 'reh': H = splice(live(n), n); c.route(u, lambda r: r.fulfill(status=200, headers={'content-type': 'text/html; charset=UTF-8'}, body=H))
         g.goto(u, wait_until='domcontentloaded', timeout=90000); g.wait_for_timeout(3500)
