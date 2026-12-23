@@ -40,8 +40,8 @@ if __name__ == '__main__':
                     if w in (336, 390, 1280): g.screenshot(path=f'{OUT}/{n}_{w}_{tag}.png', full_page=True)
                     if w == 1280: R[tag]['t'] = g.evaluate("document.querySelector('#Journal .journal-cont').innerText.replace(/\\s+/g,'')")
                     if w == 390 and tag == 'new' and n == 29:   # 目次と備考の開閉を実際に押す
-                        g.click('#Journal .kgs #menu_left a[href="#nosi4"]'); g.wait_for_timeout(900); y = g.evaluate("(document.querySelector('a#nosi4').getBoundingClientRect().top)|0"); d = '.kgs-faq dt'; o = []
-                        for i in range(g.locator(d).count()): g.locator(d).nth(i).click(); g.wait_for_timeout(150); o.append(g.locator('.kgs-faq dd').nth(i).is_visible())
+                        g.click('#Journal .kgs #menu_left a[href="#nosi4"]'); g.wait_for_timeout(900); y = g.evaluate("(document.querySelector('a#nosi4').getBoundingClientRect().top)|0"); d = '#kg .k-faq dt'; o = []
+                        for i in range(g.locator(d).count()): g.locator(d).nth(i).click(); g.wait_for_timeout(150); o.append(g.locator('#kg .k-faq dd').nth(i).is_visible())
                         print(n, '目次4の飛び先の位置', y, '備考を押して開いたか', o)
                     c.close()
                 if w == 1280:
