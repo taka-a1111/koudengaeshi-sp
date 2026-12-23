@@ -3656,6 +3656,56 @@ html.kg-free #Journal .kgs-faq.kgn-fq dl>dd p:last-child{margin-bottom:0}
 html.kg-free #Journal .kgs-faq.kgn-fq dl{margin:0 0 14px}
 html.kg-free #Journal .kgs p.kgn-ct{text-align:center;font-weight:700;text-wrap:balance;word-break:auto-phrase}
 }
+
+/* 先方の 2026-12-23 00:28〜04:27 の指示（囲みの左の線を全ページでなくす・完全自由文の注記・ポイント 60245894〜897・挨拶状 60245943）。スマホだけ */
+@media (max-width:768px){
+html.kg-free #Journal .kgs .kgs-note{padding:14px 15px;border-left:0}
+html.kg-free #Journal .kgx p.kgo-fn{margin:9px 0 0;text-align:center;font-size:12px;line-height:1.7;color:#646464;text-wrap:balance;word-break:auto-phrase}
+/* 番号つきの枠 */
+html.kg-free #Journal .kgs .kgo-bx{margin:0 0 16px;border:1px solid #C9C9CC;background:#fff;color:#303236}
+html.kg-free #Journal .kgs .kgo-bx>b{display:grid;grid-template-columns:min(48px,12.6vw) minmax(0,1fr);align-items:stretch;min-height:50px;background:#E9E9E9;font-size:min(17px,4.45vw);font-weight:700;line-height:1.45;color:#2B2C30}
+html.kg-free #Journal .kgs .kgo-bx>b i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:500;font-size:20px;line-height:1}
+html.kg-free #Journal .kgs .kgo-bx>b span{align-self:center;padding:8px 6px 8px 12px}
+html.kg-free #Journal .kgs .kgo-bx>b.kgo-ih{display:flex;align-items:center;gap:13px;padding:8px 14px}
+html.kg-free #Journal .kgs .kgo-bx>b.kgo-ih svg{flex:none;width:25px;height:25px}
+html.kg-free #Journal .kgs .kgo-bx>div{padding:12px 12px 13px}
+html.kg-free #Journal .kgs .kgo-bx p{margin:0;padding:0!important;font-size:14.5px;line-height:1.75;color:#303236}
+html.kg-free #Journal .kgs .kgo-bx p.kgo-sm{margin:10px 0 0;font-size:13px;line-height:1.7;color:#5A5A5E}
+html.kg-free #Journal .kgs .kgo-bx p.kgo-c{margin:11px 0 0;text-align:center;font-size:min(14px,3.7vw)}
+/* 塗りのアイコン */
+html.kg-free #Journal .kgs svg.kgo-i{display:block;fill:#48494D;stroke:none}
+html.kg-free #Journal .kgs svg.kgo-i .w{fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs svg.kgo-i .f{fill:#fff}
+html.kg-free #Journal .kgs svg.kgo-i .l{fill:none;stroke:#48494D;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgs svg.kgo-i.kgo-gd{fill:#A08A54}
+html.kg-free #Journal .kgs .kgo-ci{display:grid;place-items:center;width:min(48px,12.4vw);aspect-ratio:1;border-radius:50%;background:#E6E6E1}
+html.kg-free #Journal .kgs .kgo-ci svg{width:64%;height:64%}
+html.kg-free #Journal .kgs .kgo-ig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+html.kg-free #Journal .kgs .kgo-ig.kgo-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+html.kg-free #Journal .kgs .kgo-ig>span{display:grid;justify-items:center;align-content:center;gap:9px;min-width:0;padding:9px 1px 11px;background:#F2F2F2;text-align:center;font-size:min(13px,3.35vw);line-height:1.4;color:#303236;white-space:nowrap}
+/* ポイント：流れ・会員登録・貯める使う */
+html.kg-free #Journal .kgs .kgo-fl{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr);align-items:center;margin:0 0 12px}
+html.kg-free #Journal .kgs .kgo-fl>span{display:grid;justify-items:center;align-content:center;gap:12px;min-width:0;padding:10px 1px 12px;background:#F2F2F2;font-size:min(14px,3.6vw);font-weight:700;line-height:1.4;white-space:nowrap}
+html.kg-free #Journal .kgs .kgo-fl .kgo-ci{width:min(58px,15vw)}
+html.kg-free #Journal .kgs .kgo-fl>i{font-style:normal;text-align:center;font-size:19px;color:#8A8A8A}
+html.kg-free #Journal .kgs .kgo-mb{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 0}
+html.kg-free #Journal .kgs .kgo-mb>div{display:grid;justify-items:center;align-content:center;min-width:0;padding:14px 3px 15px;border:1px solid #C9C9CC;background:#fff;text-align:center}
+html.kg-free #Journal .kgs .kgo-mb .kgo-ci{width:min(66px,17vw)}
+html.kg-free #Journal .kgs .kgo-mb b{margin:13px 0 0;font-size:min(14.5px,3.75vw);line-height:1.5;color:#2B2C30;white-space:nowrap}
+html.kg-free #Journal .kgs .kgo-mb small{margin:8px 0 0;font-size:min(12.5px,3.2vw);line-height:1.5;color:#66666A;white-space:nowrap}
+html.kg-free #Journal .kgs .kgo-mb>a{display:flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:8px 6px;background:#303236;color:#fff!important;font-size:min(15.5px,4vw);font-weight:700;line-height:1.4;text-decoration:none!important}
+html.kg-free #Journal .kgs .kgo-mb>a::after{content:"";width:7px;height:7px;border-top:1.6px solid #D4C28E;border-right:1.6px solid #D4C28E;transform:rotate(45deg)}
+/* 挨拶状：記載できる内容・宗教別の表・一周忌の枠・備考 */
+html.kg-free #Journal .kgs .kgo-ck{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 0 0}
+html.kg-free #Journal .kgs .kgo-ck>span{display:flex;align-items:center;gap:9px;min-width:0;min-height:42px;padding:7px 9px;background:#F2F2F2;font-size:min(15px,3.95vw);line-height:1.4}
+html.kg-free #Journal .kgs .kgo-ck svg{flex:none;width:19px;height:19px}
+html.kg-free #Journal .kgs table.kgo-tb{display:table!important;width:100%;margin:0;border-collapse:collapse;font-size:min(14.5px,3.8vw);line-height:1.55}
+html.kg-free #Journal .kgs table.kgo-tb :is(th,td){padding:10px min(11px,2.4vw);border:1px solid #C9C9CC;background:#fff;text-align:left;font-weight:400;color:#303236}
+html.kg-free #Journal .kgs table.kgo-tb th{width:26%;padding:10px 4px;background:#F2F2F2;text-align:center;font-weight:700;white-space:nowrap}
+html.kg-free #Journal .kgs p.kgo-fr{margin:12px 0 0;padding:13px 14px;border:1px solid #C9C9CC;background:#fff;font-size:14.5px;line-height:1.75;color:#303236}
+html.kg-free #Journal .kgs p.kgo-nt{margin:12px 0 0;font-size:13.5px;line-height:1.75;color:#4A4A4E}
+}
+@media (min-width:769px){.kgs .kgs-sponly{display:none!important}}
 </style>
 <script>
 (function(){try{
