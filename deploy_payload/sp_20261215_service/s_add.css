@@ -1,0 +1,46 @@
+
+/* ===== 2026-12-24 先方の指示（お支払い方法は支給のデザイン案、手提げ袋・キャッシュバック・ご注文の流れの手直し）。4ページだけに入れる。kgs.css には入れない ===== */
+@media (max-width:768px){
+html.kg-free #Journal .kgs .kgu-toc{margin:24px 0 18px;border:1px solid #C9C9CC;background:#fff}
+html.kg-free #Journal .kgs .kgu-toc>b{display:block;padding:12px 10px;background:#303236;color:#fff;font-size:min(17px,4.5vw);font-weight:700;line-height:1.6;text-align:center}
+html.kg-free #Journal .kgs .kgu-toc ul{margin:0;padding:0;list-style:none}
+html.kg-free #Journal .kgs .kgu-toc li{margin:0;padding:0;list-style:none;background:none}
+html.kg-free #Journal .kgs .kgu-toc li+li{border-top:1px solid #C9C9CC}
+html.kg-free #Journal .kgs .kgu-toc a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:50px;padding:9px 15px 9px 13px;background:#F3F3F3;color:#2B2C30!important;text-decoration:none!important;font-size:min(15px,4vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs .kgu-toc a::after{content:"";flex:none;width:7px;height:7px;border-top:1.5px solid #A1854E;border-right:1.5px solid #A1854E;transform:rotate(45deg)}
+html.kg-free #Journal .kgs .kgu-sec{margin:0 0 18px;border:1px solid #C9C9CC;background:#fff}
+html.kg-free #Journal .kgs.kgs.kgs .kgu-sec h3.title_c{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:stretch;min-height:52px;margin:0!important;padding:0!important;background:#E9E9E9!important;color:#2B2C30!important;text-align:left!important;font-size:min(17px,4.35vw)!important;line-height:1.5!important}
+html.kg-free #Journal .kgs .kgu-sec h3 i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:500;font-size:22px;line-height:1}
+html.kg-free #Journal .kgs .kgu-sec h3 span{align-self:center;padding:10px 6px 10px 11px;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs .kgu-ct{display:grid;gap:13px;padding:14px 14px 4px}
+html.kg-free #Journal .kgs .kgu-ct p{margin:0;padding:0}
+html.kg-free #Journal .kgs .kgu-ct h4{margin:2px 0 0!important;padding:1px 0 1px 9px!important;border:0!important;border-left:3px solid #303236!important;background:none!important;color:#2B2C30!important;font-family:var(--kgs-got)!important;font-size:min(16px,4.2vw)!important;font-weight:700;line-height:1.6!important;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgs .kgu-im{display:grid;place-items:center;padding:8px 6px;border:1px solid #DDD;background:#fff}
+html.kg-free #Journal .kgs .kgu-im img{width:auto;max-width:100%}
+html.kg-free #Journal .kgs .kgu-im.kgu-1 img{height:104px;clip-path:inset(4px)}
+html.kg-free #Journal .kgs .kgu-im.kgu-bn{padding:0;border:0}
+html.kg-free #Journal .kgs .kgu-nt{padding:12px;background:#F3F3F3;font-size:14px;line-height:1.75;color:#444}
+html.kg-free #Journal .kgs .kgu-ct p.kgu-nt{padding:12px;font-size:14px;color:#444}
+html.kg-free #Journal .kgs .kgu-md{border:1px solid #C9C9CC;background:#fff}
+html.kg-free #Journal .kgs .kgu-md>b{display:block;padding:9px 11px;background:#E9E9E9;font-size:min(15.5px,4.1vw);line-height:1.6;color:#2B2C30}
+html.kg-free #Journal .kgs .kgu-md .kgu-im{margin:10px;padding:8px 4px}
+html.kg-free #Journal .kgs .kgu-md .kgu-im img{width:min(280px,94%)}
+html.kg-free #Journal .kgs .kgu-wm{padding:12px 13px;border:1px solid #D4C9B6;background:#F5F3ED;font-size:14px;line-height:1.75;color:#2B2C30}
+html.kg-free #Journal .kgs .kgu-wm>b{display:block;margin:0 0 3px;font-size:min(15.5px,4.1vw);line-height:1.6}
+html.kg-free #Journal .kgs .kgu-wm p{font-size:14px;line-height:1.75}
+html.kg-free #Journal .kgs .kgu-wm p+p{margin-top:6px}
+html.kg-free #Journal .kgs .kgu-wm.kgu-dl{text-align:center;font-size:15px;font-weight:700}
+html.kg-free #Journal .kgs .kgu-dl strong{margin-left:4px;font-weight:700;font-size:min(27px,7vw);line-height:1.4;color:#A1854E}
+html.kg-free #Journal .kgs a.kgu-bt{display:flex;align-items:center;justify-content:center;gap:11px;min-height:50px;padding:10px 14px;background:#303236;color:#fff!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgs a.kgu-bt::after{content:"";width:7px;height:7px;border-top:2px solid #D4C28E;border-right:2px solid #D4C28E;transform:rotate(45deg)}
+html.kg-free #Journal .kgs a.kgu-tp{justify-self:end;display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:-6px;padding:0 2px 0 16px;color:#555!important;text-decoration:underline!important;text-underline-offset:3px;font-size:13px;line-height:1.5}
+html.kg-free #Journal .kgs a.kgu-tp::before{content:"";width:6px;height:6px;margin-top:4px;border-left:1.5px solid #555;border-top:1.5px solid #555;transform:rotate(45deg)}
+html.kg-free #Journal .kgs dl.kgu-rc{margin:0;border:1px solid #C9C9CC;display:grid;grid-template-columns:min(104px,27vw) minmax(0,1fr)}
+html.kg-free #Journal .kgs dl.kgu-rc dt{display:grid;place-items:center;margin:0;padding:10px 3px;background:#E9E9E9;border-right:1px solid #C9C9CC;font-size:min(13.5px,3.45vw);font-weight:700;line-height:1.65;text-align:center;color:#2B2C30}
+html.kg-free #Journal .kgs dl.kgu-rc .kgs-nb{display:inline-block;white-space:nowrap}
+html.kg-free #Journal .kgs dl.kgu-rc dd{align-self:stretch;margin:0;padding:11px;font-size:14px;line-height:1.75;color:#333;text-wrap:pretty}
+html.kg-free #Journal .kgs dl.kgu-rc dt+dd+dt,html.kg-free #Journal .kgs dl.kgu-rc dd+dt+dd{border-top:1px solid #C9C9CC}
+html.kg-free #Journal .kgx .kgx-eg.kgu-eg>p{margin:3px 0 0;padding:0;font-size:13.5px;line-height:1.75}
+html.kg-free #Journal .kgx ul.kgx-chk.kgu-ck li::before{color:#7A4489;font-weight:700}
+html.kg-free #Journal .kgs-cb .kgx-pw>b.kgu-no{display:block;min-height:0;padding:12px;background:#E9E9E9;font-size:min(16.5px,4.3vw);color:#2B2C30;text-align:center}
+}
