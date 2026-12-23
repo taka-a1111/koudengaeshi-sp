@@ -1,0 +1,333 @@
+<!-- kg-service 2 2026-12-24 start -->
+<style>
+@media (max-width:768px){
+html.kg-free #Journal{--kgs-p:#303236;--kgs-p2:#34353A;--kgs-dk:#34353A;--kgs-bg:#F3F3F4;--kgs-line:#D6D6D9;--kgs-pad:14px;
+ --kgs-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;
+ --kgs-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--kgs-min)!important;font-weight:700;font-size:min(21px,5.45vw);line-height:1.5;letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #Journal article>h2 a{color:#2B2B2B!important;text-decoration:none!important}
+#kg#kg{padding:0 var(--kgs-pad)!important;font-family:var(--kgs-got)!important;font-size:14.5px;line-height:1.8;color:#222;text-align:left;overflow-wrap:anywhere}
+#kg#kg *{box-sizing:border-box;font-family:inherit}
+#kg#kg img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0}
+#kg#kg b{font-weight:700}
+#kg#kg :is(p,li,.kgs-tx span,.kgs-frame span,.kgs-note){text-wrap:pretty}
+#kg#kg i{font-style:normal}
+#kg#kg p{font-size:14.5px;line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+#kg#kg p a{color:#34353A!important;text-decoration:underline!important;text-underline-offset:3px}
+#kg#kg a[id]:empty{display:block;height:0;scroll-margin-top:8px}
+#kg#kg #menuwrap{width:auto;margin:0 0 40px;padding:0;border:0;background:#FAFAFA}
+#kg#kg #menumokuji{position:relative;margin:0 0 12px;padding:17px 0 25px;border:0;background:var(--kgs-dk);text-align:center;font-size:20px;font-weight:700;letter-spacing:.3em;text-indent:.3em;color:#fff;line-height:1.4!important;height:auto!important;width:auto!important;float:none!important}
+#kg#kg #menumokuji::after{content:"";position:absolute;left:50%;bottom:12px;width:100px;height:2px;margin-left:-50px;background:#B09E6C}
+#kg#kg #menu_left{float:none;width:auto;margin:0;padding:0 12px 14px}
+#kg#kg #menu_left ul{display:block;margin:0;padding:0;list-style:none}
+#kg#kg #menu_left li{position:relative;margin:0;padding:0;list-style:none;background:none;border:0}
+#kg#kg #menu_left li.kgs-l1{margin:0 0 9px}
+#kg#kg #menu_left li.kgs-l1>a{display:grid;grid-template-columns:38px minmax(0,1fr);padding:0;color:#222!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.45}
+#kg#kg #menu_left .kgs-no{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--kgs-dk);border-bottom:1px solid #A7A7A7;font-size:0}
+#kg#kg #menu_left .kgs-no::before{content:attr(data-n);font-size:21px;font-weight:700;line-height:1;color:#D4C28E}
+#kg#kg #menu_left .kgs-lb{display:flex;align-items:center;min-height:46px;padding:7px 8px 7px 9px;background:#EEE;border-bottom:1px solid #A7A7A7;text-wrap:pretty;word-break:auto-phrase}
+#kg#kg #menu_left li a:active .kgs-lb{background:#E4E4E7}
+#kg#kg h3{margin:0 0 23px!important;padding:12px!important;border:0!important;background:var(--kgs-dk)!important;box-shadow:inset 0 0 0 3px var(--kgs-dk),inset 0 0 0 4px rgba(255,255,255,.38),0 3px 0 #77777C;color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgs-note{margin:0 0 16px;padding:12px 14px;background:#F0F0F2;border:0;border-left:3px solid #A7A7AC;font-size:14px;line-height:1.7;color:#222}
+#kg#kg .kgs-note em{font-style:normal;font-weight:700;color:#1E1E1E}
+html.kg-free #main-column:has(.kgs){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgs)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgs)>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important;margin:0!important}
+html.kg-free #wrapper.spsDrawerClose div#contents article div#main-column:has(.kgs) div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+#kg#kg table.kgs-tb{display:table!important;width:100%;margin:0 0 20px;border-collapse:collapse;font-size:14px;line-height:1.65;color:#222}
+#kg#kg table.kgs-tb th,#kg#kg table.kgs-tb td{border:1.5px solid #222;padding:10px 8px;vertical-align:middle;text-align:left;background:#fff;word-break:auto-phrase}
+#kg#kg table.kgs-tb th{background:#F3F3F4;font-weight:700;color:#1E1E1E;white-space:nowrap}
+#kg#kg table.kgs-kv th{width:74px;text-align:center}
+#kg#kg ol.kgs-tl{position:relative;margin:0 0 18px;padding:0;list-style:none}
+#kg#kg ol.kgs-tl::before{content:"";position:absolute;left:31px;top:8px;bottom:8px;width:2px;background:#C9C9CE}
+#kg#kg ol.kgs-tl li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;margin:0 0 10px;padding:0;list-style:none;background:none}
+#kg#kg .kgs-tl-n{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:64px;height:64px;background:var(--kgs-dk);color:#D4C28E;font-size:11px;font-weight:700;letter-spacing:.06em;line-height:1.1}
+#kg#kg .kgs-tl-n b{font-size:24px;color:#D4C28E}
+#kg#kg ol.kgs-tl li>div{padding:10px 12px;border:1px solid var(--kgs-line);background:#fff}
+#kg#kg ol.kgs-tl li>div p{margin:0;padding:0;font-size:14.5px;line-height:1.7}
+#kg#kg h3.m_choden{scroll-margin-top:8px}
+#kg#kg font{font-size:inherit!important;color:inherit}
+html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
+#kg#kg .kgs-sponly{display:block!important}
+#kg#kg .kgs-up{margin:14px 0 34px!important;text-align:right}
+#kg#kg .kgs-up a{display:inline-block;padding:11px 18px;border:1px solid #77777C;background:#fff;color:#303236!important;font-size:14px;font-weight:700;line-height:20px;text-decoration:none!important}
+#kg#kg .kgs-up a::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px -1px 0;border-left:1.5px solid #34353A;border-top:1.5px solid #34353A;transform:rotate(45deg)}
+#kg#kg ol.kgs-tl2 li>div{padding:11px 13px}
+#kg#kg ol.kgs-tl2 li>div>b{display:block;margin:0 0 4px;font-size:15px;line-height:1.55;color:#1E1E1E;text-wrap:balance;word-break:auto-phrase}
+#kg#kg ol.kgs-tl2 li>div>p{font-size:14px;line-height:1.75;color:#333}
+#kg#kg .kgs-carehero{margin:34px 0 14px;padding:26px 14px 24px;background:var(--kgs-dk);text-align:center;color:#fff}
+#kg#kg .kgs-carehero>span{display:block;margin:0 0 8px;font-size:13px;font-weight:500;color:#DDD0AD}
+#kg#kg .kgs-carehero>b{display:block;margin:0 0 11px;font-size:min(24px,6.2vw);font-weight:700;line-height:1.5;letter-spacing:.025em;color:#fff}
+#kg#kg .kgs-carehero>p{margin:0;padding:0;font-size:13px;line-height:1.8;color:#EEE;text-align:center;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgs-care{margin:0 0 12px;padding:14px;border:1px solid #D4D5D6;background:#fff}
+#kg#kg .kgs-care-h{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:0 0 12px;border-bottom:1px solid #DEDFE0}
+#kg#kg .kgs-care-i{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:#F1F2F3;color:#424548}
+#kg#kg .kgs-care-i svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#kg#kg .kgs-care-h>b{font-size:16px;font-weight:700;line-height:1.5;color:#343638;word-break:auto-phrase}
+#kg#kg .kgs-care p{margin:0;padding:0;font-size:14px;line-height:1.9;color:#343638}
+#kg#kg .kgs-care-last{padding:20px 15px;border-color:#BFC1C3;background:#F3F4F4}
+#kg#kg .kgs-care-last .kgs-care-h{flex-direction:column;gap:9px;margin:0 0 14px;padding:0 0 14px;border-color:#C6C8CA;text-align:center}
+#kg#kg .kgs-care-last .kgs-care-i{flex-basis:auto;background:transparent}
+#kg#kg .kgs-care-last .kgs-care-i svg{width:34px;height:34px}
+#kg#kg .kgs-care-last .kgs-care-h>b{font-size:21px}
+#kg#kg .kgs-care-last p{margin:0 0 12px}
+#kg#kg .kgs-care-last p.kgs-closing{margin:0;font-weight:500;text-align:center}
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+#kg#kg .kgs-care-last.kgl-c p{text-align:center;text-wrap:balance;word-break:auto-phrase}
+#kg#kg#kg h3{display:block;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;letter-spacing:0!important;text-wrap:balance;word-break:auto-phrase;scroll-margin-top:8px}
+#kg#kg .kgm-hero{margin:0 calc(50% - 50vw) 24px;line-height:0}
+#kg#kg .kgm-hero img{display:block;width:100%;height:auto;margin:0}
+#kg#kg .kgm-cd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;margin:0 0 18px}
+#kg#kg .kgm-cd>a{display:flex;flex-direction:column;min-width:0;border:1px solid #C9C9CC;background:#fff;color:#2B2C30!important;text-decoration:none!important;text-align:center}
+#kg#kg .kgm-cd>a>b{display:grid;grid-template-columns:min(34px,8.8vw) minmax(0,1fr);align-items:stretch;min-height:50px;background:#E9E9E9;text-align:left;font-size:min(14.5px,3.65vw);font-weight:700;line-height:1.45;color:#2B2C30}
+#kg#kg .kgm-cd>a>b i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:500;font-size:min(18px,4.6vw)}
+#kg#kg .kgm-cd>a>b span{align-self:center;padding:5px 3px 5px 8px;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgm-cd>a>svg{width:58px;height:58px;margin:18px auto 10px;fill:none;stroke:#4A4C52;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+#kg#kg .kgm-cd>a>small{display:block;margin:auto 2px;padding:0;font-size:min(13px,3.3vw);line-height:1.6;color:#666;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgm-cd>a>em{display:flex;align-items:center;justify-content:center;gap:9px;margin:12px 10px 11px;min-height:46px;background:#303236;color:#fff;font-style:normal;font-size:min(15px,3.9vw);font-weight:700}
+#kg#kg .kgm-cd>a>em svg{width:14px;height:14px;fill:none;stroke:#D4C28E;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #main-column:has(.kgs)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgs){padding-bottom:0!important}
+#kg#kg .kgm-cd>a>img{width:64px;height:64px;margin:15px auto 7px}
+#kg#kg .kgs-note{padding:14px 15px;border-left:0}
+html #Journal .kgp-pc{display:none!important}
+}
+@media (min-width:769px){
+html #Journal .free.kgs{display:none!important}
+}
+</style>
+<script>
+/* スマホでは、PC用の本文の目印を外し、#nouki などのリンクがスマホ用の本文へ飛ぶようにする */
+document.addEventListener('DOMContentLoaded',function(){
+if(!matchMedia('(max-width:768px)').matches)return;
+document.querySelectorAll('#Journal .kgp-pc a').forEach(function(x){x.removeAttribute('id');x.removeAttribute('name')});
+var h=location.hash&&document.getElementById(location.hash.slice(1));if(h)setTimeout(function(){h.scrollIntoView()},0)});
+</script>
+<div class="kgp-pc">
+<div class="free">
+<!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=431&fid=11&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+<!--目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#manner1">納期について</a></li>
+<li><a href="#manner2">選べるご注文方法</a></li>
+<li><a href="#manner3">お届け先が多い場合</a></li>
+<li><a href="#manner4">ご注文からお届けまでの流れ</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで  -->
+
+
+<a name="nouki"></a>
+<!--
+<h3 class="manatitle">納期について</h3>
+-->
+<a name="manner1" id="manner1"></a>
+<h3 class="title_c">納期について</h3>
+
+<!--
+<p>ご注文を受けてから、午前１１時までにご入金確認後、カタログギフトは約２営業日後、それ以外の一般商品は約３営業日後の発送となります。<br><br>営業日は祝日を除く月曜日から金曜日までをカウント</b>いたします。<br>
+<br>
+-->
+<p>ご注文を受けて営業日の午前１１時までにご入金確認後、約３営業日後の発送となります。<br><br>営業日は祝日を除く月曜日から金曜日までをカウント</b>いたします。<br>
+<br>
+
+お届けは、発送日の翌日もしくは翌々日が目安となります。<br>
+それ以降の日にちをご指定の場合は、ご注文時にショッピングカート上でご記入ください。<br><br>
+<b>お急ぎの場合は、納期の短縮が可能な場合もございますので、まずはご連絡ください。</b></p>
+
+<a name="houhou"></a>
+<!--
+<h3 class="manatitle">選べるご注文方法</h3>
+-->
+
+<a name="manner2" id="manner2"></a>
+<h3 class="title_c">選べるご注文方法</h3>
+
+<p>当店では、<a href="/hpgen/HPB/entries/8.html"><b>4種類のご注文方法</b></a>がございます。柔軟に対応しておりますので、お客様の環境やお好みに合わせてお選びください。<br><br>
+
+いずれのご注文方法でも、銀行振込はもちろん、<b>クレジットカード決済にも対応</b>いたしております。<br><br>
+
+パソコンやスマホの操作に問題がない場合は、<b>（１）当サイトのカートを通してご注文</b>いただくと便利です。<br><br>
+
+エクセルが使用可能で複数宛先への個別配送が必要な場合は、<b>（２）エクセルでのご注文</b>が便利です。<br><br>
+
+エクセルやネットでの操作が不安な場合は、<b>（３）FAXでのご注文</b>も可能です。<br><br>
+
+お届け先のメモがある場合は、<b>（４）お電話でのご注文</b>もお受けいたしております。</p>
+
+<!--
+<h3 class="manatitle">お届け先が多い場合</h3>
+-->
+<a name="manner3" id="manner3"></a>
+<h3 class="title_c">お届け先が多い場合</h3>
+
+<p>
+お届け先が多い場合や大量のご注文もお任せください。<br><br>簡単にご注文いただける方法がございます。<a href="/hpgen/HPB/entries/224.html"><b>複数配送時のご注文方法</b></a>をご確認ください。
+</p>
+
+<a name="nagare"></a>
+
+<!--
+<h3 class="manatitle">ご注文からお届けまでの流れ</h3>
+-->
+<a name="manner4" id="manner4"></a>
+<h3 class="title_c">ご注文からお届けまでの流れ</h3>
+
+■お支払いがクレジットカードの場合<br>
+
+<table border="1" width="600" height="250" cellpadding="5" class="t_list">
+<tbody>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP1</b></font></td>
+<td><font color="#000000">&#9312;ご注文・お支払い（お客様）<br>&#9313;当店にてご注文内容の確認<br>&#9314;発送予定日のご案内<br>&#9315;挨拶状の見本</font></td>
+</tr>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP2</b></font></td>
+<td><font color="#000000">&#9312;発送のご案内<br><font color="#da0b00">送り状番号をお知らせいたします</font></font></td>
+</tr>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP3</b></font></td>
+<td><font color="#000000">&#9312;お届け完了報告<br><font color="#da0b00">最後の１件までお届けを確認してからご報告いたします</font></font></td>
+
+</tr></tbody></table><font color="#da0b00"><font color="#000000"><br>
+
+</font></font></div><div class="free"><font color="#da0b00"><font color="#000000">■お支払いが銀行振込、コンビニ端末式・銀行ATM・ネットバンクの場合<br>
+
+<table border="1" width="600" height="250" cellpadding="5" class="t_list">
+<tbody>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP1</b></font></td>
+<td><font color="#000000">&#9312;ご注文（お客様）<br>&#9313;当店にてご注文内容の確認<br>&#9314;お支払いのご案内</font></td>
+</tr>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP2</b></font></td>
+<td><font color="#000000">&#9312;お支払い（お客様）<br>&#9313;ご入金確認<br>&#9314;発送予定日のご案内<br>&#9315;挨拶状の見本</font></td>
+</tr>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP3</b></font></td>
+<td><font color="#000000">&#9312;発送のご案内<br><font color="#da0b00">送り状番号をお知らせいたします</font></font></td>
+</tr>
+<tr valign="top">
+<td align="center" bgcolor="#8fbc8f"><font color="#ffffff"><b>STEP4</b></font></td>
+<td><font color="#000000">&#9312;お届け完了報告<br><font color="#da0b00">最後の１件までお届けを確認してからご報告いたします</font></font></td>
+
+</tr></tbody></table>
+
+<p>※お支払い方法が銀行振り込み、コンビニ、銀行ATM、ネットバンクで名前入り挨拶状をご希望の場合、ご入金確認後に挨拶状の下書きファイルをメールにて送信いたします。</p>
+
+<!--
+<h4 class="shopflowsubtitle"><span class="step">ご注文の受付</span></h4>
+-->
+<h3 class="m_choden">ご注文の受付</h3>
+
+<p><b>専門スタッフがお客様のご注文に対して、丁寧に対応させていただきます。</b></p>
+
+<p>ご注文を受けましたら、在庫状況、<a href="/hpgen/HPB/entries/29.html" target="_blank"><b>のし、包装紙</b></a>、<a href="/hpgen/HPB/entries/31.html" target="_blank"><b>挨拶状</b></a>などを確認後、ご注文内容に関する確認メールを送付させていただきます。</p>
+
+<!--
+<h4 class="shopflowsubtitle"><span class="step">挨拶状のお見本を作成、添付ファイルにてご確認いただけます</span></h4>
+-->
+<h3 class="m_choden">挨拶状のお見本を作成、添付ファイルにてご確認いただけます</h3>
+
+<p><b>先方にどのような挨拶状が届くのか気になりませんか？</b></p>
+<p>ご指定の挨拶状について、下書き(JPG画像)をメールにて送付させていただきます。故人の続柄や俗名、差出人に間違いがないかご確認ください。<br><br>もし最終版をご覧になりたい場合は、お知らせいただければ、最終版をPDFファイルにてお送りいたします。</p>
+
+<!--
+<h4 class="shopflowsubtitle"><span class="step">専門スタッフによる商品発送準備</span></h4>
+-->
+<h3 class="m_choden">専門スタッフによる商品発送準備</h3>
+
+<p><b>丁寧な包装、梱包には自信があります。</b></p>
+<p>専門のスタッフが1点1点丁寧に包装しています。のし・挨拶状・手提げ袋が間違いないか再確認しながらの作業となります。<br><br>梱包時には荷崩れしないようエアパッキン等で保護してお送りしています。<br><br>※商品1点のみの場合は伝票直貼りとなりますのでご了承ください。</p>
+
+<a name="bangou"></a>
+
+<!--
+<h4 class="shopflowsubtitle"><span class="step">伝票番号をお知らせいたします。</span></h4>
+-->
+<h3 class="m_choden">伝票番号をお知らせいたします</h3>
+
+<p><b>お客様ご自身でお荷物の配送状況がご確認いただけます。</b></p>
+
+<p>お荷物の伝票番号をメールにてお送りしています。<br><br>ゆうパックか佐川急便のお荷物配送確認サービスシステムで、お客様ご自身もチェックできますので、受け取られたか否かのご確認ができます。</p>
+
+<p>※カタログギフトなど一部の商品は、発送日の翌営業日以降のご連絡となる場合がございますので、あらかじめご了承の程、お願い申し上げます。</p>
+<!--
+<h4 class="shopflowsubtitle"><span class="step">最後のお一人様まで受取完了報告をさせていただきます。</span></h4>
+-->
+<h3 class="m_choden">最後のお一人様まで受取完了報告をいたします</h3>
+
+<p><b>最後の1人まで配達完了のお知らせをする当店だけの嬉しいサービス！</b></p>
+
+<p>最後の1人がお受け取りになるまで当店でお調べしてお客様にお伝えします。<br><br>本来、香典返しが宅配されたときには御礼の電話をしないのがマナーです。<br><br>しかし、本当に商品が届いているのか心配なものです。そんなときの安心サービスとして、お客様にご好評いただいております。<br><br>※配達完了のご報告は、全ての商品の到着完了から1&#65374;2週間後になる場合がございますので、あらかじめご了承の程、お願い申し上げます。</p>
+
+</font></font></div><font color="#da0b00"><font color="#000000"><font color="#da0b00"><font color="#000000"> </font></font></font></font>
+</div>
+<div class="free kgs kgs-order" id="kg">
+
+<div class="kgs-sponly" style="display:none">
+<div class="kgm-hero"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_nagare_anshin.jpg" width="1440" height="909" alt="安心・安全のアフターサービス。大切な贈り物を、確かな安心とともに。ご注文から商品のお届け完了まで、専門スタッフが責任を持ってサポート。最後のお一人様までお届け状況を確認し、お客様にお届け完了のご報告をいたします。"></div>
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li class="kgs-l1 kgs-solo"><a href="#manner1"><span class="kgs-no" data-n="1">1．</span><span class="kgs-lb">納期について</span></a></li>
+<li class="kgs-l1 kgs-solo"><a href="#manner2"><span class="kgs-no" data-n="2">2．</span><span class="kgs-lb">選べる4つの注文方法</span></a></li>
+<li class="kgs-l1 kgs-solo kgs-last"><a href="#manner4"><span class="kgs-no" data-n="3">3．</span><span class="kgs-lb">ご注文からお届けまでの流れ</span></a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<a id="nouki" name="nouki"></a>
+<a id="manner1" name="manner1"></a>
+<h3 class="m_choden">納期について</h3>
+<table class="kgs-tb kgs-kv"><tbody><tr><th>発送</th><td>ご注文を受けて営業日の午前１１時までにご入金確認後、約３営業日後の発送となります。</td></tr><tr><th>営業日</th><td>祝日を除く月曜日から金曜日までをカウントいたします。</td></tr><tr><th>お届け</th><td>発送日の翌日もしくは翌々日が目安となります。</td></tr></tbody></table>
+<p>それ以降の日にちをご指定の場合は、ご注文時にショッピングカート上でご記入ください。</p>
+<div class="kgs-note"><em>お急ぎの場合は、納期の短縮が可能な場合もございますので、まずはご連絡ください。</em></div>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>
+<a id="houhou" name="houhou"></a>
+<a id="manner2" name="manner2"></a>
+<h3 class="m_choden">選べる4つの注文方法</h3>
+<div class="kgm-cd">
+<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/8.html#cart"><b><i>01</i><span>カートでご注文</span></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 4h3l3 11.500h10L21.500 7H6.300"/><circle cx="9.500" cy="19" r="1.500"/><circle cx="17.500" cy="19" r="1.500"/></svg><small>サイトから簡単注文</small><em>詳しく見る<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M3 8.300 7 12l4-3.700"/></svg></em></a>
+<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/8.html#excel"><b><i>02</i><span>Excelでご注文</span></b><img src="https://koudengaesi-e-shop.net/pic-labo/kg_icon_excel.png" width="64" height="64" alt="Excel"><small>複数配送・大量注文に</small><em>詳しく見る<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M3 8.300 7 12l4-3.700"/></svg></em></a>
+<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/8.html#fax"><b><i>03</i><span>FAXでご注文</span></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8.500v-5h10v5M7 17H5a1.500 1.500 0 0 1-1.500-1.500V10A1.500 1.500 0 0 1 5 8.500h14a1.500 1.500 0 0 1 1.500 1.500v5.500A1.500 1.500 0 0 1 19 17h-2M7 13.500h10v7H7zM15.500 11h2"/></svg><small>手書きで簡単注文</small><em>詳しく見る<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M3 8.300 7 12l4-3.700"/></svg></em></a>
+<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/8.html#tel"><b><i>04</i><span>お電話でご注文</span></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.200 3.500 4.500 5c-1 .7-1.300 1.800-1 3.200 1.200 6 6.300 11.100 12.300 12.300 1.400.3 2.500 0 3.200-1l1.500-2.700-4.500-3-2.200 1.800c-2-1-3.700-2.700-4.700-4.700L10.900 8.700z"/></svg><small>専門スタッフが対応</small><em>詳しく見る<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2v10M3 8.300 7 12l4-3.700"/></svg></em></a>
+</div>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>
+<a id="nagare" name="nagare"></a>
+<a id="manner4" name="manner4"></a>
+<h3 class="m_choden">ご注文からお届けまでの流れ</h3>
+<ol class="kgs-tl kgs-tl2">
+<li><span class="kgs-tl-n">STEP<b>1</b></span><div><b>お支払い・ご注文確定（お客様）</b><p>コンビニ・銀行振込などをご選択のお客様はご注文確定後にお支払い方法のご案内をいたします。</p></div></li>
+<li><span class="kgs-tl-n">STEP<b>2</b></span><div><b>挨拶状の見本・発送予定日のご案内</b><p>ご入力内容やご希望のお届け日を確認し、当店から発送予定日のご案内をさせていただきます。</p></div></li>
+<li><span class="kgs-tl-n">STEP<b>3</b></span><div><b>商品の発送</b><p>メールにて商品発送のご案内をいたします。また追跡番号から配送状況をご確認いただけます。</p></div></li>
+<li><span class="kgs-tl-n">STEP<b>4</b></span><div><b>お届け完了</b><p>全てのお届け先への配達完了を確認した後、当店からお届け完了のご連絡をいたします。</p></div></li>
+</ol>
+<div class="kgs-carehero"><span>専門店ならではの心配り</span><b>ご注文からお届けまで<br>心を込めた丁寧な対応</b><p>大切な贈り物だからこそ、最後まで責任を持ってお手伝いいたします。</p></div>
+<div class="kgs-care"><div class="kgs-care-h"><span class="kgs-care-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v-3a9 9 0 1 1 18 0v3M3 13h2a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2zm18 0h-2a2 2 0 0 0-2 2v3a1 1 0 0 0 1 1h1a2 2 0 0 0 2-2zM19 19c0 2-3 3-6 3"/></svg></span><b>専門スタッフによる丁寧な対応</b></div><p>ご注文をいただいた後、専門スタッフが在庫状況やのし・包装紙・挨拶状などを丁寧に確認し、ご注文内容をご案内いたします。</p></div>
+<div class="kgs-care"><div class="kgs-care-h"><span class="kgs-care-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 15l2 2 4-4"/></svg></span><b>安心の挨拶状事前確認</b></div><p>お名前入り挨拶状などは、事前に見本をメールにてお送りいたします。大切な方へお届けする挨拶状を、発送前にご確認いただけます。</p></div>
+<div class="kgs-care"><div class="kgs-care-h"><span class="kgs-care-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8H8.5a2.5 2.5 0 1 1 2.1-4L12 8zm0 0h3.5a2.5 2.5 0 1 0-2.1-4L12 8z"/></svg></span><b>一品一品、心を込めたお仕立て</b></div><p>熟練のスタッフがのしや挨拶状を確認しながら、一品ずつ手作業で丁寧に包装・梱包いたします。</p></div>
+<a id="bangou" name="bangou"></a>
+<div class="kgs-care"><div class="kgs-care-h"><span class="kgs-care-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h13v12H2zM15 9h4l3 4v4h-7M2 17h3m4 0h8m4 0h1"/><circle cx="7" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg></span><b>発送後も安心の配送サポート</b></div><p>発送後はお荷物の追跡番号をメールにてご案内いたします。お客様ご自身でも配送状況をご確認いただけます。</p></div>
+<div class="kgs-care kgs-care-last kgl-c"><div class="kgs-care-h"><span class="kgs-care-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5ZM3 8v8l9 5 3-1.7M12 13v8M21 8v4M7.5 5.5l9 5"/><path d="m16 17 2 2 4-4"/></svg></span><b>最後のお一人様まで<br>お届け完了をご報告</b></div><p>香典返しが無事に届いているか、ご心配になることもあるかと存じます。</p><p>当店では、すべてのお届け先への配達状況を確認し、最後のお一人様へのお届けが完了しましたら、お客様へご報告いたします。</p><p class="kgs-closing">お届けが完了するその時まで、責任を持って対応いたします。</p></div>
+<div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>
+</div>
+</div>
+<!-- kg-service 2 2026-12-24 end -->
