@@ -8,3 +8,10 @@
 ## 作り方と点検
 1. python3 build.py 2 206 → body_N_full.txt（表示の基準） 2. python3 shorten.py 2 206 → body_N.txt 3. compare.py N・rehearse.py 2 206・act.py reh・menu.py reh 2 206。公開後は verify_live.py・check_live.py・act.py live・menu.py live
 - 結果（公開前）：2 は縮める前とスマホ9幅で画素の差0。206 はページ下の「サービスについて」が約10px左に寄るほかは差0（今の本番の並びから来るもの）。PC 1280 は2ページとも今の本番と画素の差0・文章も同じ。横はみ出し0・画像切れ0・44px未満0・下部の空き30px・計測タグあり・JSエラー0。#nouki・#bangou などのリンク、質問45件の開閉、MENU OK
+
+## 実施記録（2026-12-24 朝、高崎さんの了承後）
+- 画像台帳に kg_nagare_anshin.jpg・kg_icon_excel.png を登録（カテゴリ フリーページ画像、img/ とバイト単位で一致。kg_nagare_anshin.jpg は登録直後だけ25回中3回不一致、その後は安定）
+- 2 → 206 の順に、編集画面の本文が before_N.txt と同じ（違いはURLの書き方だけ）と確かめ、本文だけを入れ替えて保存。headタグ欄は空のまま、「お店ページの更新」は押していない
+- 確認：2ページとも配信HTMLは材料どおり、本文の外の差は空行だけ、計測タグ AW- は残っている。スマホ 336・390 は公開前の確認画面と画素の差0、360・412・504 も横はみ出し0・画像切れ0・下部の空き30px。PC 1280 は公開前と画素の差0。目次・#nouki などのリンク・質問45件の開閉・MENU OK
+- 切り戻し：管理画面のブラウザの localStorage（kgbk_20261224_entry2・kgbk_20261224_entry206、全項目）か before_2.txt・before_206.txt の値を編集画面の本文に戻して保存する
+- 206 の「auの受信許可設定」のリンク先は au 側で 404（公開前から同じ）
