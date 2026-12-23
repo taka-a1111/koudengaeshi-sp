@@ -188,3 +188,10 @@
 - point8：支給画像 60245894〜897 の形。アイコンはこちらで描いたSVG（Excelは icon-excel.png）
 - jiyubun8：「無料で作成いたします」の下に注記。公開済みのページなので、本番用は deploy_payload/honban_20261223/body_232_note.txt（下部の空きの修正も入っている）
 - 前の版の材料：kgs_v20.css・body_entries31_v5・227_v3・232_v4.html
+
+## 先方の 12/23 10:36・11:02 の回答（build_p.py、build_o.py のあとに動かす）
+- 見本：chumon8（8）・fukusu6（224）は形も修正、oshiharai8・nagare10・faq6・tokucho7・tesage9・soryo9・jiyubun9・mochu7・tokuten8・cashback9・point9・card6・houjin6 は紫をダークグレーに。CSS は p_add.css（kgs.css の末尾にも入れ、kgs.css の紫も置き換えた）、点検は check_p.py（画面に残る紫も探す）
+- のし・包装紙（29）は 11:02 に先方「紫は変更なしで問題ございません」→ noshi11 のまま（紫あり）。作り直すときは kgs_v21.css の色を使う
+- chumon8：金色の帯のすぐ下の黒い枠を外し、目次の上に余白。fukusu6：カードを目次に、手順の枠を同じ高さに、「目次へ」。jiyubun9：「10万円未満」。houjin6：見出しの紫のアイコンをグレーに
+- 口コミ koe6・挨拶状 aisatsu11 は紫が残っていないので版を上げない
+- 前の版の材料：kgs_v21.css・body_entries8_v5・224_v2・232_v5.html。一覧の下書きは sp/mihon_next.html（先方への案内と同時に mihon.html へ）

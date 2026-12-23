@@ -1,0 +1,300 @@
+<!--<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?
+
+cid=1250&fid=29&pcflg=1';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || 
+
+ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+
+<div class="free">
+<!--
+<h3><img align="bottom" alt="のし・包装紙無料！" src="https://koudengaesi-e-shop.net/pic-
+
+labo/m_nosi.gif" border="0" vspace="0" hspace="0" /></h3>
+-->
+
+<!-- 目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#nosi1">１．香典返しののし・包装紙について</a></li>
+<li><a href="#nosi2">２．かけ紙（のし）の種類について</a></li>
+<li><a href="#nosi3">３．かけ紙（のし）の表書きについて</a></li>
+<li><a href="#nosi4">４．包装紙について</a></li>
+<li><a href="#nosi5">５．ご利用方法</a></li>
+<li><a href="#nosi6">６．のし・包装紙に関する備考</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで -->
+
+<!--
+<h3 class="title_c">のし・包装紙について</h3>
+-->
+<a name="nosi1" id="nosi1"></a>
+<h3 class="m_choden">１．香典返しののし・包装紙について</h3>
+
+<p>
+当店では、<b>香典返し・法事のお返し用の熨斗（のし）と包装紙を無料でご提供いたしております。
+
+</b><br><br>
+仏教の四十九日・忌明け法要、年忌法要などでお使いいただけるものや、宗教を問わずにお使いいただけるもの、神道用（神式）、キリスト教用など幅広くご用意いたしております。<br><br>
+
+のしには、のし上の表書きやのし下のお名前を入れることもできます。包装紙は法要・法事に最適なものを複数ご用意しておりますので、お好きなものをお選びください。<br><br>
+
+また、お香典のお礼を伝える<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/31.html">挨拶状
+
+</a>や、香典返しのお持ち帰りの際に便利な<a href="//koudengaesi-e-
+
+shop.net/hpgen/HPB/entries/36.html">手提げ袋（紙袋）</a>も無料でご用意いたしております。必要に応じてご活用ください。<br><br></p>
+
+<!--
+<h4 class="ar_title">かけ紙（のし）の種類について</h4>
+-->
+<a name="nosi2" id="nosi2"></a>
+<h3 class="m_choden">２．かけ紙（のし）の種類について</h3>
+
+<a title="蓮入り結び切り・蓮なし結び切り" href="https://koudengaesi-e-shop.net/pic-labo/nosi-A.gif" 
+
+target="_blank">
+<img alt="蓮入り結び切り・蓮なし結び切り" align="bottom" src="https://koudengaesi-e-shop.net/pic-
+
+labo/nosi-A.gif" /></a>
+
+<!--
+<h5>▼蓮入り結び切り</h5>
+-->
+<h4 class="m_choden2">蓮入り結び切り</h4>
+
+<div class="nosiback1">蓮の絵が入ったものは<b>仏教全般</b>に使用されます。<br>仏教の通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>【表書き】
+
+　志（こころざし）、忌明志など</div>
+<br>
+
+<!--
+<h5>▼蓮なし結び切り</h5>
+-->
+<h4 class="m_choden2">蓮なし結び切り</h4>
+
+<div class="nosiback2">蓮の絵のないものは<b>宗教問わず</b>共通で使用されます。<br>仏教の通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>【表書き】　志（こころざし）、忌明志など</div><br>
+<a title="黄白・デザインかけ紙" href="https://koudengaesi-e-shop.net/pic-labo/nosi-B.gif" 
+
+target="_blank"><img alt="黄白・デザインかけ紙" align="bottom" src="//koudengaesi-e-
+
+shop.net/pic-labo/nosi-B.gif" /></a>
+
+<!--
+<h5>▼黄白</h5>
+-->
+<h4 class="m_choden2">黄白</h4>
+
+<div class="nosiback3"><b>神道やキリスト教、主に大阪や京都などの関西地区</b>で使用されます。
+
+<br>通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。
+
+<br>【表書き】　偲び草、満中陰志、召天記念など</div>
+<br>
+
+<!--
+<h5>▼デザインかけ紙</h5>
+-->
+<h4 class="m_choden2">デザインかけ紙</h4>
+
+<div class="nosiback4"><b>宗教問わず</b>使用されます。<br>通夜～葬儀告別式～法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>特に意味合いはなく好みで用いられます
+
+。</div>
+<br>
+<!--
+<h4 class="ar_title">かけ紙（のし）の表書きについて</h4>
+-->
+<a name="nosi3" id="nosi3"></a>
+<h3 class="m_choden">３．かけ紙（のし）の表書きについて</h3>
+
+<p>のしの表書きは宗教により違いがありますが、どの宗教にも使用可能で一般的な「志」が多く用いられます。<br><br>
+仏式では「忌明志」「満中陰志」「粗供養」などとも書きます。<br><br>
+神式、キリスト教では「偲び草」あるいは「召天記念」などと記します。水引の下には喪家の苗字を書きます。</p>
+<a title="かけ紙表書き" href="/image/tokuten/omotegaki.gif " / target="_blank"><img alt="かけ
+
+紙表書き" src="/image/tokuten/omotegaki.gif "></a>
+<br>
+<!--<table class="t_list">
+<tbody><tr>
+<td rowspan="5">表書き</td>
+<td rowspan="4">のし上</td>
+<td>志（こころざし）</td>
+<td>宗教を問わず、最も一般的に使用します。</td>
+</tr>
+<tr>
+<td>忌明志</td>
+<td>仏式の三十五日か四十九日のお返しに使用します。</td>
+</tr>
+<tr>
+<td>満中陰志</td>
+<td>関西方面で多く用いられます。</td>
+</tr>
+<tr>
+<td>偲び草</td>
+<td>神式・キリスト教などで使用します</td>
+</tr>
+<tr><td>のし下</td>
+<td colspan="2">喪主様の姓を記載します　　例）「鈴木」「鈴木家」</td>
+</tr>
+</tbody></table>
+
+<br>
+<h4 class="ar_title">蓮入り・結切り</h4>
+<div class="noshi">
+<div class="nosiimgbox"><img hspace="0" vspace="0" border="0" align="bottom" 
+
+src="https://koudengaesi-e-shop.net/pic-labo/n_1.gif">仏教全般</div>
+<div class="nosiimgbox"><img hspace="0" vspace="0" border="0" align="bottom" 
+
+src="https://koudengaesi-e-shop.net/pic-labo/n_2.gif">仏教及び神道</div></div>
+<br class="space" />
+<h4 class="ar_title">蓮なし・結切り</h4>
+<div class="noshi">
+<div class="nosiimgbox"><a title="" href="https://koudengaesi-e-shop.net/pic-labo/n_3.gif" /><img 
+
+hspace="0" vspace="0" border="0" align="bottom" src="https://koudengaesi-e-shop.net/pic-
+
+labo/n_3.gif" />仏教全般</div>
+<div class="nosiimgbox"><a title="" href="https://koudengaesi-e-shop.net/pic-labo/n_4.gif" /><img 
+
+hspace="0" vspace="0" border="0" align="bottom" src="https://koudengaesi-e-shop.net/pic-
+
+labo/n_4.gif" />キリスト教・神道</div></div>
+<br class="space" />
+<h4 class="ar_title">黄白</h4>
+<div class="noshi">
+<div class="nosiimgbox"><a title="" href="https://koudengaesi-e-shop.net/pic-labo/n_5.gif" /><img 
+
+hspace="0" vspace="0" border="0" align="bottom" src="https://koudengaesi-e-shop.net/pic-
+
+labo/n_5.gif" />キリスト教・神道・天理教他</div>
+<div class="nosiimgbox"><a title="" href="https://koudengaesi-e-shop.net/pic-labo/n_6.gif" /><img 
+
+hspace="0" vspace="0" border="0" align="bottom" src="https://koudengaesi-e-shop.net/pic-
+
+labo/n_6.gif" />仏教（関西地方他）</div></div>
+<br class="space" />
+
+<span class="noshiHosokuKyouchou">(文字は薄墨で書き、水引の下には喪主様の姓が記されますが、ご
+
+指定がある場合はお申し付け下さい)</span><br><br>
+-->
+
+<div class="n_hosoku">
+◇表書きは上記以外にもご指定いただけます。<br>
+(例：粗供養・初盆・新盆・茶の子・一周忌・〇〇回忌など)<br><br>
+◇文字色は基本＝薄墨でご用意致しますが、黒の場合はご指定ください。<br><br>
+◇ご記名は基本＝〇〇(苗字のみ)としますが、○○家(苗字＋家)や無記名もご指定できます。<br><br>
+◇ご指定いただければ以下のような変換できない漢字や旧字体も対応可能です。<br>
+（例：はしごだか、たつざき、はま（旧字体）、芳（芳の草冠の真ん中が離れている旧字）など）
+
+<br><br>
+◇表書きは地域によっても異なりますので、上記を参考にした上でご指定ください。<br><br>
+</div>
+<a name="paper"></a>
+
+<!--
+<h4 class="ar_title">包装紙について</h4>
+-->
+<a name="nosi4" id="nosi4"></a>
+<h3 class="m_choden">４．包装紙について</h3>
+
+<p>包装紙は、以下の中からすべて無料でお選びいただけます。</p>
+<div class="paper"><b>★「A：菊小紋」は当店推奨品です！</b>香典返しに相応しい上品で良質な包装
+
+紙です。<br></div>
+　<a title="" href="https://koudengaesi-e-shop.net/pic-labo/a.jpg" target="_blank"><img 
+
+align="bottom" src="https://koudengaesi-e-shop.net/pic-labo/a.jpg" /></a>
+<a title="包装紙一覧" href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙
+
+一覧" src="/image/tokuten/p_backB_2023.jpg" /></a>
+<br>
+<!--
+<img alt="ご利用方法" src="/image/nosi/use-top.gif" /><br>
+-->
+<!--
+<h4 class="ar_title">ご利用方法</h4>
+-->
+<a name="nosi5" id="nosi5"></a>
+<h3 class="m_choden">５．ご利用方法</h3>
+
+<h4 class="m_choden2">掛け紙(のし)・包装紙のご指定方法</h4>
+
+<!--
+<span class="use-middletitle"><b>掛け紙(のし)選択方法</b></span><br>
+-->
+
+<p>
+のしと包装紙は、商品ページにそれぞれ選択項目がございますので 、以下のように進めてください。<br><br>
+１．のし紙の種類をプルダウンから選択（黒白、蓮入り藍銀、黄白、デザイン掛け紙）<br>
+２．表書きののし上を選択（志、満中陰志、偲び草など）<br>
+３．のし下のお名前（喪主様、喪家の苗字）をご記入ください<br>
+４．包装紙をプルダウンから選択<br>
+５．挨拶状をプルダウンから選択<br><br>
+選択項目以外の表書きの場合は備考欄にご記入ください。<br>
+名前入り挨拶状の詳細や手提げ袋のご指定は、カート内の通信欄でご連絡ください。
+</p>
+<!--
+<a title="のし選択手順" href="/image/nosi/use-nosi.gif" target="_blank"><img alt="のし選択手順" src="/image/nosi/use-nosi.gif" /></a><br>
+
+<h4 class="m_choden2">包装紙選択手順</h4>
+-->
+<!--
+<span class="use-middletitle"><b>包装紙選択方法</b></span><br>
+
+<p>
+包装紙は、A～Eタイプがありますので、レジ画面の「包装紙選択」でご希望の包装紙をプルダウンから選択してください。
+</p>
+<a title="包装紙選択手順" href="/image/nosi/use-paper.gif" target="_blank"><img alt="包装紙選択手順" src="/image/nosi/use-paper.gif" /></a><br>
+-->
+<!--
+<h4 class="ar_title">包装に関するご注意</h4>
+-->
+<a name="nosi6" id="nosi6"></a>
+<h3 class="m_choden">６．のし・包装紙に関する備考</h3>
+
+<h4 class="m_choden2">包装の形態について</h4>
+
+<p>◇<b>通常、のしは内のし（包装紙の内側に貼付）にて対応いたしております。</b>外のし（包装紙の外側に貼付）をご希望の場合は、ご注文時にショッピングカートの通信欄にその旨を記入ください。
+
+但し、外のしはご注文者様以外への個別宅配の場合は、お受けいたしておりませんので、ご了承ください。<br>
+<br>
+◇包装は、商品の化粧箱の上に、封筒に入った挨拶状をずれないように小さなテープで固定し、その上にのしをかけて、さらに包装紙でお包みいたします。<br>
+<br>
+</p>
+
+<h4 class="m_choden2">お届け時の包装形態について</h4>
+<p>
+◇お届け時の包装形態は、1個のみの場合と複数個の場合で以下のように異なります。<br><br>
+<b>・1個の配送の場合</b><br>
+商品の化粧箱⇒挨拶状⇒のし⇒包装紙⇒宛名ラベルを貼付<br>
+<br>
+<b>・2個以上の配送の場合</b><br>
+商品の化粧箱⇒挨拶状⇒のし⇒包装紙⇒商品をダンボールに収納（商品の間や周りにエアキャップまたは紙を緩衝材として挿入）⇒ダンボールに宛名ラベルを貼付<br>
+<br>
+◇1個の配送で手渡しするようなケースは、宛名ラベルが包装紙に貼付されていると不都合となります。
+
+その場合は、厚手の紙袋による二重包装も可能ですので、通信欄にその旨をご記載ください。<br>
+<br>◇<a href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/36.html">手提げ袋</a>が必要な場合は、ご購入の商品点数分までを無料でご提供いたしますので、必要枚数をカート上でご指定ください。
+<br>
+</p>
+
+<br><h4 class="m_choden2">のし・包装紙の追加について</h4>
+<p>
+◇のしと包装紙は商品にお付けする分は無料ですが、追加分はのしと包装紙の１セットで３３０円（税込）となります。<br>
+<br>
+<b>当店では、先様に良い印象を持ってもらえるよう、特に包装には気をつかい丁寧に行っております。
+
+どうぞ安心してご依頼ください。</b>
+</p>

@@ -1,0 +1,6 @@
+
+/* ===== 2026-12-23 10:36 先方の回答（紫をダークグレーに・4種のご注文方法の黒い枠を外す） ===== */
+@media (max-width:768px){
+html.kg-free #Journal .kgs h3.houjintitle img{filter:grayscale(1) brightness(.42)}
+html.kg-free #Journal .kgs #menuwrap.kgp-mt{margin-top:24px!important}
+}
