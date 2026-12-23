@@ -17,7 +17,7 @@ sp = re.sub(r'</(?:td|tr|th|dt|dd|p)>(?=<(?:td|tr|th|dt|dd|p|/dl|/table|/div|/dd
 sp = uq(sp)
 css = re.sub(r'\n', '', css); js = re.sub(r'(?<=[,;{}])\n', '', js); pc = pc.replace('style="margin-bottom: 10px;"', 'style=margin-bottom:10px')
 # スマホ用のクラス名（k-…）は2文字に短くする。元の名前は aisatsu_sp.css・sp_31.html・sp_31.js を見る
-names = sorted({*re.findall(r'\bk-[a-z0-9]+', css + sp + js)} - {'k-0', 'k-1'}, key=len, reverse=True)
+names = sorted({*re.findall(r'\bk-[a-z0-9]+', css + sp + js)} - {'k-0', 'k-1'}, key=lambda n: (-len(n), n))
 short = {n: 'k' + 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'[i] for i, n in enumerate(n for n in names if not re.fullmatch(r'k-\d', n))}
 ren = lambda t: re.sub(r'\bk-[a-z][a-z0-9]*', lambda m: short[m[0]], t)
 css, sp, js = ren(css), ren(sp), ren(js)
