@@ -195,3 +195,9 @@
 - chumon8：金色の帯のすぐ下の黒い枠を外し、目次の上に余白。fukusu6：カードを目次に、手順の枠を同じ高さに、「目次へ」。jiyubun9：「10万円未満」。houjin6：見出しの紫のアイコンをグレーに
 - 口コミ koe6・挨拶状 aisatsu11 は紫が残っていないので版を上げない
 - 前の版の材料：kgs_v21.css・body_entries8_v5・224_v2・232_v5.html。一覧の下書きは sp/mihon_next.html（先方への案内と同時に mihon.html へ）
+
+## 先方の 12/23 15:58〜16:04 の修正（build_q.py、build_p.py のあとに動かす）
+- 見本：cashback10（7）・aisatsu12（31）。CSS は q_add.css（kgs.css の末尾にも入れた）、点検は check_q.py
+- cashback10：割引率の表の画像をほかのコンテンツと同じ幅に（.kgs-cb の中だけ。ご注文の流れ・大口特典の上の画像は画面幅いっぱいのまま）。「お支払い方法別のご利用方法」と「ご注文・お支払い前にご確認ください。」は同じ大きさにし、幅336pxでも両方1行に収めた
+- aisatsu12：3章のサイズの1行を削除、2章（4）〜（7）のサイズを「閉じた状態：縦21cm×横10.5cm／開いた状態：縦21cm×横17cm」に
+- 前の版の材料：kgs_v22.css・body_entries31_v6・7_v5.html。一覧は sp/mihon_next.html に下書き（先方への案内と同時に mihon.html へ）

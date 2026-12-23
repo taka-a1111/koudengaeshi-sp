@@ -1,0 +1,7 @@
+
+/* ===== 2026-12-23 15:58・16:01 先方の指示（キャッシュバックの表の画像の幅・見出しの大きさ） ===== */
+@media (max-width:768px){
+html.kg-free #Journal .kgs-cb .kgn-img{margin:2px 0}
+html.kg-free #Journal .kgs-cb .kgx-al,html.kg-free #Journal .kgs-cb h4.kgx-lb.kgn-lb{gap:7px;min-height:0;padding:13px 10px!important;font-size:min(16px,3.95vw)!important;line-height:1.5!important}
+html.kg-free #Journal .kgs-cb .kgx-al svg,html.kg-free #Journal .kgs-cb h4.kgn-lb svg{width:19px;height:19px;stroke-width:1.9}
+}
