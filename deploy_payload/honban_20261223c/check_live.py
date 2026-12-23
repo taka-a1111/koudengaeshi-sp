@@ -5,7 +5,7 @@ with sync_playwright() as p:
     for n in map(int, sys.argv[1:]):
         for w in (336, 360, 390, 412, 504, 1280):
             c = b.new_context(viewport={'width': w, 'height': 900}, is_mobile=w < 769, has_touch=w < 769, ignore_https_errors=True, **({'user_agent': UA} if w < 769 else {})); g = c.new_page(); er = []; g.on('pageerror', lambda e: er.append(str(e)[:80]))
-            c.route('**/*', lambda r: r.abort() if any(k in r.request.url for k in ('google', 'yimg', 'yahoo', 'ec-optimizer')) else r.continue_()); c.route('**/TRACKING/**', lambda r: r.fulfill(status=200, content_type='image/gif', body=px))
+            c.route('**/*', lambda r: r.abort() if any(k in r.request.url.replace('ajax.googleapis', '') for k in ('google', 'yimg', 'yahoo', 'ec-optimizer')) else r.continue_()); c.route('**/TRACKING/**', lambda r: r.fulfill(status=200, content_type='image/gif', body=px))
             for _ in range(6):
                 try: g.goto(B % n + f'?nc={time.time()}', wait_until='domcontentloaded', timeout=90000)
                 except Exception: pass
