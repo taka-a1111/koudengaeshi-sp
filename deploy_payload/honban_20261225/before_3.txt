@@ -1,0 +1,168 @@
+<!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=431&fid=12&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>
+-->
+
+
+<div class="free">
+<!--
+<div class="centerContentsBox"><img alt="お支払い方法" src="/image/payment/title01.jpg" border="0" /></div>
+
+-->
+<!--目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#manner1">銀行振込</a></li>
+<li><a href="#manner3">クレジットカード決済</a></li>
+<li><a href="#manner4">コンビニ(番号端末式)・銀行ATM・ネットバンキング決済</a></li>
+<li><a href="#manner5">エクセル・FAX・お電話でご注文の場合</a></li>
+<li><a href="#manner6">領収書の発行について</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで  -->
+
+	<div class="centerContentsBox">
+	<a name="manner1" id="manner1"></a>
+	<h3 class="title_c">銀行振込</h3></div>
+    <div class="paymentBox">
+		ご注文後のメールに記載しております銀行口座へお振り込みください。<br>
+<!--
+<div class="paymentBox">振込銀行　：　ＧＭＯあおぞらネット銀行　法人第二営業部</div>
+<div class="paymentBox">口座番号　：　普通　1914846</div>
+<div class="paymentBox">口座名　　：　カ）ビーサプライ　</div><br>
+		ご入金が確認でき次第、商品の発送手続きを開始いたします。<br>-->
+		※振込手数料は、お客様でご負担くださいますようお願いいたします。
+	</div>
+<br>
+銀行振込でお支払いのお客様へ朗報！キャッシュバックキャンペーンを実施中です。
+<div class="imgR">
+			<a title="キャッシュバックキャンペーン！！" href="/hpgen/HPB/entries/7.html#Refund2"><img alt="キャッシュバックキャンペーン！！" src="/image/payment/btn01.gif" border="0" /></a><br>
+			</div>
+	<div class="centerContentsBox">
+	<a name="manner2" id="manner2"></a>
+		※振込手数料は、お客様でご負担くださいますようお願いいたします。
+	</div>
+<div><img src="/image/com/space.gif" height="10"></div>
+
+	<div class="centerContentsBox">
+	<a name="manner3" id="manner3"></a>
+    <h3 class="title_c">クレジットカード決済</h3></div>
+	<div class="paymentBox">
+		ご利用可能なクレジットカードは、VISA、MASTER、UFJ、NICOS、DC、JCB, AMEX、DINERSです。<br>
+		分割払い・リボ払いもご利用可能となっております。<br>
+		<img alt="クレジットカード" src="/image/payment/card_img.gif" vspace="10" border="0" /><br>
+	お客さまに安心してご利用いただくために、クレジットカード番号の入力画面では暗号化（SSL）を行っており、高いセキュリティを保っております。安心してご利用ください。 <br>
+		<a href="https://cart.shopserve.jp/anshin/index.html"><img alt="あんしんクレジットカード決済システム" src="https://cart.shopserve.jp/anshin/bnr_anshin235.gif" width="235" vspace="10" height="80" border="0" /></a>
+	</div>
+<div><img src="/image/com/space.gif" height="10"></div>
+
+	<div class="centerContentsBox">
+	<a name="manner4" id="manner4"></a>
+    <h3 class="title_c">コンビニ(番号端末式)・銀行ATM・ネットバンキング決済</h3></div>
+	<div class="paymentBox">
+		ご注文完了後、「お支払い番号」が完了画面、もしくは注文後の確認メールに表示されます。<br>
+		以下のいずれかの場所で「お支払い番号」を入力し、お支払いください。<br>
+		コンビニの専用端末、銀行ATM、ネットバンク、いずれもご利用いただけます。<br><br>
+		注文日を含む６日以内にお支払いください。<br>
+		ご入金を確認次第、商品の発送手続きを開始いたします。<br><br>
+		<a href="/image/payment/shiharaiichiran_cart.gif" target="_blank"><img alt="コンビニ(番号端末式)・銀行ATM・ネットバンキング決済" src="/image/payment/shiharaiichiran_cart.gif" width="521" height="257" border="0" /></a></div>
+		<br>
+		<b>※お支払いの流れについては<a href="//cart6.shopserve.jp/shiharai/index.html">こちら</a>をご覧ください。</b><br>
+		<br>
+<h4>【コンビニの専用端末の場合】</h4>
+<a href="/image/payment/cvsbank_flow02-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow02.jpg" border="0" /></a><br>
+
+<!--
+※各コンビニの操作方法については以下をご確認ください。<br>
+●<a href="//www.well-net.jp/multi/119.html">ローソンで支払い　<img src="/image/payment/cvsbank_flow03.gif" border="0" align="middle" /></a><br>
+●<a href="//www.well-net.jp/multi/120.html">ファミリーマートで支払い　<img src="/image/payment/cvsbank_flow04.gif" border="0" align="middle" /></a><br>
+●<a href="//www.well-net.jp/multi/205.html">サークルKサンクスで支払い　<img align="middle" src="/image/payment/cvsbank_flow05.gif" border="0" /></a><br>
+●<a href="//www.well-net.jp/multi/122.html">ミニストップ・デイリーヤマザキ・スリーエフで支払い　<img src="/image/payment/cvsbank_flow06.gif" border="0" align="middle" /></a><br>
+-->
+
+<div class="dotLine01">
+<br>
+<h4>【銀行ATMの場合】</h4>
+<a href="/image/payment/cvsbank_flow07-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow07.jpg" border="0" /></a><br>
+<!--
+※銀行ATMの操作方法については以下をご確認ください。<br>
+●<a href="//www.well-net.jp/multi/121.html">銀行ATMで支払い　<img src="/image/payment/cvsbank_flow08.gif" border="0" align="middle" /></a><br>
+<br>
+-->
+
+<!-- <div class="dotLine01 clearfix"></div>　-->
+<br>
+<h4>【ネットバンキングの場合】</h4>
+<a href="/image/payment/cvsbank_flow09-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow09.jpg" border="0" /></a><br>
+<br>
+<br>
+
+	<a name="manner5" id="manner5"></a>
+		<h3 class="title_c">エクセル・FAX・お電話でご注文の場合</h3>
+		エクセル・FAX・お電話でのご注文の場合は、当店にてご注文内容を確認後、翌営業日までにメールでご注文商品や合計金額、ご決済方法等をご案内いたします。<br>
+ご注文いただきましたら、当店からお送りしますご案内メールをお待ちください。<br><br>
+
+	<a name="manner6" id="manner6"></a>
+		<h3 class="title_c">領収書の発行について</h3>
+領収書の発行は、お支払方法により、以下の通りとさせていただきます。<br><br>
+１．銀行振込<br>
+金融機関が発行する振込依頼書、払込受領書、入出金明細書、取引明細書等をもって領収書に代えさせていただきます。<br><br>
+
+２．クレジットカード決済<br>
+クレジットカード会社が発行する利用明細書をもって領収書に代えさせていただきます。<br><br>
+
+３．コンビニ決済、ネットバンク決済、電子マネー決済<br>
+コンビニの店頭レジ・専用端末にて発行されるレシート、領収書、取引明細書等をもって領収書に代えさせていただきます。<br><br>
+
+※当店からの領収書発行をご希望の場合は、電子データ（PDFファイル）をメールでお送りいたします。ご注文フォームの通信欄か備考欄にその旨をご記入ください。<br>
+
+※紙による領収書の発行は行っておりませんので予めご了承ください。<br><br>
+
+▼コンビニでの領収書の印刷方法<br>
+PDFファイルの領収書は以下のようにコンビニで印刷が可能です。<br>
+以下の例は、セブンイレブンです。<br>
+
+<a href="https://www.printing.ne.jp/support/lite/index.html">ネットプリント</a><br>
+<br>
+上記のURLより、以下のような手順で進めてください。<br>
+予約番号が発行されましたら、その番号を持ってセブンイレブンで印刷してください。<br>
+<br>
+今すぐファイル登録<br>
+　↓<br>
+利用を開始する<br>
+　↓<br>
+普通紙にプリント<br>
+　↓<br>
+ファイルをアップロード<br>
+　↓<br>
+登録する<br>
+　↓<br>
+予約番号を控える<br>
+　↓<br>
+コンビニでプリント<br>
+<br>
+なお、他のコンビニでも同様の手順でプリントが可能です。<br>
+<a href="https://networkprint.ne.jp/Lite/start?lang=jajp">ファミリーマート・ローソンのネットワークプリントサービス</a><br>
+
+	</div>
+
+
+<!--
+	<div class="centerContentsBox"><img src="/image/payment/title04.gif" alt="コンビニ決済" border="0"></div>
+	<div class="paymentBox">
+		お近くのコンビニエンスストアからお支払いいただけます。<br>
+		※以下のコンビニに対応しております。<br>
+		<img src="/image/payment/cnv_img.gif" border="0" alt="対応コンビニ" vspace="10"><br>
+		<span class="hosoku">※コンビニ決済の場合は手数料（一律315円）、なお、決済金額が31,500円以上の場合は、収入印紙代（200円）が加算されます。</div>
+-->
+
+</div>

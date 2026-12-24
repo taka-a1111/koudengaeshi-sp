@@ -1,0 +1,31 @@
+<!-- <script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=1250&fid=36&pcflg=1';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+<div class="free">
+<!--
+<h3><img alt="手提げ袋無料！" src="https://koudengaesi-e-shop.net/pic-labo/m_fukuro.gif" vspace="0" hspace="0" border="0" align="bottom" /></h3>
+-->
+<!--
+<h3 class="title_c">手提げ袋について</h3>
+
+<h3 class="m_choden">手提げ袋について</h3>-->
+
+<p>当店では、ご注文者様または送り主様のご自宅にお届けする商品に、<b>香典返しのお持ち帰りに便利な手提げ袋（紙袋）を無料でお付けいたしております</b>。<br><br>ご購入の商品点数分までを無料でご提供いたしますので、<b>ご希望の場合は、ご注文時に通信欄または備考欄に必要枚数をご記入ください</b>。</p>
+
+<div align="left"><a title="紙袋２" href="https://koudengaesi-e-shop.net/pic-labo/paper2.png" target="_blank"><img alt="紙袋２" src="https://koudengaesi-e-shop.net/pic-labo/paper2.png" vspace="0" hspace="0" border="0" align="bottom" /></a></div><br>
+
+<!--
+<p class="haikei">※商品の大きさに合ったサイズの手提げ袋をお付けいたします。柄は白無地のみとなります。<br>※個別宅配の商品（1宛先1商品）には、お付けしておりませんのでご了承ください。もし必要な場合は個別にご指定ください。<br>※商品点数分以上必要な場合は、1枚110円（税込）にて承ります。</p>
+-->
+<h4 class="m_choden2">手提げ袋に関するご注意</h4>
+<p>◇商品の大きさに合ったサイズの手提げ袋をお付けいたします。<br>
+◇柄は白無地のみとなります。<br>
+◇個別宅配の商品（送り先様が直接商品をお受け取りになる場合）は、手提げ袋をお付けしておりません。もし必要な場合はご注文時に通信欄または備考欄に「二重包装・手提げ袋〇枚希望」とご記入ください。<br>
+◇商品点数を超える枚数が必要な場合は、1枚110円（税込）にて承ります。</p>
+
+</div>

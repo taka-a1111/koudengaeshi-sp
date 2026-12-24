@@ -1,0 +1,236 @@
+<!-- kg-service 36 2026-12-25 start -->
+<style>
+@media (max-width:768px){
+html.kg-free #Journal{--kgs-p:#303236;--kgs-p2:#34353A;--kgs-dk:#34353A;--kgs-bg:#F3F3F4;--kgs-line:#D6D6D9;--kgs-pad:14px;
+ --kgs-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;
+ --kgs-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--kgs-min)!important;font-weight:700;font-size:min(21px,5.45vw);line-height:1.5;letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #Journal article>h2 a{color:#2B2B2B!important;text-decoration:none!important}
+html.kg-free #Journal .kgs{padding:0 var(--kgs-pad)!important;font-family:var(--kgs-got)!important;font-size:14.5px;line-height:1.8;color:#222;text-align:left;overflow-wrap:anywhere}
+html.kg-free #Journal .kgs *{box-sizing:border-box;font-family:inherit}
+html.kg-free #Journal .kgs img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0}
+html.kg-free #Journal .kgs b{font-weight:700}
+html.kg-free #Journal .kgs :is(p,li,.kgs-tx span,.kgs-frame span,.kgs-note){text-wrap:pretty}
+html.kg-free #Journal .kgs p{font-size:14.5px;line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+html.kg-free #Journal .kgs a[id]:empty{display:block;height:0;scroll-margin-top:8px}
+html.kg-free #Journal .kgs #menu_left li.kgs-hide{display:none}
+html.kg-free #Journal .kgs #menu_left .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs h4:is(.m_choden2,.kgs-h4){margin:30px 0 14px!important;padding:0 0 7px 6px!important;border:0!important;border-bottom:1px solid #B9B9BE!important;box-shadow:none;background:none!important;color:#2B2B2B!important;font-family:var(--kgs-min)!important;font-size:18px;font-weight:700;line-height:1.5}
+html.kg-free #main-column:has(.kgs){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgs)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgs)>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important;margin:0!important}
+html.kg-free #wrapper.spsDrawerClose div#contents article div#main-column:has(.kgs) div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+html.kg-free #Journal .kgs .kgs-nav button:disabled{opacity:.3}
+html.kg-free #Journal .kgs .kgs-acc .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs .kgs-accb.kgs-hide{display:none}
+html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
+html.kg-free #Journal .kgs .kgs-sponly{display:block!important}
+html.kg-free #Journal .kgs .kgs-pconly{display:none!important}
+html.kg-free #Journal .kgs-faq dl>dt.kgs-open{margin:0}
+html.kg-free #Journal .kgs-faq dl>dt .kgs-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+html.kg-free #Journal .kgs-faq dl>dd.kgs-hide{display:none}
+}
+@media (min-width:769px){
+.kgs .kgs-sponly{display:none}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx{--x-ink:#303236;--x-gold:#A1854E;--x-warm:#F7F6F3;--x-soft:#F2F2F2;--x-line:#D5D5D2;--x-mut:#646464;color:var(--x-ink);font-size:14.5px;line-height:1.85}
+html.kg-free #Journal .kgx :is(p,h4,figure){margin:0;padding:0}
+html.kg-free #Journal .kgx b,html.kg-free #Journal .kgx strong{font-weight:700}
+html.kg-free #Journal .kgx svg.kgx-i{width:34px;height:34px;fill:none;stroke:#51545A;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #Journal .kgx .kgx-offer{display:grid;justify-items:center;gap:10px;margin:0 0 26px;padding:21px 14px;border:1px solid #D0C8B8;background:var(--x-warm);text-align:center}
+html.kg-free #Journal .kgx .kgx-offer h4{font-size:19px;font-weight:700;line-height:1.6;color:var(--x-ink)}
+html.kg-free #Journal .kgx .kgx-offer hr{width:100%;margin:2px 0;border:0;border-top:1px solid #D1CCC2}
+html.kg-free #Journal .kgx .kgx-cap{font-size:14px;color:#64615C}
+html.kg-free #Journal .kgx .kgx-big{font-size:min(23px,6vw);font-weight:700;line-height:1.5}
+html.kg-free #Journal .kgx .kgx-big b{margin-left:6px;font-size:min(48px,11vw);line-height:1.3;color:var(--x-gold)}
+html.kg-free #Journal .kgx .kgx-sub{font-size:13px;line-height:1.7;color:#666}
+html.kg-free #Journal .kgx .kgx-offer svg.kgx-i{width:46px;height:46px}
+html.kg-free #Journal .kgx h3.kgx-st{margin:30px 0 0!important;padding:13px 12px!important;border:0!important;background:var(--x-ink)!important;box-shadow:none!important;color:#fff!important;text-align:left!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:600!important;line-height:1.6!important;letter-spacing:0;scroll-margin-top:8px;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgx .kgx-sec{display:grid;gap:15px;padding:16px 1px 0}
+html.kg-free #Journal .kgx .kgx-img{display:block;border:1px solid var(--x-line);background:#EEEEEC}
+html.kg-free #Journal .kgx .kgx-img img{display:block;width:100%;height:auto}
+html.kg-free #Journal .kgx .kgx-steps{display:grid;gap:0}
+html.kg-free #Journal .kgx .kgx-steps.kgx-one{border:1px solid var(--x-line)}
+html.kg-free #Journal .kgx .kgx-step{display:grid;grid-template-columns:66px minmax(0,1fr)}
+html.kg-free #Journal .kgx .kgx-one .kgx-step+.kgx-step{border-top:1px solid var(--x-line)}
+html.kg-free #Journal .kgx .kgx-sn{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;background:#EEEEEC;line-height:1.25}
+html.kg-free #Journal .kgx .kgx-sn small{font-size:10.5px;letter-spacing:.1em;color:#777}
+html.kg-free #Journal .kgx .kgx-sn b{font-size:26px;font-weight:600}
+html.kg-free #Journal .kgx .kgx-sb{padding:14px 12px}
+html.kg-free #Journal .kgx .kgx-sb b{display:block;margin:0 0 4px;font-size:15.5px;line-height:1.6}
+html.kg-free #Journal .kgx .kgx-sb p{font-size:13.5px;line-height:1.75;color:var(--x-mut)}
+html.kg-free #Journal .kgx .kgx-fee{padding:16px 15px;border:1px solid var(--x-line)}
+html.kg-free #Journal .kgx .kgx-fee>b{display:block;margin:0 0 6px;font-size:15px}
+html.kg-free #Journal .kgx .kgx-fr{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--x-line);font-size:14px}
+html.kg-free #Journal .kgx .kgx-fr b{font-size:25px;white-space:nowrap}
+html.kg-free #Journal .kgx .kgx-fr small{font-size:11px;font-weight:400;color:#777}
+html.kg-free #Journal .kgx .kgx-eg{padding:13px;background:#F3F3F3}
+html.kg-free #Journal .kgx .kgx-eg>b{font-size:13.5px}
+html.kg-free #Journal .kgx .kgx-ev{margin:7px 0 0;padding:11px 12px;border:1px solid var(--x-line);background:#fff;font-size:15px}
+html.kg-free #Journal .kgx .kgx-gold{color:var(--x-gold)}
+html.kg-free #Journal .kgx ul.kgx-chk{margin:0;padding:0;list-style:none}
+html.kg-free #Journal .kgx ul.kgx-chk li{display:grid;grid-template-columns:19px 1fr;gap:7px;margin:0 0 10px;padding:0;list-style:none;font-size:14px;line-height:1.75}
+html.kg-free #Journal .kgx ul.kgx-chk li::before{content:"✓";color:#666;font-weight:600}
+html.kg-free #Journal .kgx .kgs-nb{white-space:nowrap}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx .kgx-dv{display:grid;gap:14px}
+html.kg-free #Journal .kgx .kgx-dw{border:1px solid var(--x-line);background:#fff}
+html.kg-free #Journal .kgx .kgx-dw>b{display:block;padding:12px 8px;background:#EEEEEE;text-align:center;font-size:min(17px,4.4vw)}
+html.kg-free #Journal .kgx .kgx-dw>div{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px;padding:18px 16px}
+html.kg-free #Journal .kgx .kgx-dw .kgx-ic{display:grid;place-items:center;width:min(76px,19vw);height:min(76px,19vw);border-radius:50%;background:#F0EEE9}
+html.kg-free #Journal .kgx .kgx-dw .kgx-ic svg{width:min(42px,10.5vw);height:min(42px,10.5vw)}
+html.kg-free #Journal .kgx .kgx-dw strong{display:block;font-size:min(19px,4.9vw);line-height:1.5;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #Journal .kgx .kgx-dw strong.kgx-gold{font-size:min(28px,7vw);line-height:1.3}
+html.kg-free #Journal .kgx .kgx-dw p{margin:6px 0 0;font-size:14px;line-height:1.75;word-break:auto-phrase}
+html.kg-free #Journal .kgx .kgx-bag{margin:0 0 6px;border:0;background:none}
+html.kg-free #Journal .kgx .kgx-bag img{display:block;width:100%;height:auto}
+}
+@media (max-width:768px){
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx>.kgx-bag:first-child{margin:24px 0 16px}
+html.kg-free #Journal .kgx .kgx-dw .kgx-ic.kgl-van svg{width:min(58px,14.6vw);height:min(58px,14.6vw)}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgs.kgs.kgs h3:is(.m_choden,.title_c,.kgs-bar,.kgx-st,.houjintitle){display:block;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;letter-spacing:0!important;text-wrap:balance;word-break:auto-phrase;scroll-margin-top:8px}
+}
+@media (max-width:768px){
+html.kg-free #main-column:has(.kgs)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgs){padding-bottom:0!important}
+}
+@media (max-width:768px){
+html.kg-free #Journal .kgx .kgx-eg.kgu-eg>p{margin:3px 0 0;padding:0;font-size:13.5px;line-height:1.75}
+html.kg-free #Journal .kgx ul.kgx-chk.kgu-ck li::before{color:#7A4489;font-weight:700}
+}
+@media (min-width:769px){
+html #Journal .free.kgs{display:none!important}
+}
+@media (max-width:768px){
+html #Journal .kgp-pc{display:none!important}
+}
+</style>
+<script>
+(function(){try{
+ if(!document.documentElement.classList.contains('kg-free'))return;
+ document.addEventListener('DOMContentLoaded',function(){
+  /* ページ名の全角スペースで2行に分ける（スマホのみ） */
+  if(!window.matchMedia('(max-width:768px)').matches)return;
+  /* PCとスマホで本文を分けているページ（注文方法など）は、スマホではPC側のアンカーを外し、ページ内リンクと#付きのURLがスマホ側へ飛ぶようにする */
+  var pc=[].slice.call(document.querySelectorAll('#Journal .kgp-pc a[id],#Journal .kgp-pc a[name]'));
+  if(pc.length){pc.forEach(function(x){x.removeAttribute('id');x.removeAttribute('name');});
+   var hs=location.hash&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(hs)setTimeout(function(){hs.scrollIntoView();},0);}
+  /* よくあるご質問：質問（dt）を押すと答え（dd）が開く。JSが動かないときは全部開いたまま */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-faq dl>dt'),function(dt,i){
+   if(dt.querySelector('.kgs-tg'))return;
+   var ds=[],n=dt.nextElementSibling;while(n&&n.tagName!=='DT'){if(n.tagName==='DD')ds.push(n);n=n.nextElementSibling;}
+   if(!ds.length)return;
+   /* 「Q」「A」の画像の後ろの全角スペースはスマホでは外す（画像の代わりに印を出すため） */
+   [dt].concat(ds).forEach(function(e){var m=e.firstElementChild,x=(m&&m.tagName==='IMG'&&e.firstChild===m)?m.nextSibling:e.firstChild;if(x&&x.nodeType===3)x.nodeValue=x.nodeValue.replace(/^[\s\u3000]+/,'');});
+   var b=document.createElement('button');b.type='button';b.className='kgs-tg';ds[0].id=ds[0].id||'kgs-faq'+i;b.setAttribute('aria-controls',ds[0].id);
+   function set(o){b.setAttribute('aria-label',o?'答えを閉じる':'答えを開く');b.setAttribute('aria-expanded',o?'true':'false');dt.classList.toggle('kgs-open',o);ds.forEach(function(d){d.classList.toggle('kgs-hide',!o);});}
+   dt.classList.add('kgs-q');dt.appendChild(b);set(false);
+   dt.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))return;set(b.getAttribute('aria-expanded')!=='true');});});
+  /* 目次の小項目を開け閉めする（JSが動かないときは全部出たまま） */
+  var ls=[].slice.call(document.querySelectorAll('#Journal .kgs #menu_left li')),cur=null,g=[];
+  ls.forEach(function(li){if(li.classList.contains('kgs-l1')){cur={p:li,c:[]};g.push(cur);}else if(cur){cur.c.push(li);}});
+  g.forEach(function(x){if(!x.c.length||x.p.querySelector('.kgs-tg'))return;
+   var b=document.createElement('button');b.type='button';b.className='kgs-tg';
+   function set(o){b.setAttribute('aria-label',o?'小項目を閉じる':'小項目を開く');b.setAttribute('aria-expanded',o?'true':'false');x.c.forEach(function(l){l.classList.toggle('kgs-hide',!o);});}
+   x.p.classList.add('kgs-has');x.p.appendChild(b);set(false);b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});});
+  /* 見出しを押すと開く欄（6章の備考）。目次や #aisatsu23 から来たときは開く */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-acc'),function(w,i){
+   var h=w.querySelector('h3'),d=w.querySelector('.kgs-accb'),k=w.querySelector('a[id]');if(!h||!d||h.querySelector('.kgs-tg'))return;
+   d.id=d.id||'kgs-accb'+i;var b=document.createElement('button');b.type='button';b.className='kgs-tg';b.setAttribute('aria-controls',d.id);
+   function set(o){b.setAttribute('aria-label',o?'備考を閉じる':'備考を開く');b.setAttribute('aria-expanded',o?'true':'false');d.classList.toggle('kgs-hide',!o);}
+   function go(){if(k&&location.hash==='#'+k.id)set(true);}
+   w.classList.add('kgs-on');h.appendChild(b);set(false);go();window.addEventListener('hashchange',go);
+   h.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+   if(k)[].forEach.call(document.querySelectorAll('#Journal a[href="#'+k.id+'"]'),function(x){x.addEventListener('click',function(){set(true);});});});
+  /* 写真と文の見本のスライド（JSが動かないときも指で送れる） */
+  [].forEach.call(document.querySelectorAll('#Journal .kgs-slide'),function(w){
+   var t=w.querySelector('.kgs-track'),n=t?t.children.length:0;if(n<2||w.querySelector('.kgs-nav'))return;
+   var v=document.createElement('div'),c=document.createElement('span'),bs=[];v.className='kgs-nav';c.className='kgs-ct';
+   function at(){return Math.max(0,Math.min(n-1,Math.round(t.scrollLeft/(t.clientWidth||1))));}
+   function up(){var i=at();c.textContent=(i+1)+' / '+n;bs[0].disabled=i===0;bs[1].disabled=i===n-1;}
+   ['前の画像','次の画像'].forEach(function(l,i){var b=document.createElement('button');b.type='button';b.className=i?'kgs-nx':'kgs-pv';b.setAttribute('aria-label',l);
+    b.addEventListener('click',function(){t.scrollTo({left:(at()+(i?1:-1))*t.clientWidth,behavior:'smooth'});});bs.push(b);});
+   v.appendChild(bs[0]);v.appendChild(c);v.appendChild(bs[1]);w.appendChild(v);up();
+   var q;t.addEventListener('scroll',function(){clearTimeout(q);q=setTimeout(up,60);},{passive:true});});
+  var a=document.querySelector('#Journal article>h2 a');if(!a||a.querySelector('.kgs-t1'))return;
+  var t=a.textContent.trim().split('　');if(t.length!==2)return;
+  a.textContent='';
+  ['kgs-t1','kgs-t2'].forEach(function(c,i){var s=document.createElement('span');s.className=c;s.textContent=t[i];a.appendChild(s);});
+ });
+}catch(e){}})();
+</script>
+<!-- kg-service 36 2026-12-25 end -->
+<div class="kgp-pc">
+<!-- <script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=1250&fid=36&pcflg=1';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>-->
+
+<div class="free">
+<!--
+<h3><img alt="手提げ袋無料！" src="https://koudengaesi-e-shop.net/pic-labo/m_fukuro.gif" vspace="0" hspace="0" border="0" align="bottom" /></h3>
+-->
+<!--
+<h3 class="title_c">手提げ袋について</h3>
+
+<h3 class="m_choden">手提げ袋について</h3>-->
+
+<p>当店では、ご注文者様または送り主様のご自宅にお届けする商品に、<b>香典返しのお持ち帰りに便利な手提げ袋（紙袋）を無料でお付けいたしております</b>。<br><br>ご購入の商品点数分までを無料でご提供いたしますので、<b>ご希望の場合は、ご注文時に通信欄または備考欄に必要枚数をご記入ください</b>。</p>
+
+<div align="left"><a title="紙袋２" href="https://koudengaesi-e-shop.net/pic-labo/paper2.png" target="_blank"><img alt="紙袋２" src="https://koudengaesi-e-shop.net/pic-labo/paper2.png" vspace="0" hspace="0" border="0" align="bottom" /></a></div><br>
+
+<!--
+<p class="haikei">※商品の大きさに合ったサイズの手提げ袋をお付けいたします。柄は白無地のみとなります。<br>※個別宅配の商品（1宛先1商品）には、お付けしておりませんのでご了承ください。もし必要な場合は個別にご指定ください。<br>※商品点数分以上必要な場合は、1枚110円（税込）にて承ります。</p>
+-->
+<h4 class="m_choden2">手提げ袋に関するご注意</h4>
+<p>◇商品の大きさに合ったサイズの手提げ袋をお付けいたします。<br>
+◇柄は白無地のみとなります。<br>
+◇個別宅配の商品（送り先様が直接商品をお受け取りになる場合）は、手提げ袋をお付けしておりません。もし必要な場合はご注文時に通信欄または備考欄に「二重包装・手提げ袋〇枚希望」とご記入ください。<br>
+◇商品点数を超える枚数が必要な場合は、1枚110円（税込）にて承ります。</p>
+
+</div>
+</div>
+<div class="free kgs">
+
+<div class="kgs-sponly kgx" style="display:none">
+<div class="kgx-img kgx-bag"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_tesage_bag.jpg" alt="白無地の手提げ袋"></div>
+<div class="kgx-offer"><svg class="kgx-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l2 15H3L5 7zM8 9V5a4 4 0 0 1 8 0v4"/></svg><h4>お手渡しする香典返しに</h4><p class="kgx-cap">ご購入の商品点数分まで</p><p class="kgx-big">手提げ袋<b>無料</b></p><hr><p class="kgx-sub">ご注文者様・送り主様のご自宅にお届けする商品が対象となります。</p></div>
+<a id="tesage1" name="tesage1"></a>
+<h3 class="kgx-st">手提げ袋のご利用方法</h3>
+<div class="kgx-sec">
+<div class="kgx-steps kgx-one">
+<div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>01</b></div><div class="kgx-sb"><b>商品をご注文</b><p>ご希望の商品をカートに入れ、ご注文手続きへお進みください。</p></div></div>
+<div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>02</b></div><div class="kgx-sb"><b>必要枚数をご記入</b><p>ご注文時の通信欄または備考欄に、ご希望の枚数をご記入ください。</p></div></div>
+<div class="kgx-step"><div class="kgx-sn"><small>STEP</small><b>03</b></div><div class="kgx-sb"><b>商品と一緒にお届け</b><p>商品に適したサイズの手提げ袋をご用意し、商品と一緒にお届けいたします。</p></div></div>
+</div>
+<div class="kgx-eg"><b>通信欄・備考欄への記入例</b><div class="kgx-ev">手提げ袋10枚希望</div></div>
+</div>
+<a id="tesage2" name="tesage2"></a>
+<h3 class="kgx-st">お届け方法による違い</h3>
+<div class="kgx-sec">
+<div class="kgx-dv">
+<div class="kgx-dw"><b>ご自宅へのお届け</b><div><span class="kgx-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#A1854E" d="M12 2.5 1.5 11h2.8v10.5h15.4V11h2.8l-3.3-2.7V4h-2.6v2.2zM9.5 21.5v-6.5h5v6.5zM11 9.2a1.4 1.4 0 1 1 2.8 0v1.8H11z"/><path fill="#A1854E" d="M2.5 22.3h19v.9h-19z"/></svg></span><div><strong class="kgx-gold">無料</strong><p>ご購入点数分までご用意いたします。</p></div></div></div>
+<div class="kgx-dw"><b>先様への直接配送</b><div><span class="kgx-ic kgl-van"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#45474C" d="M5 6h11v10H5zM16.5 9H20l2.5 3.5V16h-6zM18 10.3v2.4h3.2l-1.7-2.4z"/><circle cx="8.5" cy="17.5" r="2.2" fill="#45474C" stroke="#F0EEE9" stroke-width="1.2"/><circle cx="18.5" cy="17.5" r="2.2" fill="#45474C" stroke="#F0EEE9" stroke-width="1.2"/><path fill="#F0EEE9" d="M8.2 8.3h4.6v4.6H8.2z"/><path fill="none" stroke="#45474C" stroke-width=".9" d="M8.9 9h3.2v3.2H8.9zM10.5 9v1.4"/><path stroke="#45474C" stroke-width="1.2" stroke-linecap="round" d="M1 8h2.5M.5 11h3M1 14h2.5"/></svg></span><div><strong>原則<span class="kgs-nb">お付けしません</span></strong><p>必要な場合はご注文時にご指定ください。</p></div></div></div>
+</div>
+<div class="kgx-eg kgu-eg"><b>個別配送で手提げ袋をご希望の場合</b><p>通信欄または備考欄に、以下のようにご記入ください。</p><div class="kgx-ev">二重包装・手提げ袋1枚希望</div></div>
+</div>
+<a id="tesage3" name="tesage3"></a>
+<h3 class="kgx-st">手提げ袋に関するご注意</h3>
+<div class="kgx-sec">
+<div class="kgx-fee"><ul class="kgx-chk kgu-ck"><li>商品の大きさに合わせたサイズをご用意いたします。</li><li>手提げ袋の柄は白無地のみとなります。</li><li>先様への直接配送では、通常は手提げ袋をお付けしておりません。</li></ul><b style="margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--x-line)">ご購入点数を超える追加分</b><div class="kgx-fr" style="margin:0;padding:4px 0 0;border:0"><span>手提げ袋1枚につき</span><b>110円 <small>税込</small></b></div></div>
+</div>
+</div>
+</div>

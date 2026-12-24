@@ -1,0 +1,353 @@
+<!-- kg-service 3 2026-12-25 start -->
+<style>
+@media (max-width:768px){
+html.kg-free #Journal{--kgs-p:#303236;--kgs-p2:#34353A;--kgs-dk:#34353A;--kgs-bg:#F3F3F4;--kgs-line:#D6D6D9;--kgs-pad:14px;
+ --kgs-min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;
+ --kgs-got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--kgs-min)!important;font-weight:700;font-size:min(21px,5.45vw);line-height:1.5;letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #Journal article>h2 a{color:#2B2B2B!important;text-decoration:none!important}
+#kg#kg{padding:0 var(--kgs-pad)!important;font-family:var(--kgs-got)!important;font-size:14.5px;line-height:1.8;color:#222;text-align:left;overflow-wrap:anywhere}
+#kg#kg *{box-sizing:border-box;font-family:inherit}
+#kg#kg img{display:block;width:100%;max-width:100%;height:auto;margin:0;border:0}
+#kg#kg b{font-weight:700}
+#kg#kg :is(p,li,.kgs-tx span,.kgs-frame span,.kgs-note){text-wrap:pretty}
+#kg#kg i{font-style:normal}
+#kg#kg p{font-size:14.5px;line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+#kg#kg a[id]:empty{display:block;height:0;scroll-margin-top:8px}
+#kg#kg #menuwrap{width:auto;margin:0 0 40px;padding:0;border:0;background:#FAFAFA}
+#kg#kg #menumokuji{position:relative;margin:0 0 12px;padding:17px 0 25px;border:0;background:var(--kgs-dk);text-align:center;font-size:20px;font-weight:700;letter-spacing:.3em;text-indent:.3em;color:#fff;line-height:1.4!important;height:auto!important;width:auto!important;float:none!important}
+#kg#kg #menumokuji::after{content:"";position:absolute;left:50%;bottom:12px;width:100px;height:2px;margin-left:-50px;background:#B09E6C}
+#kg#kg #menu_left{float:none;width:auto;margin:0;padding:0 12px 14px}
+#kg#kg #menu_left ul{display:block;margin:0;padding:0;list-style:none}
+#kg#kg #menu_left li{position:relative;margin:0;padding:0;list-style:none;background:none;border:0}
+#kg#kg h3:is(.m_choden,.title_c){margin:0 0 23px!important;padding:12px!important;border:0!important;background:var(--kgs-dk)!important;box-shadow:inset 0 0 0 3px var(--kgs-dk),inset 0 0 0 4px rgba(255,255,255,.38),0 3px 0 #77777C;color:#fff!important;text-align:center;font-family:var(--kgs-min)!important;font-size:18px!important;font-weight:600;line-height:1.5!important;letter-spacing:0;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #main-column:has(.kgs){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgs)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgs)>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important;margin:0!important}
+html.kg-free #wrapper.spsDrawerClose div#contents article div#main-column:has(.kgs) div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+#kg#kg dl{margin:0 0 10px;padding:0}
+#kg#kg dl>dt,#kg#kg dl>dd{position:relative;margin:0;padding:0 6px 0 40px;font-size:14.5px;line-height:1.75}
+#kg#kg dl>dt{margin:0 0 8px;font-weight:700;color:#1E1E1E}
+#kg#kg dl>dd{margin:0 0 14px;color:#333}
+html.kg-free #Journal .state_r li.cate a{font-size:13px;color:#555!important}
+#kg#kg .kgs-sponly{display:block!important}
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+#kg#kg#kg h3:is(.m_choden,.title_c,.kgs-bar,.kgx-st,.houjintitle){display:block;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center!important;font-family:var(--kgs-got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;letter-spacing:0!important;text-wrap:balance;word-break:auto-phrase;scroll-margin-top:8px}
+html.kg-free #main-column:has(.kgs)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgs){padding-bottom:0!important}
+#kg#kg .kgu-toc{margin:24px 0 18px;border:1px solid #C9C9CC;background:#fff}
+#kg#kg .kgu-toc>b{display:block;padding:12px 10px;background:#303236;color:#fff;font-size:min(17px,4.5vw);font-weight:700;line-height:1.6;text-align:center}
+#kg#kg .kgu-toc ul{margin:0;padding:0;list-style:none}
+#kg#kg .kgu-toc li{margin:0;padding:0;list-style:none;background:none}
+#kg#kg .kgu-toc li+li{border-top:1px solid #C9C9CC}
+#kg#kg .kgu-toc a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:50px;padding:9px 15px 9px 13px;background:#F3F3F3;color:#2B2C30!important;text-decoration:none!important;font-size:min(15px,4vw);font-weight:700;line-height:1.5}
+#kg#kg .kgu-toc a::after{content:"";flex:none;width:7px;height:7px;border-top:1.5px solid #A1854E;border-right:1.5px solid #A1854E;transform:rotate(45deg)}
+#kg#kg .kgu-sec{margin:0 0 18px;border:1px solid #C9C9CC;background:#fff}
+#kg#kg#kg .kgu-sec h3.title_c{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:stretch;min-height:52px;margin:0!important;padding:0!important;background:#E9E9E9!important;color:#2B2C30!important;text-align:left!important;font-size:min(17px,4.35vw)!important;line-height:1.5!important}
+#kg#kg .kgu-sec h3 i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-style:normal;font-weight:500;font-size:22px;line-height:1}
+#kg#kg .kgu-sec h3 span{align-self:center;padding:10px 6px 10px 11px;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgu-ct{display:grid;gap:13px;padding:14px 14px 4px}
+#kg#kg .kgu-ct p{margin:0;padding:0}
+#kg#kg .kgu-ct h4{margin:2px 0 0!important;padding:1px 0 1px 9px!important;border:0!important;border-left:3px solid #303236!important;background:none!important;color:#2B2C30!important;font-family:var(--kgs-got)!important;font-size:min(16px,4.2vw)!important;font-weight:700;line-height:1.6!important;text-wrap:balance;word-break:auto-phrase}
+#kg#kg .kgu-im{display:grid;place-items:center;padding:8px 6px;border:1px solid #DDD;background:#fff}
+#kg#kg .kgu-im img{width:auto;max-width:100%}
+#kg#kg .kgu-im.kgu-1 img{height:104px;clip-path:inset(4px)}
+#kg#kg .kgu-im.kgu-bn{padding:0;border:0}
+#kg#kg .kgu-nt{padding:12px;background:#F3F3F3;font-size:14px;line-height:1.75;color:#444}
+#kg#kg .kgu-ct p.kgu-nt{padding:12px;font-size:14px;color:#444}
+#kg#kg .kgu-md{border:1px solid #C9C9CC;background:#fff}
+#kg#kg .kgu-md>b{display:block;padding:9px 11px;background:#E9E9E9;font-size:min(15.5px,4.1vw);line-height:1.6;color:#2B2C30}
+#kg#kg .kgu-md .kgu-im{margin:10px;padding:8px 4px}
+#kg#kg .kgu-md .kgu-im img{width:min(280px,94%)}
+#kg#kg .kgu-wm{padding:12px 13px;border:1px solid #D4C9B6;background:#F5F3ED;font-size:14px;line-height:1.75;color:#2B2C30}
+#kg#kg .kgu-wm>b{display:block;margin:0 0 3px;font-size:min(15.5px,4.1vw);line-height:1.6}
+#kg#kg .kgu-wm p{font-size:14px;line-height:1.75}
+#kg#kg .kgu-wm p+p{margin-top:6px}
+#kg#kg .kgu-wm.kgu-dl{text-align:center;font-size:15px;font-weight:700}
+#kg#kg .kgu-dl strong{margin-left:4px;font-weight:700;font-size:min(27px,7vw);line-height:1.4;color:#A1854E}
+#kg#kg a.kgu-bt{display:flex;align-items:center;justify-content:center;gap:11px;min-height:50px;padding:10px 14px;background:#303236;color:#fff!important;text-decoration:none!important;font-size:15px;font-weight:700;line-height:1.5}
+#kg#kg a.kgu-bt::after{content:"";width:7px;height:7px;border-top:2px solid #D4C28E;border-right:2px solid #D4C28E;transform:rotate(45deg)}
+#kg#kg a.kgu-tp{justify-self:end;display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:-6px;padding:0 2px 0 16px;color:#555!important;text-decoration:underline!important;text-underline-offset:3px;font-size:13px;line-height:1.5}
+#kg#kg a.kgu-tp::before{content:"";width:6px;height:6px;margin-top:4px;border-left:1.5px solid #555;border-top:1.5px solid #555;transform:rotate(45deg)}
+#kg#kg dl.kgu-rc{margin:0;border:1px solid #C9C9CC;display:grid;grid-template-columns:min(104px,27vw) minmax(0,1fr)}
+#kg#kg dl.kgu-rc dt{display:grid;place-items:center;margin:0;padding:10px 3px;background:#E9E9E9;border-right:1px solid #C9C9CC;font-size:min(13.5px,3.45vw);font-weight:700;line-height:1.65;text-align:center;color:#2B2C30}
+#kg#kg dl.kgu-rc .kgs-nb{display:inline-block;white-space:nowrap}
+#kg#kg dl.kgu-rc dd{align-self:stretch;margin:0;padding:11px;font-size:14px;line-height:1.75;color:#333;text-wrap:pretty}
+#kg#kg dl.kgu-rc dt+dd+dt,#kg#kg dl.kgu-rc dd+dt+dd{border-top:1px solid #C9C9CC}
+html #Journal .kgp-pc{display:none!important}
+}
+@media (min-width:769px){
+.kgs .kgs-sponly{display:none}
+html #Journal .free.kgs{display:none!important}
+}
+</style>
+<script>
+/* スマホでは、PC用の本文の目印を外し、ページ内リンクがスマホ用の本文へ飛ぶようにする */
+document.addEventListener('DOMContentLoaded',function(){
+if(!matchMedia('(max-width:768px)').matches)return;
+document.querySelectorAll('#Journal .kgp-pc a').forEach(function(x){x.removeAttribute('id');x.removeAttribute('name')});
+var h=location.hash&&document.getElementById(location.hash.slice(1));if(h)setTimeout(function(){h.scrollIntoView()},0)});
+</script>
+<div class="kgp-pc">
+<!--
+<script>
+var ua = navigator.userAgent;
+var redirectPass = 'https://koudengaesi-e-shop.net/smp/freepage_detail.php?cid=431&fid=12&<BASE_QUERY>';
+if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != -1 || ua.search(/Android/) != -1){
+    location.href = redirectPass;
+}
+</script>
+-->
+
+
+<div class="free">
+<!--
+<div class="centerContentsBox"><img alt="お支払い方法" src="/image/payment/title01.jpg" border="0" /></div>
+
+-->
+<!--目次-->
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#manner1">銀行振込</a></li>
+<li><a href="#manner3">クレジットカード決済</a></li>
+<li><a href="#manner4">コンビニ(番号端末式)・銀行ATM・ネットバンキング決済</a></li>
+<li><a href="#manner5">エクセル・FAX・お電話でご注文の場合</a></li>
+<li><a href="#manner6">領収書の発行について</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<!--目次ここまで  -->
+
+	<div class="centerContentsBox">
+	<a name="manner1" id="manner1"></a>
+	<h3 class="title_c">銀行振込</h3></div>
+    <div class="paymentBox">
+		ご注文後のメールに記載しております銀行口座へお振り込みください。<br>
+<!--
+<div class="paymentBox">振込銀行　：　ＧＭＯあおぞらネット銀行　法人第二営業部</div>
+<div class="paymentBox">口座番号　：　普通　1914846</div>
+<div class="paymentBox">口座名　　：　カ）ビーサプライ　</div><br>
+		ご入金が確認でき次第、商品の発送手続きを開始いたします。<br>-->
+		※振込手数料は、お客様でご負担くださいますようお願いいたします。
+	</div>
+<br>
+銀行振込でお支払いのお客様へ朗報！キャッシュバックキャンペーンを実施中です。
+<div class="imgR">
+			<a title="キャッシュバックキャンペーン！！" href="/hpgen/HPB/entries/7.html#Refund2"><img alt="キャッシュバックキャンペーン！！" src="/image/payment/btn01.gif" border="0" /></a><br>
+			</div>
+	<div class="centerContentsBox">
+	<a name="manner2" id="manner2"></a>
+		※振込手数料は、お客様でご負担くださいますようお願いいたします。
+	</div>
+<div><img src="/image/com/space.gif" height="10"></div>
+
+	<div class="centerContentsBox">
+	<a name="manner3" id="manner3"></a>
+    <h3 class="title_c">クレジットカード決済</h3></div>
+	<div class="paymentBox">
+		ご利用可能なクレジットカードは、VISA、MASTER、UFJ、NICOS、DC、JCB, AMEX、DINERSです。<br>
+		分割払い・リボ払いもご利用可能となっております。<br>
+		<img alt="クレジットカード" src="/image/payment/card_img.gif" vspace="10" border="0" /><br>
+	お客さまに安心してご利用いただくために、クレジットカード番号の入力画面では暗号化（SSL）を行っており、高いセキュリティを保っております。安心してご利用ください。 <br>
+		<a href="https://cart.shopserve.jp/anshin/index.html"><img alt="あんしんクレジットカード決済システム" src="https://cart.shopserve.jp/anshin/bnr_anshin235.gif" width="235" vspace="10" height="80" border="0" /></a>
+	</div>
+<div><img src="/image/com/space.gif" height="10"></div>
+
+	<div class="centerContentsBox">
+	<a name="manner4" id="manner4"></a>
+    <h3 class="title_c">コンビニ(番号端末式)・銀行ATM・ネットバンキング決済</h3></div>
+	<div class="paymentBox">
+		ご注文完了後、「お支払い番号」が完了画面、もしくは注文後の確認メールに表示されます。<br>
+		以下のいずれかの場所で「お支払い番号」を入力し、お支払いください。<br>
+		コンビニの専用端末、銀行ATM、ネットバンク、いずれもご利用いただけます。<br><br>
+		注文日を含む６日以内にお支払いください。<br>
+		ご入金を確認次第、商品の発送手続きを開始いたします。<br><br>
+		<a href="/image/payment/shiharaiichiran_cart.gif" target="_blank"><img alt="コンビニ(番号端末式)・銀行ATM・ネットバンキング決済" src="/image/payment/shiharaiichiran_cart.gif" width="521" height="257" border="0" /></a></div>
+		<br>
+		<b>※お支払いの流れについては<a href="//cart6.shopserve.jp/shiharai/index.html">こちら</a>をご覧ください。</b><br>
+		<br>
+<h4>【コンビニの専用端末の場合】</h4>
+<a href="/image/payment/cvsbank_flow02-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow02.jpg" border="0" /></a><br>
+
+<!--
+※各コンビニの操作方法については以下をご確認ください。<br>
+●<a href="//www.well-net.jp/multi/119.html">ローソンで支払い　<img src="/image/payment/cvsbank_flow03.gif" border="0" align="middle" /></a><br>
+●<a href="//www.well-net.jp/multi/120.html">ファミリーマートで支払い　<img src="/image/payment/cvsbank_flow04.gif" border="0" align="middle" /></a><br>
+●<a href="//www.well-net.jp/multi/205.html">サークルKサンクスで支払い　<img align="middle" src="/image/payment/cvsbank_flow05.gif" border="0" /></a><br>
+●<a href="//www.well-net.jp/multi/122.html">ミニストップ・デイリーヤマザキ・スリーエフで支払い　<img src="/image/payment/cvsbank_flow06.gif" border="0" align="middle" /></a><br>
+-->
+
+<div class="dotLine01">
+<br>
+<h4>【銀行ATMの場合】</h4>
+<a href="/image/payment/cvsbank_flow07-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow07.jpg" border="0" /></a><br>
+<!--
+※銀行ATMの操作方法については以下をご確認ください。<br>
+●<a href="//www.well-net.jp/multi/121.html">銀行ATMで支払い　<img src="/image/payment/cvsbank_flow08.gif" border="0" align="middle" /></a><br>
+<br>
+-->
+
+<!-- <div class="dotLine01 clearfix"></div>　-->
+<br>
+<h4>【ネットバンキングの場合】</h4>
+<a href="/image/payment/cvsbank_flow09-b.jpg" target="_blank"><img src="/image/payment/cvsbank_flow09.jpg" border="0" /></a><br>
+<br>
+<br>
+
+	<a name="manner5" id="manner5"></a>
+		<h3 class="title_c">エクセル・FAX・お電話でご注文の場合</h3>
+		エクセル・FAX・お電話でのご注文の場合は、当店にてご注文内容を確認後、翌営業日までにメールでご注文商品や合計金額、ご決済方法等をご案内いたします。<br>
+ご注文いただきましたら、当店からお送りしますご案内メールをお待ちください。<br><br>
+
+	<a name="manner6" id="manner6"></a>
+		<h3 class="title_c">領収書の発行について</h3>
+領収書の発行は、お支払方法により、以下の通りとさせていただきます。<br><br>
+１．銀行振込<br>
+金融機関が発行する振込依頼書、払込受領書、入出金明細書、取引明細書等をもって領収書に代えさせていただきます。<br><br>
+
+２．クレジットカード決済<br>
+クレジットカード会社が発行する利用明細書をもって領収書に代えさせていただきます。<br><br>
+
+３．コンビニ決済、ネットバンク決済、電子マネー決済<br>
+コンビニの店頭レジ・専用端末にて発行されるレシート、領収書、取引明細書等をもって領収書に代えさせていただきます。<br><br>
+
+※当店からの領収書発行をご希望の場合は、電子データ（PDFファイル）をメールでお送りいたします。ご注文フォームの通信欄か備考欄にその旨をご記入ください。<br>
+
+※紙による領収書の発行は行っておりませんので予めご了承ください。<br><br>
+
+▼コンビニでの領収書の印刷方法<br>
+PDFファイルの領収書は以下のようにコンビニで印刷が可能です。<br>
+以下の例は、セブンイレブンです。<br>
+
+<a href="https://www.printing.ne.jp/support/lite/index.html">ネットプリント</a><br>
+<br>
+上記のURLより、以下のような手順で進めてください。<br>
+予約番号が発行されましたら、その番号を持ってセブンイレブンで印刷してください。<br>
+<br>
+今すぐファイル登録<br>
+　↓<br>
+利用を開始する<br>
+　↓<br>
+普通紙にプリント<br>
+　↓<br>
+ファイルをアップロード<br>
+　↓<br>
+登録する<br>
+　↓<br>
+予約番号を控える<br>
+　↓<br>
+コンビニでプリント<br>
+<br>
+なお、他のコンビニでも同様の手順でプリントが可能です。<br>
+<a href="https://networkprint.ne.jp/Lite/start?lang=jajp">ファミリーマート・ローソンのネットワークプリントサービス</a><br>
+
+	</div>
+
+
+<!--
+	<div class="centerContentsBox"><img src="/image/payment/title04.gif" alt="コンビニ決済" border="0"></div>
+	<div class="paymentBox">
+		お近くのコンビニエンスストアからお支払いいただけます。<br>
+		※以下のコンビニに対応しております。<br>
+		<img src="/image/payment/cnv_img.gif" border="0" alt="対応コンビニ" vspace="10"><br>
+		<span class="hosoku">※コンビニ決済の場合は手数料（一律315円）、なお、決済金額が31,500円以上の場合は、収入印紙代（200円）が加算されます。</div>
+-->
+
+</div>
+</div>
+<div class="free kgs kgs-payn" id="kg">
+
+<div class="kgs-sponly" style="display:none">
+<a id="kgs-top" name="kgs-top"></a>
+<nav class="kgu-toc"><b>お支払い方法の一覧</b><ul>
+<li><a href="#manner3">クレジットカード</a></li>
+<li><a href="#manner1">銀行振込</a></li>
+<li><a href="#manner4">コンビニ払い</a></li>
+<li><a href="#paypay">PayPay払い</a></li>
+<li><a href="#amazonpay">Amazon Pay</a></li>
+<li><a href="#rakutenpay">楽天Pay</a></li>
+<li><a href="#manner5">エクセル・FAX・お電話でご注文の場合</a></li>
+<li><a href="#manner6">領収書の発行について</a></li>
+</ul></nav>
+<a id="manner3" name="manner3"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>01</i><span>クレジットカード</span></h3>
+<div class="kgu-ct">
+<div class="kgu-im"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_card.jpg" alt="VISA、Mastercard、Diners Club、American Express、JCB"></div>
+<p>VISA、Mastercard、Diners Club、American Express、JCBに対応しております。</p>
+<p class="kgu-nt">分割払い・リボ払いもご利用いただけます。</p>
+<h4>セキュリティ</h4>
+<p>カード番号の入力画面ではSSLによる暗号化通信を採用しています。当店にはお客様のカード情報を保存しておりません。</p>
+<a class="kgu-bt" href="https://cart.shopserve.jp/anshin/index.html">詳しくはこちらから</a>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="manner1" name="manner1"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>02</i><span>銀行振込</span></h3>
+<div class="kgu-ct">
+<h4>ご入金について</h4>
+<p>ご注文後にお送りするメールにて、振込先やお支払い金額をご確認ください。</p>
+<p class="kgu-nt">振込手数料はお客様のご負担となります。</p>
+<h4><a id="manner2" name="manner2"></a>銀行振込でお得なキャッシュバックキャンペーン</h4>
+<div class="kgu-im kgu-bn"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_cashback.jpg" alt="最大5%。銀行振込・クレジット・郵振でお支払いのお客様限定 キャッシュバックキャンペーン"></div>
+<a class="kgu-bt" href="https://koudengaesi-e-shop.net/hpgen/HPB/entries/7.html#cashback1">詳しくはこちらから</a>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="manner4" name="manner4"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>03</i><span>コンビニ払い</span></h3>
+<div class="kgu-ct">
+<div class="kgu-md"><b>コンビニ（番号端末式）</b><div class="kgu-im"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_cvs.jpg" alt="ローソン、ファミリーマート、ミニストップ、デイリーヤマザキ"></div></div>
+<div class="kgu-md"><b>銀行ATM</b><div class="kgu-im"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_atm.jpg" alt="三菱UFJ銀行、みずほ銀行、三井住友銀行、ちばぎん、りそな銀行、埼玉りそな銀行"></div></div>
+<div class="kgu-md"><b>ネットバンキング他</b><div class="kgu-im"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_net.jpg" alt="PayPay銀行、auじぶん銀行、ペイジー、住信SBIネット銀行、楽天銀行、WALLET"></div></div>
+<p>ご注文完了画面や確認メールに表示されるお支払い番号をご利用ください。</p>
+<div class="kgu-wm kgu-dl">お支払い期限<br>ご注文日を含む<strong>6日以内</strong></div>
+<p>ご入金の確認後に発送手続きを進めます。</p>
+<div class="kgu-wm"><p>30万円以上のお支払いは、銀行ATMまたはネットバンキングをご利用ください。</p><p>セブンイレブンでのお支払いはご利用いただけません。</p></div>
+<a class="kgu-bt" href="https://cart6.shopserve.jp/shiharai/index.html">手順はこちらから</a>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="paypay" name="paypay"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>04</i><span>PayPay払い</span></h3>
+<div class="kgu-ct">
+<div class="kgu-im kgu-1"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_paypay.jpg" alt="PayPay"></div>
+<p>いつもご利用のPayPayで簡単にお支払いいただけます。</p>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="amazonpay" name="amazonpay"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>05</i><span>Amazon Pay</span></h3>
+<div class="kgu-ct">
+<div class="kgu-im kgu-1"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_amazonpay.jpg" alt="Amazon Pay"></div>
+<p>Amazonに登録済みの配送先や決済情報を使ってご注文いただけます。</p>
+<p>住所やカード情報を入力し直す必要がなく、スムーズにお買い物いただけます。</p>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="rakutenpay" name="rakutenpay"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>06</i><span>楽天Pay</span></h3>
+<div class="kgu-ct">
+<div class="kgu-im kgu-1"><img src="https://koudengaesi-e-shop.net/pic-labo/kg_pay_rakutenpay.jpg" alt="楽天Pay"></div>
+<p>楽天会員IDに登録された決済情報を使用できます。</p>
+<p>カード情報の再入力が不要で、楽天ポイントも利用できます。楽天カードでのお支払いでは楽天ポイントも貯まります。</p>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="manner5" name="manner5"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>07</i><span>エクセル・FAX・お電話でご注文の場合</span></h3>
+<div class="kgu-ct">
+<p>当店でご注文内容を確認し、翌営業日までに、注文商品・合計金額・お支払い方法などをメールでお知らせいたします。</p>
+<p class="kgu-nt">ご注文後は当店からのご案内メールをお待ちください。</p>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+<a id="manner6" name="manner6"></a>
+<div class="kgu-sec"><h3 class="title_c"><i>08</i><span>領収書の発行について</span></h3>
+<div class="kgu-ct">
+<p>お支払い方法に応じ、次の書類を領収書としてご利用いただけます。</p>
+<dl class="kgu-rc"><dt><b>銀行振込</b></dt><dd>金融機関の振込依頼書、払込受領書、入出金明細、取引明細など</dd><dt><b><span class="kgs-nb">クレジット</span><span class="kgs-nb">カード</span></b></dt><dd>カード会社が発行する利用明細</dd><dt><b><span class="kgs-nb">コンビニ・</span><span class="kgs-nb">ネットバンク・</span><span class="kgs-nb">電子マネー</span><span class="kgs-nb">決済</span></b></dt><dd>店頭や専用端末で受け取るレシート、領収書、取引明細など</dd></dl>
+<div class="kgu-wm"><b>当店発行の領収書をご希望の場合</b><p>ご注文フォームの通信欄または備考欄にご記入ください。PDFをメールでお送りいたします。</p><p>紙の領収書は発行しておりません。</p></div>
+<a class="kgu-tp" href="#kgs-top">ページトップへ</a>
+</div></div>
+</div>
+</div>
+<!-- kg-service 3 2026-12-25 end -->
