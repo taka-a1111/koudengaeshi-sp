@@ -269,4 +269,5 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 <div class="kgs-up" align="right" style="margin-bottom: 10px;"><a href="#">ページトップへ</a></div>
 </div>
 </div>
+<script>if(!document.getElementById('Journal'))document.querySelectorAll('article style,.kgp-pc~.kgs').forEach(function(e){e.remove()})</script>
 <!-- kg-service 7 2026-12-25 end -->

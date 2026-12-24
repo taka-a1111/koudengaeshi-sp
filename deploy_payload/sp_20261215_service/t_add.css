@@ -1,0 +1,23 @@
+/* 「ご注文のご案内」の一覧（categories/1242）。スマホだけ、5ページへのカードの一覧にする */
+.kgv{display:none}
+@media (max-width:768px){
+html.kg-free #JournalList{--got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+html.kg-free #JournalList>h1{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--got)!important;font-weight:700;font-size:min(21px,5.45vw)!important;line-height:1.5;letter-spacing:0;color:#2B2B2B;background:#CCB060!important}
+html.kg-free #JournalList:has(>.kgv)>article{display:none}
+html.kg-free #JournalList .kgv{display:grid;gap:18px;margin:0;padding:24px 14px 34px;font-family:var(--got);color:#222;font-size:14.5px;line-height:1.8;text-align:left}
+html.kg-free #JournalList .kgv *{box-sizing:border-box;font-family:inherit}
+html.kg-free #JournalList .kgv-c{display:block;border:1px solid #C9C9CC;background:#fff;color:#222!important;text-decoration:none!important}
+html.kg-free #JournalList .kgv-h{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:stretch;min-height:52px;background:#E9E9E9}
+html.kg-free #JournalList .kgv-h i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif;font-style:normal;font-weight:500;font-size:22px;line-height:1}
+html.kg-free #JournalList .kgv-h b{align-self:center;padding:10px 6px 10px 11px;font-size:min(17px,4.35vw);font-weight:700;line-height:1.5;color:#2B2C30;text-wrap:balance;word-break:auto-phrase}
+html.kg-free #JournalList .kgv-b{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:16px 14px 14px}
+html.kg-free #JournalList .kgv-b svg{width:64px;height:64px;padding:14px;border-radius:50%;background:#F0F0F0;fill:none;stroke:#3F4147;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+html.kg-free #JournalList .kgv-b span{text-wrap:pretty;word-break:auto-phrase}
+html.kg-free #JournalList .kgv-g{display:flex;align-items:center;justify-content:center;gap:11px;min-height:48px;margin:0 14px 14px;background:#303236;color:#fff;font-size:15px;font-weight:700;line-height:1.5}
+html.kg-free #JournalList .kgv-g::after{content:"";width:7px;height:7px;border-top:2px solid #D4C28E;border-right:2px solid #D4C28E;transform:rotate(45deg)}
+html.kg-free #main-column:has(.kgv){display:flex;flex-direction:column}
+html.kg-free #main-column:has(.kgv)>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+html.kg-free #main-column:has(.kgv)>#bread-crumb li,html.kg-free #main-column:has(.kgv)>#bread-crumb li a{font-size:11px!important;line-height:1.6!important;color:#666!important;margin:0!important}
+html.kg-free #main-column:has(.kgv)>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important;margin:0!important}
+html.kg-free #contents:has(.kgv){padding-bottom:0!important}
+}

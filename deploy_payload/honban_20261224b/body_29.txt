@@ -1,0 +1,378 @@
+<!-- kg-service 29 2026-12-23 start -->
+<style>
+@media (max-width:768px){
+#Journal{--dk:#34353A;--min:"Noto Serif JP","游明朝",YuMincho,"Hiragino Mincho ProN",serif;--got:"Noto Sans JP","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN","游ゴシック",YuGothic,"メイリオ",Meiryo,"MS PGothic",sans-serif}
+#Journal article>h2{border:0!important;padding:15px 12px 16px!important;margin:0 calc(50% - 50vw)!important;text-align:center;font-family:var(--min)!important;font-size:min(21px,5.45vw);letter-spacing:0;text-wrap:balance;word-break:auto-phrase;color:#2B2B2B;background:#CCB060!important}
+#Journal article>h2 a{color:#2B2B2B!important}
+#main-column{display:flex;flex-direction:column}
+#main-column>#bread-crumb{order:9;margin:0!important;padding:0 22px!important}
+#main-column>#bread-crumb li{font-size:11px!important;line-height:1.6!important;color:#767676!important}
+#wrapper.spsDrawerClose div#contents article div#main-column div#bread-crumb nav#bread-crumb-listTop ol li a{font-size:11px!important;color:#666!important}
+#main-column>img[src*="/TRACKING/"]{position:absolute!important;width:1px!important;height:1px!important}
+#contents{padding-bottom:0!important}
+#Journal .state_r li.cate a{font-size:13px;color:#555!important}
+html.kg-sub{overflow-x:hidden!important;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+html.kg-sub body{overflow-x:clip;touch-action:pan-y pinch-zoom}
+html.kg-sub #sub-column{right:0!important;transform:none!important;clip-path:inset(0 0 0 100%);visibility:hidden;transition:clip-path .35s ease-in-out,visibility 0s linear .35s!important}
+html.kg-sub #sub-column.spsDrawerOpen{clip-path:inset(0);visibility:visible;transition:clip-path .35s ease-in-out,visibility 0s!important}
+.kgp-pc{display:none}
+#kg{padding:0 14px!important;font-family:var(--got)!important;font-size:14.5px;color:#222;overflow-wrap:anywhere}
+#kg *{box-sizing:border-box;font-family:inherit}
+#kg img{display:block;width:100%;margin:0}
+#kg :is(p,li,.k-tx span,.k-note){text-wrap:pretty}
+#kg i{font-style:normal}
+#kg p{line-height:1.8;margin:0 0 14px;padding:0 6px;color:#222}
+#kg p a{color:#5E2E6B!important;text-decoration:underline!important;text-underline-offset:3px}
+#kg a[id]:empty{display:block;scroll-margin-top:8px}
+#kg .k-nb{white-space:nowrap}
+#kg .k-main{margin:0 calc(50% - 50vw) 28px}
+#kg #menuwrap{margin:0 0 40px;padding:0;border:0;background:#FAFAFA}
+#kg #menumokuji{position:relative;margin:0 0 12px;padding:17px 0 25px;border:0;background:var(--dk);text-align:center;font-size:20px;letter-spacing:.3em;text-indent:.3em;color:#fff;line-height:1.4!important;height:auto!important}
+#kg #menumokuji::after{content:"";position:absolute;left:50%;bottom:12px;width:100px;height:2px;margin-left:-50px;background:#B09E6C}
+#kg #menu_left{float:none;padding:0 12px 14px}
+#kg #menu_left ul{margin:0;list-style:none}
+#kg #menu_left li{position:relative;margin:0 0 9px}
+#kg #menu_left li>a{display:grid;grid-template-columns:38px minmax(0,1fr);color:#222!important;font-size:15px;font-weight:700;line-height:1.45}
+#kg #menu_left a>*{display:flex;align-items:center;min-height:46px;border-bottom:1px solid #A7A7A7}
+#kg #menu_left span{padding:7px 8px 7px 9px;background:#EEE;word-break:auto-phrase}
+#kg #menu_left i{justify-content:center;background:var(--dk);font-size:21px;line-height:1;color:#D4C28E}
+#kg #menu_left a:active span{background:#E4E4E7}
+#kg#kg h3{margin:0 0 23px!important;padding:15px 12px!important;border:0!important;background:#303236!important;box-shadow:none!important;color:#fff!important;text-align:center;text-wrap:balance;word-break:auto-phrase;font-family:var(--got)!important;font-size:min(18px,4.6vw)!important;font-weight:700!important;line-height:1.6!important;scroll-margin-top:8px}
+#kg#kg .k-intro h3{margin:0 0 22px!important}
+#kg h4{font-size:1.2em;line-height:1.5}
+#kg .k-note{margin:0 0 16px;padding:14px 15px;border-left:0;background:#F0F0F2;font-size:14px;line-height:1.7}
+#kg .k-note em{font-weight:700;color:#1E1E1E}
+#kg .k-intro{margin:0 calc(50% - 50vw) 18px;padding:24px 20px;background:#F4F4F3 url("/pic-labo/kg_washi.jpg") 0 0/240px 240px}
+#kg .k-lead{margin:16px 0 14px;text-align:center;font-family:var(--min)!important;font-size:min(27px,7vw);line-height:1.5;color:#2B2B2E}
+#kg .k-lead span{display:block;white-space:nowrap}
+#kg .k-intro p{text-align:center;padding:0;word-break:auto-phrase;line-height:1.95;margin:0 0 12px}
+#kg .k-intro .k-sub{margin:0 0 24px;padding:0 0 22px;border-bottom:1px solid #55555A;font-family:var(--min)!important;font-size:16.5px;font-weight:700;line-height:1.75;color:#2B2B2E;text-wrap:balance}
+#kg .k-item{display:flex;flex-direction:column;margin:0 0 44px;padding:0 6px;scroll-margin-top:10px}
+#kg .k-fig{margin:0 0 14px;padding:0;border:0;background:none}
+#kg .k-fig img{width:103.8%;max-width:none;margin:-1.4% -1.9%;padding:0;border:0;background:#fff}
+#kg .k-fig::after{content:"拡大して見る";display:block;width:max-content;margin:7px 0 0 auto;padding:0 0 0 21px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2334353A' stroke-width='1.6'%3E%3Ccircle cx='6.5' cy='6.5' r='4.7'/%3E%3Cpath d='M10 10l4.5 4.5M4.4 6.5h4.2M6.5 4.4v4.2'/%3E%3C/svg%3E") no-repeat 0 50%/16px;font-size:14px;font-weight:700;line-height:20px;text-align:right;color:#34353A}
+#kg .k-item>h4{order:1;margin:0 0 6px!important;padding:0!important;border:0!important;color:#1E1E1E!important;font-family:var(--got)!important}
+#kg .k-tx{order:2;margin:0 0 12px;line-height:1.75;color:#4A4245}
+#kg .k-tx span{display:block}
+#kg .k-spec{order:4;font-size:14px;line-height:1.6}
+#kg .k-spec :is(th,td){border:1.5px solid #222;padding:9px 11px;background:#fff;color:#3C3638;word-break:auto-phrase}
+#kg .k-spec th{width:74px;padding:9px 4px;text-align:center;font-weight:700;background:#F3F3F4;color:#1E1E1E;white-space:nowrap}
+#kg .k-wrap{display:grid!important;grid-template-columns:1fr 1fr;gap:18px 6px;margin:0 0 22px;padding:0 6px}
+#kg .k-wrap>div{min-width:0}
+#kg .k-wrap img{aspect-ratio:630/408;object-fit:contain;object-position:left top;background:#fff}
+#kg .k-wrap p{display:flex;align-items:center;gap:8px;margin:8px 0 0;padding:0;font-size:15px;font-weight:700;line-height:1.5}
+#kg .k-wrap i{flex:none;width:24px;background:var(--dk);color:#D4C28E;text-align:center;font-size:14px;line-height:24px}
+#kg .k-sum{padding:0 6px}
+#kg .k-sum>p{margin:16px 0 0;padding:0}
+#kg .k-tbh{position:relative;margin:22px 0 8px!important;padding:0 0 0 18px!important;color:#1E1E1E!important;font-size:16px}
+#kg .k-tbh::before{content:"";position:absolute;left:1px;top:.45em;width:10px;height:10px;background:#7A4489}
+#kg .k-tb{margin:0;table-layout:fixed;font-size:14px;line-height:1.65}
+#kg .k-tb td{padding:10px;border:1.5px solid #222;background:#fff;line-break:strict;text-wrap:pretty;word-break:normal}
+#kg .k-tb td span{display:block}
+#kg .k-tb th{width:38%;padding:10px 6px;border:1.5px solid #222;background:#F3F3F4;font-weight:700;color:#1E1E1E;white-space:normal;word-break:auto-phrase}
+#kg .k-tb small{display:block;font-size:min(12px,2.95vw);font-weight:400;line-height:1.5;margin-left:-.4em;white-space:nowrap;letter-spacing:-.05em}
+#kg .k-up{margin:14px 0 34px!important;text-align:right}
+#kg .k-up a{display:inline-block;padding:11px 18px;border:1px solid #8A6A97;background:#fff;color:#41214B!important;font-size:14px;font-weight:700;line-height:20px}
+#kg .k-up a::before{content:"";display:inline-block;width:6px;height:6px;margin:0 8px -1px 0;border-left:1.5px solid #7A4489;border-top:1.5px solid #7A4489;transform:rotate(45deg)}
+#kg#kg .k-st{display:grid;gap:0;margin:0 0 16px;border:1px solid #C9C9CC;list-style:none}
+#kg .k-st li{display:grid;grid-template-columns:42px minmax(0,1fr) 40px;align-items:stretch;min-height:64px;padding:7px 0;border:0;list-style:none;background:#fff;font-size:15px;font-weight:500;line-height:1.65;color:#2B2C30}
+#kg .k-st li+li{border-top:1px solid #C9C9CC}
+#kg .k-st li:first-child{padding-top:0}
+#kg .k-st li:last-child{padding-bottom:0}
+#kg .k-st i{display:grid;place-items:center;background:#303236;color:#D4C28E;font-family:Arial,Helvetica,sans-serif!important;font-size:20px;letter-spacing:.02em;line-height:1}
+#kg .k-st span{align-self:center;padding:9px 0 9px 12px;word-break:auto-phrase}
+#kg .k-st b{display:block;font-size:15.5px;line-height:1.6}
+#kg .k-st small{display:block;margin:2px 0 0;font-size:min(13px,3.15vw);font-weight:400;line-height:1.6;color:#646464}
+#kg svg{flex:none;align-self:center;justify-self:center;width:21px;fill:none;stroke:#4A4C52;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+#kg .k-bx{margin:0 0 16px;border:1px solid #C9C9CC;background:#fff}
+#kg .k-bx>b{display:flex;align-items:center;gap:9px;padding:11px 12px;background:#E7E7E7;font-size:16px;line-height:1.5;color:#2B2C30}
+#kg .k-bx dl{margin:0;padding:14px 12px}
+#kg .k-bx dt{position:relative;margin:0;padding:0;font-size:15px;font-weight:700;line-height:1.6;color:#2B2C30}
+#kg .k-bx dd{position:relative;margin:4px 0 0;padding:0;font-size:13.5px;line-height:1.75;color:#555}
+#kg .k-bx dd+dt{margin-top:14px;padding-top:14px;border-top:1px solid #D5D5D2}
+#kg .k-faq dl{margin:0 0 14px}
+#kg .k-faq dt{position:relative;display:flex;align-items:center;min-height:52px;margin:0 0 10px;padding:11px 56px 11px 52px;border:1px solid #C9C9CE;background:#F3F3F4;font-size:15px;font-weight:700;line-height:1.6;color:#1E1E1E;text-wrap:pretty;word-break:auto-phrase}
+#kg .k-faq .k-q{cursor:pointer}
+#kg .k-faq .k-open{margin:0}
+#kg .k-faq dt::before{content:"Q";position:absolute;left:-1px;top:-1px;bottom:-1px;width:40px;display:flex;align-items:center;justify-content:center;background:var(--dk);font-family:var(--min);font-size:21px;line-height:1;color:#D4C28E}
+#kg .k-tg{position:absolute;right:0;width:46px;height:100%;border:0;border-left:1px solid #fff;background:#DCDCDF;-webkit-appearance:none;font-size:0}
+#kg .k-tg::before,#kg .k-tg::after{content:"";position:absolute;left:50%;top:50%;width:15px;height:2px;margin:-1px 0 0 -7.5px;background:#222}
+#kg .k-tg[aria-expanded=false]::after{transform:rotate(90deg)}
+#kg .k-faq dd{position:relative;margin:0 0 10px;padding:13px 14px 14px 52px;border:1px solid #C9C9CE;border-top:0;background:#fff;line-height:1.8;color:#2B2B2B}
+#kg .k-faq dd::before{content:"A";position:absolute;left:8px;top:13px;width:26px;height:26px;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--dk);background:#fff;font-family:var(--min);font-size:16px;font-weight:700;line-height:1;color:var(--dk)}
+#kg .k-faq .k-hide{display:none}
+#kg .k-faq p{margin:0 0 9px;padding:0;color:#2B2B2B}
+#kg .k-faq p:last-child{margin-bottom:0}
+#kg p.k-ct{text-align:center;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+}
+@media (min-width:769px){
+#Journal #kg{display:none}
+#Journal .state_r ul{position:relative;left:-10px}
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+if(!matchMedia('(max-width:768px)').matches)return;
+var d=document,q=function(s,f){[].forEach.call(d.querySelectorAll(s),f)};
+q('#Journal .kgp-pc a[id],#Journal .kgp-pc a[name]',function(x){x.removeAttribute('id');x.removeAttribute('name')});
+var h=location.hash&&d.getElementById(location.hash.slice(1));if(h)setTimeout(function(){h.scrollIntoView()},0);
+q('#kg .k-faq dt',function(t,i){var a=t.nextElementSibling,b=d.createElement('button');b.type='button';b.className='k-tg';a.id='k-faq'+i;b.setAttribute('aria-controls',a.id);
+function set(o){b.setAttribute('aria-label',o?'答えを閉じる':'答えを開く');b.setAttribute('aria-expanded',o);t.classList.toggle('k-open',o);a.classList.toggle('k-hide',!o)}
+t.className='k-q';t.appendChild(b);set(false);t.onclick=function(){set(b.getAttribute('aria-expanded')!='true')}})});
+</script>
+<!-- kg-service 29 2026-12-23 end -->
+<div class="kgp-pc">
+<div class="free">
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#nosi1">１．香典返しののし・包装紙について</a></li>
+<li><a href="#nosi2">２．かけ紙（のし）の種類について</a></li>
+<li><a href="#nosi3">３．かけ紙（のし）の表書きについて</a></li>
+<li><a href="#nosi4">４．包装紙について</a></li>
+<li><a href="#nosi5">５．ご利用方法</a></li>
+<li><a href="#nosi6">６．のし・包装紙に関する備考</a></li>
+</ul>
+</div>
+<div style="clear: both;"></div>
+</div>
+<a name="nosi1" id="nosi1"></a>
+<h3 class="m_choden">１．香典返しののし・包装紙について</h3>
+<p>
+当店では、<b>香典返し・法事のお返し用の熨斗（のし）と包装紙を無料でご提供いたしております。
+</b><br><br>
+仏教の四十九日・忌明け法要、年忌法要などでお使いいただけるものや、宗教を問わずにお使いいただけるもの、神道用（神式）、キリスト教用など幅広くご用意いたしております。<br><br>
+のしには、のし上の表書きやのし下のお名前を入れることもできます。包装紙は法要・法事に最適なものを複数ご用意しておりますので、お好きなものをお選びください。<br><br>
+また、お香典のお礼を伝える<a href="/hpgen/HPB/entries/31.html">挨拶状
+</a>や、香典返しのお持ち帰りの際に便利な<a href="//koudengaesi-e-
+shop.net/hpgen/HPB/entries/36.html">手提げ袋（紙袋）</a>も無料でご用意いたしております。必要に応じてご活用ください。<br><br></p>
+<a name="nosi2" id="nosi2"></a>
+<h3 class="m_choden">２．かけ紙（のし）の種類について</h3>
+<a title="蓮入り結び切り・蓮なし結び切り" href="/pic-labo/nosi-A.gif" 
+target="_blank">
+<img alt="蓮入り結び切り・蓮なし結び切り" align="bottom" src="/pic-
+labo/nosi-A.gif" /></a>
+<h4 class="m_choden2">蓮入り結び切り</h4>
+<div class="nosiback1">蓮の絵が入ったものは<b>仏教全般</b>に使用されます。<br>仏教の通夜&#65374;葬儀告別式&#65374;法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>【表書き】
+　志（こころざし）、忌明志など</div>
+<br>
+<h4 class="m_choden2">蓮なし結び切り</h4>
+<div class="nosiback2">蓮の絵のないものは<b>宗教問わず</b>共通で使用されます。<br>仏教の通夜&#65374;葬儀告別式&#65374;法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>【表書き】　志（こころざし）、忌明志など</div><br>
+<a title="黄白・デザインかけ紙" href="/pic-labo/nosi-B.gif" 
+target="_blank"><img alt="黄白・デザインかけ紙" align="bottom" src="//koudengaesi-e-
+shop.net/pic-labo/nosi-B.gif" /></a>
+<h4 class="m_choden2">黄白</h4>
+<div class="nosiback3"><b>神道やキリスト教、主に大阪や京都などの関西地区</b>で使用されます。
+<br>通夜&#65374;葬儀告別式&#65374;法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。
+<br>【表書き】　偲び草、満中陰志、召天記念など</div>
+<br>
+<h4 class="m_choden2">デザインかけ紙</h4>
+<div class="nosiback4"><b>宗教問わず</b>使用されます。<br>通夜&#65374;葬儀告別式&#65374;法要の時に喪家に贈る弔慰品や喪家からのお香典返しの品に用いられます。<br>特に意味合いはなく好みで用いられます
+。</div>
+<br>
+<a name="nosi3" id="nosi3"></a>
+<h3 class="m_choden">３．かけ紙（のし）の表書きについて</h3>
+<p>のしの表書きは宗教により違いがありますが、どの宗教にも使用可能で一般的な「志」が多く用いられます。<br><br>
+仏式では「忌明志」「満中陰志」「粗供養」などとも書きます。<br><br>
+神式、キリスト教では「偲び草」あるいは「召天記念」などと記します。水引の下には喪家の苗字を書きます。</p>
+<a title="かけ紙表書き" href="/image/tokuten/omotegaki.gif " / target="_blank"><img alt="かけ
+紙表書き" src="/image/tokuten/omotegaki.gif "></a>
+<br>
+<div class="n_hosoku">
+◇表書きは上記以外にもご指定いただけます。<br>
+(例：粗供養・初盆・新盆・茶の子・一周忌・〇〇回忌など)<br><br>
+◇文字色は基本＝薄墨でご用意致しますが、黒の場合はご指定ください。<br><br>
+◇ご記名は基本＝〇〇(苗字のみ)としますが、○○家(苗字＋家)や無記名もご指定できます。<br><br>
+◇ご指定いただければ以下のような変換できない漢字や旧字体も対応可能です。<br>
+（例：はしごだか、たつざき、はま（旧字体）、芳（芳の草冠の真ん中が離れている旧字）など）
+<br><br>
+◇表書きは地域によっても異なりますので、上記を参考にした上でご指定ください。<br><br>
+</div>
+<a name="paper"></a>
+<a name="nosi4" id="nosi4"></a>
+<h3 class="m_choden">４．包装紙について</h3>
+<p>包装紙は、以下の中からすべて無料でお選びいただけます。</p>
+<div class="paper"><b>★「A：菊小紋」は当店推奨品です！</b>香典返しに相応しい上品で良質な包装
+紙です。<br></div>
+　<a title="" href="/pic-labo/a.jpg" target="_blank"><img 
+align="bottom" src="/pic-labo/a.jpg" /></a>
+<a title="包装紙一覧" href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙
+一覧" src="/image/tokuten/p_backB_2023.jpg" /></a>
+<br>
+<a name="nosi5" id="nosi5"></a>
+<h3 class="m_choden">５．ご利用方法</h3>
+<h4 class="m_choden2">掛け紙(のし)・包装紙のご指定方法</h4>
+<p>
+のしと包装紙は、商品ページにそれぞれ選択項目がございますので 、以下のように進めてください。<br><br>
+１．のし紙の種類をプルダウンから選択（黒白、蓮入り藍銀、黄白、デザイン掛け紙）<br>
+２．表書きののし上を選択（志、満中陰志、偲び草など）<br>
+３．のし下のお名前（喪主様、喪家の苗字）をご記入ください<br>
+４．包装紙をプルダウンから選択<br>
+５．挨拶状をプルダウンから選択<br><br>
+選択項目以外の表書きの場合は備考欄にご記入ください。<br>
+名前入り挨拶状の詳細や手提げ袋のご指定は、カート内の通信欄でご連絡ください。
+</p>
+<a name="nosi6" id="nosi6"></a>
+<h3 class="m_choden">６．のし・包装紙に関する備考</h3>
+<h4 class="m_choden2">包装の形態について</h4>
+<p>◇<b>通常、のしは内のし（包装紙の内側に貼付）にて対応いたしております。</b>外のし（包装紙の外側に貼付）をご希望の場合は、ご注文時にショッピングカートの通信欄にその旨を記入ください。
+但し、外のしはご注文者様以外への個別宅配の場合は、お受けいたしておりませんので、ご了承ください。<br>
+<br>
+◇包装は、商品の化粧箱の上に、封筒に入った挨拶状をずれないように小さなテープで固定し、その上にのしをかけて、さらに包装紙でお包みいたします。<br>
+<br>
+</p>
+<h4 class="m_choden2">お届け時の包装形態について</h4>
+<p>
+◇お届け時の包装形態は、1個のみの場合と複数個の場合で以下のように異なります。<br><br>
+<b>・1個の配送の場合</b><br>
+商品の化粧箱⇒挨拶状⇒のし⇒包装紙⇒宛名ラベルを貼付<br>
+<br>
+<b>・2個以上の配送の場合</b><br>
+商品の化粧箱⇒挨拶状⇒のし⇒包装紙⇒商品をダンボールに収納（商品の間や周りにエアキャップまたは紙を緩衝材として挿入）⇒ダンボールに宛名ラベルを貼付<br>
+<br>
+◇1個の配送で手渡しするようなケースは、宛名ラベルが包装紙に貼付されていると不都合となります。
+その場合は、厚手の紙袋による二重包装も可能ですので、通信欄にその旨をご記載ください。<br>
+<br>◇<a href="/hpgen/HPB/entries/36.html">手提げ袋</a>が必要な場合は、ご購入の商品点数分までを無料でご提供いたしますので、必要枚数をカート上でご指定ください。
+<br>
+</p>
+<br><h4 class="m_choden2">のし・包装紙の追加について</h4>
+<p>
+◇のしと包装紙は商品にお付けする分は無料ですが、追加分はのしと包装紙の１セットで３３０円（税込）となります。<br>
+<br>
+<b>当店では、先様に良い印象を持ってもらえるよう、特に包装には気をつかい丁寧に行っております。
+どうぞ安心してご依頼ください。</b>
+</p>
+</div>
+</div>
+<div class="free kgs" id="kg">
+<div class="k-main"><img alt="匠の仕事 のし・包装紙　大切な贈り物だからこそ、細部にまでこだわりを。第一印象を決める包装紙と、格式を重んじたのし紙。日本の贈答文化を大切にしながら、熟練のスタッフが一品ずつ手作業でお包みし、大切な方への感謝の想いを、品格ある装いでお届けいたします。" src="/pic-labo/kg_noshi_main.jpg" width="1158" height="730"></div>
+<div id="menuwrap">
+<div id="menumokuji">目次</div>
+<div id="menu_left">
+<ul>
+<li><a href="#nosi1"><i>1</i><span>香典返しののし・包装紙について</span></a></li>
+<li><a href="#nosi2"><i>2</i><span>かけ紙（のし）の種類について</span></a></li>
+<li><a href="#nosi3"><i>3</i><span>かけ紙（のし）の表書きについて</span></a></li>
+<li><a href="#nosi4"><i>4</i><span>包装紙について</span></a></li>
+<li><a href="#nosi5"><i>5</i><span>ご利用方法</span></a></li>
+<li><a href="#nosi6"><i>6</i><span>のし・包装紙に関する備考</span></a></li>
+</ul>
+</div>
+</div>
+<div class="k-intro">
+<a id="nosi1"></a>
+<h3>１．香典返しののし・包装紙について</h3>
+<div class="k-lead"><b><span>専門店だからできる</span><span>最上級の品質</span></b></div>
+<p class="k-sub">当店では、のし・包装紙を無料でご提供しております。</p>
+<p>四十九日や年忌法要など、様々な用途でお使いいただけるものから、宗教問わずお使いいただけるもの、神道用・キリスト教用など<span class="k-nb">幅広くご用意しております。</span></p>
+<p>一般的なネットショップでは、のし上・のし下の文字指定ができない店舗様も多くございますが、当店ではご希望の表書きやお名前をお入れするなど、柔軟に対応しております。</p>
+<p>ご不明な点やご要望がございましたら、お気軽にご相談ください。専門スタッフが丁寧に対応いたします。</p>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+<a id="nosi2"></a>
+<h3>２．かけ紙（のし）の種類について</h3>
+<div>
+<div class="k-item">
+<a class="k-fig" href="/pic-labo/kg_noshi_hasu.jpg" target="_blank"><img alt="蓮入り結び切り" src="/pic-labo/kg_noshi_hasu.jpg" width="1020" height="731"></a>
+<h4>蓮入り結び切り</h4>
+<div class="k-tx"><span>仏教の弔事全般に用いられ、お香典返しや法要の返礼品などに幅広くご使用いただけます。</span></div>
+<table class="k-spec"><tr><th>のし上</th><td>志、忌明志、満中陰志、粗供養、御供など</td></tr><tr><th>宗教</th><td>仏教</td></tr><tr><th>用途</th><td>お香典返し・法事の返礼品・お供え物</td></tr></table></div>
+<div class="k-item">
+<a class="k-fig" href="/pic-labo/kg_noshi_hasunashi.jpg" target="_blank"><img alt="蓮なし結び切り" src="/pic-labo/kg_noshi_hasunashi.jpg" width="1020" height="731"></a>
+<h4>蓮なし結び切り</h4>
+<div class="k-tx"><span>宗教を問わずご使用いただける、一般的な弔事用の掛け紙です。</span></div>
+<table class="k-spec"><tr><th>のし上</th><td>志、忌明志、満中陰志、偲び草、御供など</td></tr><tr><th>宗教</th><td>宗教問わず使用可能</td></tr><tr><th>用途</th><td>お香典返し・法事の返礼品・お供え物</td></tr></table></div>
+</div>
+<div>
+<div class="k-item">
+<a class="k-fig" href="/pic-labo/kg_noshi_kishiro.jpg" target="_blank"><img alt="黄白" src="/pic-labo/kg_noshi_kishiro.jpg" width="1020" height="731"></a>
+<h4>黄白</h4>
+<div class="k-tx"><span>主に関西地方を中心とした西日本で用いられる掛け紙で、宗教を問わずご使用いただけます。</span></div>
+<table class="k-spec"><tr><th>のし上</th><td>志、偲び草、満中陰志、召天記念など</td></tr><tr><th>宗教</th><td>宗教問わず使用可能</td></tr><tr><th>用途</th><td>お香典返し・法事の返礼品・お供え物</td></tr></table></div>
+<div class="k-item">
+<a class="k-fig" href="/pic-labo/kg_noshi_design.jpg" target="_blank"><img alt="デザイン掛け紙" src="/pic-labo/kg_noshi_design.jpg" width="1020" height="731"></a>
+<h4>デザイン掛け紙</h4>
+<div class="k-tx"><span>故人を偲ぶ気持ちや感謝の想いを、柔らかく上品にお伝えできる掛け紙です。</span></div>
+<table class="k-spec"><tr><th>のし上</th><td>志、偲び草、御供など</td></tr><tr><th>宗教</th><td>宗教問わず使用可能</td></tr><tr><th>用途</th><td>お香典返し・法事の返礼品・お供え物</td></tr></table></div>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+<a id="nosi3"></a>
+<h3><span class="k-nb">３．かけ紙（のし）の</span>表書きについて</h3>
+<p>のしの表書きは宗教により違いがありますが、どの宗教にも使用可能で一般的な「志」が多く用いられます。</p>
+<div class="k-item" style="margin-bottom:8px"><a class="k-fig" href="/pic-labo/kg_noshi_omotegaki.jpg" target="_blank"><img alt="かけ紙表書き。のし上に志、のし下に山田と入れた例" src="/pic-labo/kg_noshi_omotegaki.jpg" width="1116" height="730"></a></div>
+<div class="k-sum">
+<h4 class="k-tbh">のしの種類と水引</h4>
+<table class="k-tb">
+<tr><th>蓮入り<small>（藍銀）</small></th><td>仏教の弔事全般に用いられます。</td></tr>
+<tr><th>蓮なし<small>（黒白）</small></th><td>宗教を問わずご使用いただけます。</td></tr>
+<tr><th>黄白<small>（黄銀）</small></th><td>主に関西地方を中心とした西日本で、宗教を問わずご使用いただけます。</td></tr>
+<tr><th>デザイン<small>（水引なし）</small></th><td>宗教を問わずご使用いただけます。</td></tr>
+</table>
+<h4 class="k-tbh">表書き（のし上）</h4>
+<table class="k-tb">
+<tr><th>志<small>（こころざし）</small></th><td>宗教を問わず使用される最も一般的な表書きです。</td></tr>
+<tr><th>忌明志<small>（きめいし）</small></th><td>仏式の三十五日や四十九日など、忌明けの際の返礼品に使用されます。</td></tr>
+<tr><th>満中陰志<small>（まんちゅういんし）</small></th><td>主に関西地方で、四十九日の忌明けの返礼品に使用されます。</td></tr>
+<tr><th>粗供養<small>（そくよう）</small></th><td>主に西日本で、法要の参列者への返礼品などに使用されます。</td></tr>
+<tr><th>偲び草<small>（しのびぐさ）</small>召天記念<small>（しょうてんきねん）</small></th><td>主に神道やキリスト教に使用されます。</td></tr>
+<tr><th>御供<small>（おそなえ）</small></th><td>葬儀や法要などの際に、故人へのお供え物を贈る場合に使用されます。</td></tr>
+<tr><th>その他の表書き</th><td>初盆・新盆・<i style="white-space:nowrap">茶の子</i>・一周忌・三回忌・五十日祭など、上記以外の表書きもご指定いただけます。</td></tr>
+</table>
+<h4 class="k-tbh">表書き（のし下）</h4>
+<table class="k-tb">
+<tr><th>お名前</th><td><span>水引の下に、喪主様の姓（喪家の苗字）を記入します。</span><span>例）鈴木、鈴木家など</span></td></tr>
+<tr><th>ご記名の形</th><td>基本は〇〇（苗字のみ）としますが、〇〇家（苗字＋家）や無記名もご指定できます。</td></tr>
+</table>
+<h4 class="k-tbh">文字の色・字体</h4>
+<table class="k-tb">
+<tr><th>文字の色</th><td>基本は薄墨でご用意いたしますが、黒の場合はご指定ください。</td></tr>
+<tr><th>旧字体など</th><td><span>ご指定いただければ、変換できない漢字や旧字体も対応可能です。</span><span>例）はしごだか、たつざき、はま（旧字体）、芳（芳の草冠の真ん中が離れている旧字）など</span></td></tr>
+</table>
+<p>表書きは地域によっても異なりますので、上記を参考にした上でご指定ください。</p>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+<a name="paper"></a>
+<a id="nosi4"></a>
+<h3>４．包装紙について</h3>
+<p>包装紙は、以下の中からすべて無料でお選びいただけます。</p>
+<div class="k-note"><em>★「A：菊小紋」は当店推奨品です！</em>香典返しに相応しい上品で良質な包装紙です。</div>
+<div class="k-wrap">
+<div><a href="/pic-labo/a.jpg" target="_blank"><img alt="包装紙A 菊小紋" src="/pic-labo/kg_wrap_a.jpg"></a><p><i>A</i>菊小紋</p></div>
+<div><a href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙B 和紙調シンプル" src="/pic-labo/kg_wrap_b.jpg"></a><p><i>B</i>和紙調シンプル</p></div>
+<div><a href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙C 菊凪" src="/pic-labo/kg_wrap_c.jpg"></a><p><i>C</i>菊凪</p></div>
+<div><a href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙D 華小紋" src="/pic-labo/kg_wrap_d.jpg"></a><p><i>D</i>華小紋</p></div>
+<div><a href="/image/tokuten/p_backB_2023.jpg" target="_blank"><img alt="包装紙E かすみ桜" src="/pic-labo/kg_wrap_e.jpg"></a><p><i>E</i>かすみ桜</p></div>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+<a id="nosi5"></a>
+<h3>５．ご利用方法</h3>
+<div>
+<ol class="k-st">
+<li><i>1</i><span><b>のし紙の種類を選択</b><small>黒白・蓮入り藍銀・黄白・デザイン掛け紙</small></span><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4.500"/><path d="M5 12.500V21h14v-8.500M12 8v13M12 8H8.300a2.400 2.400 0 1 1 2-3.700zM12 8h3.700a2.400 2.400 0 1 0-2-3.700z"/></svg></li>
+<li><i>2</i><span><b>表書き（のし上）を選択</b><small>志・満中陰志・偲び草など</small></span><svg viewBox="0 0 24 24"><path d="M5 3.500h14v12L14.500 20.500H5zM8.500 9h7M8.500 13h4"/></svg></li>
+<li><i>3</i><span><b>のし下のお名前を記入</b><small>喪主様・喪家の苗字</small></span><svg viewBox="0 0 24 24"><path d="M4 20.500l1-4.500L16 5l3.500 3.500L8.500 19.500zM13.500 7.500 17 11M12 20.800h8.500"/></svg></li>
+<li><i>4</i><span><b>包装紙を選択</b><small>ご希望の包装紙をご指定ください。</small></span><svg viewBox="0 0 24 24"><path d="M12 2.800 4 7.200v9.600l8 4.400 8-4.400V7.200zM4 7.200l8 4.500 8-4.500M12 11.700v9.500"/></svg></li>
+<li><i>5</i><span><b>挨拶状を選択</b><small>ご希望の挨拶状をご指定ください。</small></span><svg viewBox="0 0 24 24"><rect x="3" y="5.500" width="18" height="13.500" rx="1"/><path d="m3.500 6.500 8.500 7 8.500-7"/></svg></li>
+</ol>
+<div class="k-bx"><b><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.600v.1"/></svg>その他のご指定について</b><dl><dt>選択項目にない表書き</dt><dd>備考欄にご希望の表書きをご記入ください。</dd><dt>名前入り挨拶状・手提げ袋</dt><dd>詳細につきましては、カート内の通信欄にてご指定ください。</dd></dl></div>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+<div>
+<a id="nosi6"></a>
+<h3>６．のし・包装紙に関する備考</h3>
+<div class="k-faq">
+<dl>
+<dt>包装の形態について</dt>
+<dd><p>通常は内のし（包装紙の内側）にてお仕立ていたします。外のしをご希望の場合は、ご注文時に通信欄へご記入ください。</p><p>※先様への直接配送は、内のしのみとなります。</p><p>化粧箱に挨拶状を添え、のしをかけた上から丁寧に包装いたします。</p></dd>
+<dt>お届け時の包装形態について</dt>
+<dd><p>1個の場合：包装紙の上に宛名ラベルを貼付してお届けします。</p><p>2個以上の場合：緩衝材とともにダンボールにお入れしてお届けします。</p><p>手渡し用の商品は、厚手の紙袋による二重包装も承ります。ご希望の場合は通信欄へご記入ください。</p><p><a href="/hpgen/HPB/entries/36.html">手提げ袋</a>は、ご購入点数分まで無料でご用意いたします。カート内で必要枚数をご指定ください。</p></dd>
+<dt>のし・包装紙の追加について</dt>
+<dd><p>商品にお付けする分は無料です。追加分は、のし・包装紙1セットにつき330円（税込）で承ります。</p></dd>
+</dl>
+</div>
+<p class="k-ct">一品一品、心を込めて丁寧にお仕立ていたします。</p>
+</div>
+<div class="k-up"><a href="#">ページトップへ</a></div>
+</div>
+<script>if(!document.getElementById('Journal'))document.querySelectorAll('article style,.kgp-pc~.kgs').forEach(function(e){e.remove()})</script>

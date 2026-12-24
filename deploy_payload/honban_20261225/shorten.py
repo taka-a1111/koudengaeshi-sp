@@ -19,6 +19,8 @@ document.querySelectorAll('#Journal .kgp-pc a').forEach(function(x){x.removeAttr
 var h=location.hash&&document.getElementById(location.hash.slice(1));if(h)setTimeout(function(){h.scrollIntoView()},0)});
 </script>
 '''
+# 一覧ページ（categories/1242・1250）では、足したデザインとスマホ用の本文を外して、元の本文に戻す（../honban_20261224b を参照）
+OFF = "<script>if(!document.getElementById('Journal'))document.querySelectorAll('article style,.kgp-pc~.kgs').forEach(function(e){e.remove()})</script>\n"
 def make(n):
     x = open(f'body_{n}_full.txt', encoding='utf-8').read(); i = x.index('<div class="kgp-pc">'); j = x.index('<div class="free kgs'); pc, sp = x[i:j].rstrip(), x[j:].strip()
     assert open(f'before_{n}.txt', encoding='utf-8').read().strip() in pc
@@ -27,7 +29,7 @@ def make(n):
     if '"✓"' in css:   # チェックの印は、CSSの中では文字を置き換えられないので、li の data-c に入れて出す
         css = css.replace('content:"✓"', 'content:attr(data-c)'); a, z = sp.index('<ul class="kgx-chk'), sp.index('</ul>', sp.index('<ul class="kgx-chk')); sp = sp[:a] + sp[a:z].replace('<li>', '<li data-c="✓">') + sp[z:]; assert sp.count('class="kgx-chk') == 1
     js = JS if re.search(r'<a[^>]*(?:id|name)=', pc + sp) else ''
-    x = f'<!-- kg-service {n} 2026-12-25 start -->\n<style>{css}</style>\n{js}{pc}\n{sp}\n<!-- kg-service {n} 2026-12-25 end -->\n'
+    x = f'<!-- kg-service {n} 2026-12-25 start -->\n<style>{css}</style>\n{js}{pc}\n{sp}\n{OFF}<!-- kg-service {n} 2026-12-25 end -->\n'
     x = ''.join(c if ord(c) < 128 or c.encode('euc_jp', 'ignore') else '&#%d;' % ord(c) for c in x)
     assert '&#' not in x[x.index('<style>'):x.index('</style>')], 'CSSの中に置き換えた文字がある'
     assert 'vercel' not in x and '¥' not in x and '\\' not in css + js + sp and css.count('{') == css.count('}')

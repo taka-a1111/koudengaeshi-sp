@@ -350,4 +350,5 @@ PDFファイルの領収書は以下のようにコンビニで印刷が可能�
 </div></div>
 </div>
 </div>
+<script>if(!document.getElementById('Journal'))document.querySelectorAll('article style,.kgp-pc~.kgs').forEach(function(e){e.remove()})</script>
 <!-- kg-service 3 2026-12-25 end -->

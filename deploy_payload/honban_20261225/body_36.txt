@@ -159,4 +159,5 @@ if(ua.search(/iPhone/) != -1 || ua.search(/iPad/) != -1 || ua.search(/iPod/) != 
 </div>
 </div>
 </div>
+<script>if(!document.getElementById('Journal'))document.querySelectorAll('article style,.kgp-pc~.kgs').forEach(function(e){e.remove()})</script>
 <!-- kg-service 36 2026-12-25 end -->
